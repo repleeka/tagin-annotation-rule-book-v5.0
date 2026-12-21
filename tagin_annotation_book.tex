@@ -1,0 +1,2605 @@
+% The Tagin Annotation Rule Book
+% Rebuilt from the PDF of edition 5.1 with the elsarticle class. Compile three times with XeLaTeX:
+%   xelatex tagin_annotation_book.tex
+\documentclass[final,3p,11pt,a4paper,nopreprintline]{elsarticle}
+
+\usepackage{fontspec}
+\setmainfont{Times New Roman}
+% Copied text keeps the plain hyphen and other exact characters
+\XeTeXgenerateactualtext=1
+\setmonofont[Scale=0.88]{Consolas}
+\usepackage{amssymb}
+\usepackage{array,longtable,booktabs}
+\usepackage{enumitem}
+\usepackage{fancyvrb}
+\usepackage{xcolor}
+\usepackage{etoolbox}
+\usepackage[breakable]{tcolorbox}
+\usepackage[colorlinks=true]{hyperref}
+
+\definecolor{teal}{HTML}{0E6A66}
+
+\hypersetup{pdftitle={The Tagin Annotation Rule Book},pdfauthor={Tungon Dugi}}
+
+% Change the edition here; the text uses these two commands throughout.
+\newcommand{\edition}{5.2}
+\newcommand{\editiondate}{21 December 2026}
+
+\newcommand{\tg}[1]{{\ttfamily #1}}            % a Tagin form, tag, label or literal character
+\newcommand{\must}[1]{{\bfseries\small #1}}    % MUST, SHOULD, MAY
+\newcommand{\thead}[1]{\textbf{#1}}               % table heading
+\newcommand{\secref}[1]{\hyperref[sec:#1]{#1}} % cross-reference to a chapter, section or appendix
+\newcommand{\frontsection}[1]{\section*{#1}\addcontentsline{toc}{section}{#1}}
+
+\newcolumntype{P}[1]{>{\raggedright\arraybackslash}p{\dimexpr #1\linewidth-2\tabcolsep\relax}}
+\setlength{\tabcolsep}{5pt}
+\setlength{\LTpre}{6pt}\setlength{\LTpost}{10pt}
+\renewcommand{\arraystretch}{1.18}
+\AtBeginEnvironment{longtable}{\small}
+
+\setlist{itemsep=2pt,topsep=4pt,parsep=0pt}
+\newlist{checklist}{itemize}{1}
+\setlist[checklist]{label=$\square$}
+
+\newtcolorbox{rulebox}[1]{breakable,colback=teal!10,colframe=teal,boxrule=0pt,
+  leftrule=2.5pt,arc=0pt,outer arc=0pt,title={#1},coltitle=teal,fonttitle=\bfseries,
+  colbacktitle=teal!10,titlerule=0pt,bottomtitle=0pt,before skip=8pt,after skip=10pt}
+
+\newenvironment{example}{\begin{quote}\small\ttfamily\raggedright}{\end{quote}}
+\newcommand{\exline}[1]{\hangindent=2em\hangafter=1\noindent #1\par}
+\newcommand{\es}{\hspace{0.8em plus 0.4em}}
+
+\setcounter{tocdepth}{2}
+\emergencystretch=3em
+\setlength{\parskip}{3pt plus 1pt}
+
+\begin{document}
+\hypersetup{allcolors=teal} % after elsarticle has set its own blue
+
+\begin{frontmatter}
+\title{The Tagin Annotation Rule Book}
+\author{Tungon Dugi}
+\affiliation{organization={ai4arunachal}}
+\begin{abstract}
+The standard for writing, normalizing, segmenting and annotating the Tagin language of Arunachal Pradesh: orthography, tokenization, part-of-speech tags and named entities.
+\end{abstract}
+\begin{keyword}
+Tagin \sep orthography \sep tokenization \sep part-of-speech tagging \sep named-entity recognition \sep Arunachal Pradesh
+\end{keyword}
+\end{frontmatter}
+
+\begin{longtable}{P{0.18}P{0.82}}
+\toprule
+\textbf{Edition} & \edition{} · \editiondate{} \\
+\textbf{Language} & Tagin · ISO 639-3 \tg{tgj} · Glottolog \tg{tagi1241} \\
+\textbf{Orthography} & Modified Roman Script for Tagin (MRST) \\
+\textbf{Tagsets} & 13 Universal POS tags · 5 named-entity types (BIO) \\
+\textbf{Maintainer} & Tungon Dugi · ai4arunachal \\
+\bottomrule
+\end{longtable}
+
+\begin{center}\textit{The community has the final say.}\end{center}
+
+\textbf{How to cite.} Dugi, Tungon (2026). \textit{The Tagin Annotation Rule Book}, edition \edition{}. ai4arunachal.
+
+\textbf{Licence.} This book is released under the Creative Commons Attribution–ShareAlike 4.0 International licence (CC BY-SA 4.0). You may copy, translate and adapt it, provided you credit the source and share adaptations under the same licence. The gazetteers and word lists are cultural knowledge of the Tagin people; use them with the care described in Chapter \secref{23}.
+
+\textbf{Corrections.} Corrections, counter-examples and proposals are welcome from speakers, teachers, scholars and annotators. Chapter \secref{22} describes how a proposal becomes a rule. When native speakers and community reviewers disagree with this book, the book is corrected.
+
+\clearpage
+\tableofcontents
+\clearpage
+
+\frontsection{Preface}
+
+Tagin is spoken by about sixty thousand people in the hills of the Upper Subansiri and neighbouring districts of Arunachal Pradesh. It carries the memory of the Tagin people: their ancestors and spirits, their rituals and festivals, their villages and rivers, and the everyday speech of homes and markets. Like many languages of the region, it has been written in several ways, by different people, for different purposes, and until now there has been no shared agreement on how Tagin text should be spelled, divided into words, and labelled for use in dictionaries, school materials, archives and language technology.
+
+This book is that agreement. It sets out, in one place, how to
+
+\begin{itemize}
+\item \textbf{write} Tagin in a single standard Roman spelling, and convert older spellings into it (Part II);
+
+\item \textbf{segment} Tagin text into tokens and sentences (Part III);
+
+\item \textbf{tag} every token with its part of speech (Part IV);
+
+\item \textbf{mark} the names of people, places, organisations, dates and culturally significant beings and practices (Part V);
+
+\item \textbf{create, check and release} new annotated data to a known standard of quality (Part VI); and
+
+\item \textbf{care} for Tagin knowledge in a way the community can trust (Part VII).
+
+\end{itemize}
+
+\subsection*{Scope}
+
+The rules in this book apply to \textbf{any Tagin text}: transcribed speech and oral narratives, chants and ritual speech, school readers, dictionaries, Bible translations, newspapers, and social-media writing. They are independent of any particular dataset or tool. Wherever a dataset, a program or a project follows this book, it should say which edition it follows (Chapter \secref{20}).
+
+The book does not try to be a full grammar or dictionary of Tagin. It contains exactly as much grammar as an annotator needs to make a correct decision, and it points to the grammars, dictionaries and studies on which it rests (Appendix \secref{K}).
+
+\subsection*{How the rules were made}
+
+Every rule in this book can be traced to evidence: the Tagin dictionary and its grammar chapters, parallel Tagin–English texts, the usage of fluent speakers, the decisions recorded in the decision register (Appendix \secref{G}), and published scholarship on Tagin and the Tani languages. Where Tagin allows more than one form, the book describes the variation and keeps it. Where the evidence was once unclear, the open question was taken to speakers and settled, and the ruling is recorded with its reasons.
+
+The tagsets follow international practice, so that Tagin resources can stand beside those of other languages: parts of speech use the Universal Dependencies tagset, and named entities use the widely adopted BIO labelling scheme, extended with a \textbf{CULT} type for the beings, rituals, roles and objects that give Tagin culture its shape.
+
+\subsection*{What is new in edition \edition{}}
+
+This edition settles four spellings: \tg{mwnwng} “all” (\tg{mvnwng} is also correct, but the standard uses \tg{mwnwng}), \tg{piinw} eight, \tg{doogum bv} “stormy” and \tg{charkin} “one small round thing” (R49–R50). It also tells apart \tg{pa} and \tg{paa}, and \tg{ai} and \tg{hai} (R51), and writes “has come” as \tg{aado} (R52) and “heavy” as \tg{aii} or \tg{vii} (R53). Data prepared under an earlier edition \must{SHOULD} be updated before it is combined with data prepared under this one (§\secref{22.1}).
+
+Edition 5.1 added position tests for \tg{nyi} and \tg{nyii}, drawn from a review of every standalone \tg{nyi} in the Tagin–English parallel corpus: after a person’s name, pronoun or kinship term it is the marker \tg{nyi}; wherever it stands as a noun (at the start of a clause; before a quantifier, plural, case particle, determiner or number; after a \tg{-nv} word or a possessive) it is \tg{nyii} (R45–R48). No earlier rule changed, so data prepared under edition 5.0 needed only these checks.
+
+Edition 5.0 completed a native speaker’s review of the whole Tagin New Testament in the Mooya spelling. Particles are now written apart even in forms that earlier editions listed as single words: \tg{lvga bv} “because”, \tg{bunu gv} “their”, \tg{hugu lo} “where”, \tg{gvri la} and \tg{ngo gv} “my”. The words that stay whole, and the pairs that are different words when joined and when split (\tg{soka} / \tg{so ka}), are now listed. Paired compounds, conversions from the Mooya spelling and loanword spellings gain new examples. Every ruling is recorded in the decision register (R41–R44). Because earlier rules were reversed, edition 5.0 was a major edition: data prepared under an earlier edition \must{SHOULD} be updated before it is combined with data prepared under edition 5.0 or later (§\secref{22.1}).
+
+Edition 4.0, of the same date, made “you all” \tg{nunu} and “you two” \tg{nunyi}, wrote a name and \tg{nyi} as two tokens (\tg{jisu nyi}), wrote the future \tg{re} and the command \tg{to} apart from the verb (\tg{vngji re}, \tg{vngro to}) and “oneself” as \tg{atu boongv} (R33–R40).
+
+\subsection*{Acknowledgements}
+
+This book rests on the knowledge of Tagin speakers, elders, priests, teachers and writers, and on the work of the lexicographers, translators and linguists who documented the language before us. Their contribution is gratefully acknowledged. Any errors are the maintainer’s, and corrections are welcome.
+
+\hfill \textit{Tungon Dugi}\par
+\hfill \textit{\editiondate{}}\par
+
+\frontsection{How to use this book}
+
+\begin{longtable}{P{0.696}P{0.304}}
+\toprule
+\thead{If you want to…} & \thead{Read} \\
+\midrule
+\endhead
+\bottomrule
+\endfoot
+understand the language before annotating & Part I (§\secref{1}–§\secref{3}) \\
+type or convert Tagin text into the standard spelling & Part II (§\secref{4}–§\secref{6}) \\
+split text into tokens and sentences & Part III (§\secref{7}–§\secref{8}) \\
+assign part-of-speech tags & Part IV (§\secref{9}–§\secref{11}) \\
+assign named-entity tags & Part V (§\secref{12}–§\secref{16}) \\
+run an annotation project, train annotators, measure quality & Part VI (§\secref{17}–§\secref{22}) \\
+handle sacred, personal or community-owned material & Part VII (§\secref{23}) \\
+look up a word, marker, name, number or month & Appendices \secref{A}–\secref{E} \\
+see complete annotated sentences & Appendix \secref{F} \\
+check a ruling or its reasons & Appendix \secref{G} \\
+have the essentials on one page & Appendix \secref{H} \\
+\end{longtable}
+
+\subsection*{Guiding principles}
+
+\begin{enumerate}
+\item \textbf{The community has the final say.} When native speakers, the Tagin Cultural Society or community reviewers disagree with this book, the book is corrected (Chapter \secref{22}).
+
+\item \textbf{Describe the language; don’t “correct” it.} Dialect and register variants are kept (§\secref{6.2}). Only spelling \textit{inconsistencies} are normalized.
+
+\item \textbf{Tag what the word means in its sentence.} The same written form can be a particle, a pronoun or a noun, and the same noun can be an ordinary word or the name of a deity. Meaning in context decides, never the form alone.
+
+\item \textbf{Every decision can be traced to its evidence.} Each rule rests on the Tagin dictionary and grammar, parallel translations, speakers’ judgements, recorded decisions (Appendix \secref{G}) or published scholarship (Appendix \secref{K}).
+
+\item \textbf{One rule, applied everywhere.} An adopted rule is applied to every text and to its translation at the same time, and is recorded in the edition history (Appendix \secref{L}).
+
+\item \textbf{When you don’t know, don’t guess.} Mark the item as uncertain and send it to adjudication (§\secref{18.4}) rather than inventing a tag.
+
+\end{enumerate}
+
+\subsection*{Conventions used in this book}
+
+\begin{longtable}{P{0.254}P{0.746}}
+\toprule
+\thead{Convention} & \thead{Meaning} \\
+\midrule
+\endhead
+\bottomrule
+\endfoot
+\tg{kaanam} & A Tagin form in the standard spelling (MRST, Chapter \secref{4}), or a tag, label or literal character. \\
+\textit{Kaanam} & A form quoted \textit{as written in another source}, usually the Tagin dictionary, in that source’s own spelling. \\
+“see” & An English gloss or translation. \\
+\tg{takar/PROPN/B-PER} & A token written as \textit{word/POS/NER}, used in examples. \\
+§\secref{2.1} & A cross-reference to a chapter or section of this book. \\
+\must{MUST}, \must{MUST NOT} & An absolute requirement: data that breaks it does not conform to this standard. \\
+\must{SHOULD}, \must{SHOULD NOT} & A strong recommendation: depart from it only for a documented reason. \\
+\must{MAY} & Something that is allowed but optional. \\
+\end{longtable}
+
+The words \must{MUST}, \must{SHOULD} and \must{MAY} are used in the sense of the Internet standards BCP 14 (RFC 2119 and RFC 8174), and only when written in capitals as above.
+
+The Tagin names used in examples (\tg{takar}, \tg{tapa}, \tg{yaro}, \tg{tara} and others) are common Tagin personal names chosen as illustrations. They do not refer to real individuals.
+
+\clearpage
+\part{The Language}
+
+\section{Tagin at a glance}\label{sec:1}
+
+\begin{longtable}{P{0.158}P{0.842}}
+\toprule
+\thead{Property} & \thead{Value} \\
+\midrule
+\endhead
+\bottomrule
+\endfoot
+Family & Sino-Tibetan → Tani → Western Tani → Subansiri → Bangni-Tagin \\
+Codes & ISO 639-3 \tg{tgj}; Glottolog \tg{tagi1241} \\
+Speakers & about 62,900 (Census of India 2011) \\
+Homeland & Upper Subansiri district, Arunachal Pradesh (Daporijo, Dumporijo, Taliha, Siyum, Nacho, Giba, Limeking…), and neighbouring parts of West Siang, Papum Pare and Kra Daadi. About 500 speakers live in the adjoining Tibet Autonomous Region. \\
+Status & \textit{Vulnerable} (UNESCO Atlas of the World’s Languages in Danger) \\
+Close relatives & Bangni and Na (the same Bangni-Tagin subgroup); Nyishi; Galo, Adi, Apatani and Mising (the wider Tani group) \\
+Mra & Mra (about 350 speakers) is administratively counted as “Tagin” but may be a distinct language. Keep Mra material in separate, clearly labelled collections. \\
+Typology & Verb-final (subject–object–verb). Agglutinating: case, tense, aspect and mood are shown by particles that follow the word. Roots have one or two syllables. \\
+Writing & Several Roman-based spellings are in use (Chapter \secref{5}). This book standardises on the \textbf{Modified Roman Script for Tagin (MRST)} (Chapter \secref{4}). \\
+\end{longtable}
+
+\subsection{Registers}\label{sec:1.1}
+
+Tagin has an everyday register and a \textbf{ritual register} used in chants and priestly speech (the speech of the \tg{nyibu}). The ritual register has its own vocabulary: the sun is \tg{donyi} in everyday speech but \tg{vjwng} in ritual speech (§\secref{D.2}).
+
+\begin{rulebox}{Rule}
+Ritual words are kept exactly as they are. They \must{MUST NOT} be “normalized” to their everyday equivalents.
+
+\end{rulebox}
+
+\subsection{Regions and varieties}\label{sec:1.2}
+
+The Tagin grammar distinguishes the speech of “upper” and “lower” Tagin speakers, and speakers vary in a number of regular ways (§\secref{2.3}). All of these varieties are equally Tagin. Annotation records them as they are and gives equivalent forms the same tags.
+
+\section{The sound system}\label{sec:2}
+
+\subsection{Vowels}\label{sec:2.1}
+
+Tagin has \textbf{seven vowels}: \tg{a}, \tg{e}, \tg{i}, \tg{o}, \tg{u}, \tg{v} and \tg{w}. \textbf{Each can be short or long, and length changes meaning.}
+
+\begin{longtable}{P{0.109}P{0.155}P{0.074}P{0.410}P{0.252}}
+\toprule
+\thead{Standard} & \thead{Dictionary spelling} & \thead{IPA} & \thead{Short example} & \thead{Long example} \\
+\midrule
+\endhead
+\bottomrule
+\endfoot
+\tg{a} & a & a & \tg{abu} father, \tg{patu} half & \tg{aanam} to come, \tg{kaanam} to see \\
+\tg{e} & e & e & \tg{kedv} land, \tg{selu} today, \tg{re} future marker & \tg{bee} chant, \tg{meeru} yesterday, \tg{seenv} tree \\
+\tg{i} & i & i & \tg{jinam} to give, \tg{nyi} object marker & \tg{jiinam} to plant crops, \tg{nyii} person \\
+\tg{o} & o & o & \tg{oppo} alcohol, \tg{oku} leaf & \tg{oo} vegetable, \tg{doogum} thunder \\
+\tg{u} & u & u & \tg{usum} urine, \tg{agu} hot & \tg{uum} hole \\
+\tg{v} & e & ə & \tg{vlw} stone (dict. \textit{elv}), \tg{lvga} for (dict. \textit{lega}), \tg{gv} of (dict. \textit{ge}) & \tg{vvro} go away \\
+\tg{w} & v & ɨ & \tg{lvbw} knee (dict. \textit{lebv}), \tg{hwdw} when (dict. \textit{hedv}) & \tg{bww} he, she \\
+\end{longtable}
+
+The Tagin dictionary writes both \tg{e} [e] and \tg{v} [ə] as \textit{e}. The standard keeps them apart: \textit{seene} “tree” is \tg{seenv}, with both vowels, and \textit{lega} “for” is \tg{lvga} (§\secref{5.1}).
+
+\begin{rulebox}{Minimal pairs that annotators must keep apart}
+\tg{jinam} (give) vs \tg{jiinam} (plant) · \tg{nyi} (object marker for people) vs \tg{nyii} (person) · \tg{nam} (verbal-noun ending; “you”) vs \tg{naam} (house).
+
+\end{rulebox}
+
+\subsection{Consonants}\label{sec:2.2}
+
+\begin{longtable}{P{0.107}P{0.195}P{0.698}}
+\toprule
+\thead{Group} & \thead{Standard letters} & \thead{Notes} \\
+\midrule
+\endhead
+\bottomrule
+\endfoot
+Labials & \tg{b}, \tg{p}, \tg{m} & There is no /v/ sound. English \textit{v} becomes \tg{b}, and English \textit{f} becomes \tg{p}. \\
+Velars & \tg{k}, \tg{g}, \tg{ng} [ŋ] & No aspirated \textit{kh} or \textit{gh} in native words. \\
+Palatals & \tg{ch} [tɕ], \tg{j} [dʑ], \tg{ny} [ɲ] & These never end a word. The dictionary writes \textit{c} where the standard writes \tg{ch}. \\
+Dentals & \tg{t}, \tg{d}, \tg{n} & \tg{t} and \tg{d} rarely end a word; \tg{n} often does. \\
+Fricative & \tg{s} &  \\
+Glottal & \tg{h} & only at the start or in the middle of a word \\
+Lateral & \tg{l} &  \\
+Flap & \tg{r} &  \\
+Glide & \tg{y} & never ends a word \\
+\end{longtable}
+
+Tagin has lexical tone, but tone is \textbf{not written} in the standard orthography (§\secref{5.3}).
+
+\subsection{Regular variation between speakers}\label{sec:2.3}
+
+The following alternations are \textbf{not errors}. Keep both forms (§\secref{6.2}) and give them the \textbf{same tags}.
+
+\begin{longtable}{P{0.182}P{0.623}P{0.195}}
+\toprule
+\thead{Alternation} & \thead{Examples} & \thead{Who} \\
+\midrule
+\endhead
+\bottomrule
+\endfoot
+\textbf{m \textasciitilde{} b} & \tg{mindo} \textasciitilde{} \tg{bindo} (says); \tg{mw} \textasciitilde{} \tg{bw} (himself) & some speaker groups \\
+\textbf{l \textasciitilde{} n} & \tg{lasuk} \textasciitilde{} \tg{nasuk} (wash hands); \tg{laanam} \textasciitilde{} \tg{naanam} (take); \tg{bulu} \textasciitilde{} \tg{bunu} (they); \tg{ngulu} \textasciitilde{} \tg{ngunu} (we); \tg{mwlww} \textasciitilde{} \tg{mwnww} (everyone) & some speaker groups \\
+\textbf{d \textasciitilde{} j} at the start of a syllable & \tg{adin} \textasciitilde{} \tg{ajin} (meat); \tg{dibe} \textasciitilde{} \tg{jibe} (range); \tg{dvvnam} \textasciitilde{} \tg{jiinam} (plant) & some words \\
+\textbf{inserted} \textbf{\tg{ng}} & \tg{setu} \textasciitilde{} \tg{sengtu} (stump); \tg{yalu} \textasciitilde{} \tg{yalung} (quarrelsome); \tg{kobu} \textasciitilde{} \tg{kobung} (mouse); \tg{kamduu} \textasciitilde{} \tg{kamdung} (lazy) & more common in the upper region \\
+\textbf{h \textasciitilde{} y} in question words & \textit{hugu} \textasciitilde{} \textit{yogu} (what); \textit{hedv} \textasciitilde{} \textit{yedv} (when) (dictionary spellings) & lower region \\
+\textbf{initial h dropped} & \tg{hvbv} \textasciitilde{} \tg{vbv}, \tg{hvjak} \textasciitilde{} \tg{vjak}, \tg{hugu} \textasciitilde{} \tg{ogo} & the “Mooya” written variety (§\secref{5.2}) \\
+\textbf{final -ng \textasciitilde{} long vowel} & \tg{vvming} \textasciitilde{} \tg{vvmii}; \tg{chvbwng} \textasciitilde{} \tg{chvbww} & across speakers \\
+\textbf{e \textasciitilde{} i, o \textasciitilde{} u, a \textasciitilde{} o} & \tg{amen} \textasciitilde{} \tg{amin} (name); \tg{aakur} \textasciitilde{} \tg{aakor}; \tg{mintam} \textasciitilde{} \tg{mintom} (tell) & across speakers \\
+\textbf{initial} \textbf{\tg{a}} \textbf{dropped} & \tg{alak} \textasciitilde{} \tg{laak} (hand); \tg{anyik} \textasciitilde{} \tg{nyik} (eye); \tg{agam} \textasciitilde{} \tg{gaam} (word, language) & some speakers \\
+\end{longtable}
+
+\section{A grammar sketch for annotators}\label{sec:3}
+
+This chapter gives enough grammar to tag correctly. It follows the grammar chapters of the Tagin dictionary (Appendix \secref{K}). Dictionary examples are quoted \textit{in italics, in the dictionary’s own spelling}; examples from annotated text are in \tg{code}, in the standard spelling.
+
+\subsection{Words and word order}\label{sec:3.1}
+
+\begin{itemize}
+\item \textbf{Roots have one or two syllables.} A syllable can be a root on its own (\tg{kaa} see, \tg{chin} know, \tg{ma} not, \tg{du} present tense, \tg{cho} uncertainty), and roots combine: \tg{kaachin} “know by seeing”, \tg{kaama} “not seen”, \tg{kaadu} “seeing”, \tg{chinma} “don’t know”.
+
+\item \textbf{Word order is subject – object – verb}, followed by the particles: \tg{ngo hookv dapo chaare .} “I’ll go to Dapo later.”
+
+\item \textbf{Particles follow the word they belong to.} In the standard they are written as \textbf{separate words} (§\secref{7.2}).
+
+\end{itemize}
+
+\subsection{Case markers}\label{sec:3.2}
+
+Case markers are tagged \textbf{PART}. The exceptions are the place words \tg{so}, \tg{ho} and \tg{hoka}, which are demonstratives (DET), and \tg{soka}, which is an adverb (ADV). Examples are quoted verbatim from the Tagin dictionary, in its own spelling (\textit{e} = standard \tg{v}, \textit{v} = standard \tg{w}; §\secref{5.1}).
+
+\begin{longtable}{P{0.199}P{0.135}P{0.153}P{0.513}}
+\toprule
+\thead{Function} & \thead{Standard marker} & \thead{Dictionary} & \thead{Example (dictionary spelling)} \\
+\midrule
+\endhead
+\bottomrule
+\endfoot
+Subject (nominative, optional) & \tg{v} & e & \textit{Nyii e jokdu.} “The men are running.” \\
+Object / recipient, non-human & \tg{vm}, \tg{am} & a / am / em & \textit{Tape am kvvto.} “Boil the pumpkin.” · \textit{Ikki am adin jito.} “Give meat to the dog.” \\
+Object / recipient, \textbf{human} & \tg{nyi} & nyi & \textit{Yaro nyi isi jito.} “Give water \textbf{to Yaro}.” · \tg{nyii mwlww takar nyi kaagia do .} “Everyone likes \textbf{Takar}.” \\
+Location, here / now & \tg{so}, \tg{soka} (fixed spot) & so / soka & \textit{No so aato.} “You come here.” · \textit{Dapo soka doto.} “Stay in Dapo.” \\
+Location, general & \tg{lo} & lo & \textit{Naam lo doto.} “Stay at home.” \\
+Location, there / then (far) & \tg{ho}, \tg{hoka} & ho / hoka & \textit{Abu no Dapo ho doto.} “Father, you stay at Dapo.” \\
+Direction + location (down / up / level) & \tg{bvlo} / \tg{tvlo} / \tg{vlo} & belo / telo / elo & \textit{Seene ao telo geyca to.} “Climb to the top of the tree.” \\
+With / from / by means of & \tg{lokv} & loke & \textit{Tapar Yagv loke seene teedo.} “Tapar cuts the tree with an axe.” · \textit{Ngo Ajen si Dapo loke.} “My friend is from Dapo.” \\
+Towards / for & \tg{bv} & be & \textit{Abu lega be naam meto.} “Build a house for father.” \\
+Possession (“of, ’s”) & \tg{gv}, \tg{kv} & ge / ke & \textit{Talo ge naam e hugu lo?} “Where is Talo’s house?” · \textit{So Oryok si noke.} “This dao is yours.” \\
+Plural & \tg{vdw} (also \tg{vdwv}, \tg{vdwa}, \tg{gwdw}, \tg{wdw}) & edv & \tg{kristan vdw gv} “of the Christians” \\
+\end{longtable}
+
+\begin{rulebox}{Rule}
+\tg{nyi} marks a \textbf{person} who is the object or recipient of the action. It is never the agent. The noun “person, people” is a different word, \tg{nyii} (§\secref{11.1}).
+
+\end{rulebox}
+
+\subsection{Pronouns}\label{sec:3.3}
+
+\begin{longtable}{P{0.089}P{0.505}P{0.176}P{0.230}}
+\toprule
+\thead{Person} & \thead{Singular} & \thead{Dual} & \thead{Plural} \\
+\midrule
+\endhead
+\bottomrule
+\endfoot
+1st & \tg{ngo} (I); object \tg{ngam} / \tg{ngom} / \tg{nga} (me); possessive \tg{ngo gv} / \tg{ngokv} & \tg{ngunyi} (we two) & \tg{ngunu} / \tg{ngulu} / \tg{ngun} / \tg{ngul} (we) \\
+2nd & \tg{no} (you); object \tg{nam} / \tg{nom} (you); possessive \tg{no gv} / \tg{nokv} / \tg{noogv} & \tg{nunyi} / \tg{ninyia} (you two) & \tg{nunu} / \tg{nulu} (you all) \\
+3rd & \tg{bww} / \tg{mw} / \tg{nw} (he, she, self); object \tg{bww vm} & \tg{bunyi} (they two) & \tg{bulu} / \tg{bunu} (they) \\
+\end{longtable}
+
+\begin{itemize}
+\item \textbf{Question words:} \tg{hvye} / \tg{hvyv} (who), \tg{hugu} (what, where), \tg{hvkam} (how), \tg{hwdw} (when), \tg{akw} / \tg{hwdw gu} (how many).
+
+\item \textbf{Indefinites:} \tg{aku} (one, someone; tagged ADJ), \tg{kvbi} (other), \tg{mwnww} / \tg{mwlww} / \tg{mvnww} (everyone), \tg{gwdww} (anyone), \tg{mvygu} (many).
+
+\item \textbf{Reflexive and emphatic:} \tg{atu boongv} (oneself), \tg{-su} (self).
+
+\end{itemize}
+
+\textbf{\tg{nam}} \textbf{has two uses.}
+
+\begin{itemize}
+\item \textbf{Immediately after a verb} → PART, the verbal-noun ending (\tg{aaku nam} “the visiting”).
+
+\item \textbf{“(to) you”} → PRON, the second-person object pronoun. Dictionary: \textit{Nam ngo meyru kaapa la…} “Yesterday I saw \textbf{you}…”. In text: \tg{nam ngo kaacham do .} “I like you”; \tg{ngo nam tuuria dunv kv .} “I’m waiting for you.”
+
+\end{itemize}
+
+\tg{nam} written for \tg{naam} “house” is a misspelling and is corrected: \tg{nam so aato} → \tg{naam so aato} “come into the house”.
+
+\subsection{Tense, aspect and mood}\label{sec:3.4}
+
+All tense, aspect and mood markers are tagged \textbf{PART} and written after the verb as separate tokens. The examples are quoted verbatim from the dictionary.
+
+\begin{longtable}{P{0.203}P{0.171}P{0.300}P{0.326}}
+\toprule
+\thead{Meaning} & \thead{Standard marker(s)} & \thead{Example (dictionary spelling)} & \thead{Gloss} \\
+\midrule
+\endhead
+\bottomrule
+\endfoot
+Simple present / habitual & \tg{do} & \textit{Ngonu acin dedo.} & “We eat food.” \\
+Present continuous & \tg{du}, \tg{dun} (1st person), \tg{rin} & \textit{Ngo kitab puri dun.} & “I am reading a book.” \\
+Beginning of an action & \tg{rap ri} & \textit{Anga kaprap ri.} & “The baby starts crying.” \\
+Present perfect & \tg{pv}, \tg{pvku}, \tg{ro}, \tg{roku}, \tg{ku}, \tg{puku} & \textit{Ngo acin dero ku.} & “I have eaten.” \\
+Perfect continuous & \tg{bv du}, \tg{bv do} & \textit{Ngonu seeru loke gyobv do.} & “We have been playing since morning.” \\
+Simple past & \tg{pa}, \tg{pato}, \tg{pvn} & \textit{Ngo meyru acin depa.} & “Yesterday I ate rice.” \\
+Past perfect / sequence & \tg{la}, \tg{tvla}, \tg{tola} & \textit{Nam ngo meyru kaapa la agam gu minpa.} & “Yesterday I saw you and said something.” \\
+Past continuous & \tg{bv} / \tg{dung} + \tg{pa} / \tg{to} / \tg{do} & \textit{Ngo puri ridung la doonam e light eero pa.} & “The light went out while I was reading.” \\
+Future & \tg{re} & \textit{Aaru nyi ngo Dapo aarey.} & “I will come to Dapo tomorrow.” \\
+Future perfect & \tg{ro riku}, \tg{pv riku} & \textit{Aaru nyi ngo minro riku.} & “I will have spoken tomorrow.” \\
+Determination (“surely”) & \tg{-ru-} + \tg{re} & \textit{Tapa yaaru rey.} & “Tapa will surely win.” \\
+Negation & \tg{ma}, \tg{madu}, \tg{mado} & \textit{Apu e kaapu maado.} & “The flower is not beautiful.” \\
+Command & \tg{to} & \textit{Eero to.} & “Go away.” \\
+Request / entreaty & \tg{ka}, \tg{kv}, \tg{bvkv} & \textit{Ngam reyla ka.} & “Save me.” \\
+Negative command & \tg{yo}, \tg{mabv}, \tg{ram} & \textit{Ngam jiyo!} & “Don’t give me (food)!” \\
+Inability & \tg{kuram}, \tg{ram} & \textit{No so menyu ram.} & “You can’t do this.” \\
+Question & \tg{ai}, \tg{ri}, \tg{nvi}, \tg{la} & \textit{No so aado ai?} & “Have you come here?” \\
+Exhortative (“let’s”) & \tg{ju}, \tg{laju} & \textit{Ngonyi doobam laaju.} & “Let’s sit together.” \\
+Wish & \tg{laka} & \textit{Ngunu am regene si sinso laka.} & “May our leader live long.” \\
+\end{longtable}
+
+\textbf{Condition.} “If” is expressed by \tg{bolo} after the verb: \textit{Nyido oobolo, ngonu eema rey.} “If it rains, we will not go.” By convention \tg{bolo} is tagged \textbf{DET} in every use (Appendix \secref{G}, R12).
+
+\textbf{Purpose.} “So that” is expressed with \tg{dubv} after the verb: \textit{No ge Oryok e Nyema dube, ngo peeci jido.} “I hide your dao so that it doesn’t get lost.” \tg{dubv} is tagged \textbf{VERB} (§\secref{10.2}).
+
+\subsection{Other word classes}\label{sec:3.5}
+
+\begin{itemize}
+\item \textbf{Verbal nouns (gerunds):} add \tg{-nam} to the verb: \tg{dvnam} eating, \tg{kaanam} seeing, \tg{joknam} running. Dictionary: \textit{Jinam e naanam a ale yado} “Giving is better than receiving.” Written as one word these are VERB, or NOUN when the translation is a noun (§\secref{10.2}).
+
+\item \textbf{Adjectives from nouns or verbs:} add \tg{bv}: \tg{nyilo bv} “manly”, \tg{pvcha bv} “foolish”, \tg{doogum bv} “stormy”.
+
+\item \textbf{Comparison:} \tg{do} (positive), \tg{yaado} (comparative), \tg{yaachok do} (superlative): dictionary \textit{Yaro Oppo si Yapa ge ngam tvsar Yaado} “Yaro’s wine is sweeter than Yapa’s.”
+
+\item \textbf{Indefinite determiners:} \tg{gu}, \tg{go} (“a, one”), tagged DET. \tg{aku} “one, some” is tagged ADJ.
+
+\item \textbf{The pointing word} \textbf{\tg{nga}}\textbf{.} Straight after a noun, \tg{nga} points back to that noun (“that one”, “its”). It marks the thing being talked about and is tagged \textbf{DET}:
+
+\begin{itemize}
+\item \tg{ginchi naptw nga gamro .} “the ginchi’s mouth has been sealed” (\tg{nga} points to \tg{ginchi})
+
+\item \tg{morko nga mva ro .} “the money is already spent”
+
+\item \tg{anga nga so bagha tho .} “bring the baby here”
+
+\end{itemize}
+\tg{nga} is \textbf{not} an article. When \tg{nga} means “me / my” it is a pronoun (PRON): \tg{nga issi miang go jito .} “give me a few drops of water”; \tg{ngo nga gv anyik …} “my eyes …”.
+
+\item \textbf{Conjunctions:}
+
+\begin{itemize}
+\item “and”: \tg{la} (between nouns), \tg{okv} (between clauses)
+
+\item “but / also”: \tg{jeka}
+\item “but”: \tg{rijeka}
+
+\item “otherwise”: \tg{ho malo} / \tg{hvbv malo}
+
+\item “either … or”: \tg{ya … ma … ya}
+
+\end{itemize}
+“If” is \tg{bolo} after the verb (§\secref{3.4}), or \tg{kam} linking two clauses.
+
+\item \textbf{Passive:} the verb is followed by \tg{boongv} / \tg{bu v} / \tg{angv} / \tg{nv}, and the object takes \tg{vm} / \tg{nga} / \tg{ngam}: dictionary \textit{Kobu angam meki bonge Roji} “The rat was killed by Roji.”
+
+\item \textbf{Exclamations:} \tg{aiya} (pain, fear), \tg{anyuu} / \tg{anyung} (wow), \tg{umbo} (agreement), \tg{umbonyi} / \tg{umbonika} (thank you), \tg{albe} (be well), \tg{humm} (curse), \tg{alle} (oh no), \tg{heloo} (hello).
+
+\end{itemize}
+
+\subsection{Numbers and counting}\label{sec:3.6}
+
+\begin{itemize}
+\item \textbf{Cardinals:} \tg{aro} (0), \tg{akin} (1), \tg{anyi} (2), \tg{aom} (3), \tg{api} (4), \tg{angu} (5), \tg{akye} / \tg{akhe} (6), \tg{kanw} (7), \tg{piinw} (8), \tg{kya} (9), \tg{ari} / \tg{aring} (10).
+
+\begin{itemize}
+\item Tens: \tg{acham} (a ten), \tg{chamkin} (10), \tg{chamnyi} (20), \tg{chamom} (30)…
+
+\item Hundreds: \tg{lvkin} (100); thousands: \tg{jarkin} (1,000); \tg{jari} (10,000); \tg{jari jari} (100,000).
+
+\end{itemize}
+\item \textbf{Joining counts:} \tg{gula} joins them: \tg{arigula akin} = 11, \tg{chamnyi gula akye} = 26.
+
+\item \textbf{Shape classifiers} replace the initial \tg{a} of the numeral, so the number word itself tells you what kind of thing is being counted (full table in Appendix \secref{B}). Examples: \tg{pv-} round (\tg{tape pvkin} one pumpkin), \tg{tak-} flat, \tg{bu-} long hollow, \tg{po-} long solid, \tg{so-} rope-like, \tg{bar-} coins and discs, \tg{bor-} paper and cloth, \tg{char-} small round, \tg{do-} / \tg{dor-} animals, \tg{lo-} days, \tg{le-} times.
+
+\item \textbf{Ordinals:} cardinal + \tg{jinv} (\tg{anyi jinv} second). For “first”, the word depends on the verb (\tg{atu} / \tg{acho} “at first”, \tg{kaatu} “seen first”).
+
+\item \textbf{Distributive:} \tg{+sak} (\tg{apple pusak} “one apple each”).
+
+\end{itemize}
+
+\begin{rulebox}{Rule}
+Numerals, classifier-numerals and ordinals are all \textbf{NUM}. A classifier-numeral is \textbf{one token} (\tg{dorkin}, \tg{pvnyi}, \tg{lonyi}).
+
+\end{rulebox}
+
+\clearpage
+\part{Writing Tagin}
+
+\section{The standard orthography (MRST)}\label{sec:4}
+
+The standard spelling is the \textbf{Modified Roman Script for Tagin (MRST)}, also known as the GinLish spelling. Every Tagin text prepared under this book \must{MUST} be written in MRST, or converted to it (Chapter \secref{5}), before it is segmented and annotated.
+
+\subsection{Letters}\label{sec:4.1}
+
+\begin{center}\tg{a b ch d e g h i j k l m n ng ny o p r s t u v w y}\end{center}
+
+Loanwords may also use \tg{f}, \tg{z}, and \tg{c} without a following \tg{h}. These letters \must{MUST NOT} be introduced into native words.
+
+\begin{longtable}{P{0.379}P{0.373}P{0.248}}
+\toprule
+\thead{Sound or feature} & \thead{Standard} & \thead{Not} \\
+\midrule
+\endhead
+\bottomrule
+\endfoot
+the seven vowels & \tg{a e i o u v w} &  \\
+mid front vowel [e] & \tg{e} &  \\
+schwa [ə] & \tg{v} & ə, and not \tg{e} (which is [e]) \\
+high central vowel [ɨ] & \tg{w} & v, ɨ, ii \\
+velar nasal [ŋ] & \tg{ng} & ŋ, q \\
+palatal nasal [ɲ] & \tg{ny} & ɲ, x \\
+palatal affricate [tɕ] & \tg{ch} & c \\
+long vowel & letter doubled: \tg{aa}, \tg{vv}, \tg{ww}… & a macron (ā) or a colon (a:) \\
+tone & not written & accents, numbers, backticks \\
+letter case & \textbf{all lowercase}, including names and acronyms & capitals \\
+quotation marks & straight \tg{"} and \tg{'} & “ ” ‘ ’ \\
+\end{longtable}
+
+\begin{rulebox}{Why lowercase?}
+Tagin has no tradition of capital letters, and different sources capitalise names inconsistently. Writing everything in lowercase removes a large source of spurious variation. Whether a word is a name is recorded by its tags (PROPN, and an entity label), not by its first letter.
+
+\end{rulebox}
+
+\subsection{Characters that must not appear}\label{sec:4.2}
+
+\begin{longtable}{P{0.677}P{0.323}}
+\toprule
+\thead{Found} & \thead{Replace with} \\
+\midrule
+\endhead
+\bottomrule
+\endfoot
+IPA \tg{ə} / \tg{ɨ} / \tg{ŋ} / \tg{ɲ} / \tg{ɑ} / \tg{ɔ} & \tg{v} / \tg{w} / \tg{ng} / \tg{ny} / \tg{a} / \tg{o} \\
+Cyrillic or Greek look-alike letters hidden inside Latin words (Cyrillic а, о, е; Greek ο, κ) & the Latin letter \\
+curly quotes & straight quotes \\
+zero-width characters (U+200B, U+200C, U+200D, U+FEFF), musical notes, emoji and other symbols & remove \\
+non-breaking and other special spaces & an ordinary space \\
+\end{longtable}
+
+Text \must{SHOULD} be stored in Unicode Normalization Form C (NFC).
+
+\subsection{Hyphen}\label{sec:4.3}
+
+A hyphen joins the parts of \textbf{one lexical unit}, and the result is \textbf{one token}:
+
+\begin{itemize}
+\item \textbf{Paired and reduplicated compounds:} \tg{si-donyi}, \tg{abu-tanyi}, \tg{atu-topo}, \tg{svching-panv}, \tg{nyiku-mvku}, \tg{agar-ayar}, \tg{haalung-haalung}; from the Bible review (R43): \tg{ajin-anying}, \tg{rinam-daknam}, \tg{ridung-singdung}, \tg{mvdur-ridur}, \tg{dvnam-tvngnam}, \tg{pwklin-yarlin}, \tg{loonyi-loum}, \tg{ribam-dakbam}, \tg{rinying-riru}, \tg{jwngka-daka}, \tg{mwnglwk-kaalwk}
+
+\item \textbf{Fixed names and terms:} \tg{donyi-polo}, \tg{poolu-alu}, \tg{atar-anya}
+
+\item \textbf{Compounds with} \textbf{\tg{polo}} \textbf{that do not mean “moon”:} \tg{tachi-polo} (kneecap), \tg{yaagam-polo} (skeletal), \tg{akio-polo}, \tg{takio-polo} (emaciated), \tg{rokpu-podo polo} (cockerel)
+
+\end{itemize}
+
+\begin{rulebox}{One hyphen in a Tagin word; foreign words keep theirs}
+\textbf{Native Tagin words.} A hyphen joins exactly \textbf{two} parts, so a Tagin word \must{MUST NOT} contain more than one hyphen. When a native compound has three or more parts, join the first two with a hyphen and write the rest as separate words: \tg{rokpu-podo polo} (cockerel), not \tg{rokpu-podo-polo}.
+
+\textbf{Foreign words} \must{MAY} \textbf{contain more than one hyphen.} A hyphenated foreign name or term keeps the hyphens of its source, one between each pair of parts, and stays \textbf{one token}: \tg{majar-i-sarip} (Mazar-i-Sharif), \tg{pruf-op-uvrk} (proof-of-work).
+
+\textbf{Abbreviations keep their original letters.} An abbreviation from English or another language is written as it is in the source language, in lowercase (§\secref{4.1}), with no hyphens: \tg{nft} (NFT), \tg{upi} (UPI), \tg{dna} (DNA), \tg{cd} (CD). It \must{MUST NOT} be respelled with letter names (\tg{en-ep-ti}, \tg{yu-pi-ai}, \tg{si-di}, \tg{sidi} are wrong).
+
+\textbf{A double hyphen is a typo.} Two hyphens next to each other (\tg{--}) are never correct inside a word: write one (\tg{boosik--bomik} → \tg{boosik-bomik}). No word begins or ends with a hyphen.
+
+\end{rulebox}
+
+Ordinary phrases \must{MUST NOT} be hyphenated, and an established two-part hyphenated compound \must{MUST NOT} be split.
+
+\section{Converting other spelling systems to the standard}\label{sec:5}
+
+Tagin has been written in at least four Roman-based systems. This chapter gives the rules for converting each one into MRST. Every example pair below is attested: the source form occurs in the source spelling and the standard form occurs in standard-spelled text.
+
+\subsection{From the Tagin dictionary and school-book spelling}\label{sec:5.1}
+
+\begin{longtable}{P{0.274}P{0.134}P{0.592}}
+\toprule
+\thead{Dictionary} & \thead{Standard} & \thead{Examples (dictionary → standard)} \\
+\midrule
+\endhead
+\bottomrule
+\endfoot
+\tg{e} [e] & \tg{e} & \textit{seene} → \tg{seenv} (the first \textit{e}), \textit{re} → \tg{re} (future marker) \\
+\tg{e} [ə] & \tg{v} & \textit{loke} → \tg{lokv}, \textit{ge} → \tg{gv}, \textit{ke} → \tg{kv}, \textit{be} → \tg{bv}, \textit{e} → \tg{v}, \textit{okke} → \tg{okv}, \textit{ale} → \tg{alv}, \textit{heye} → \tg{hvye}, \textit{ane} → \tg{anv}, \textit{nyime} → \tg{nyimv} \\
+\tg{v} [ɨ] & \tg{w} & \textit{elv} → \tg{vlw} (stone), \textit{lebv} → \tg{lvbw} (knee), \textit{hedv} → \tg{hwdw} (when) \\
+\tg{c} & \tg{ch} & \textit{acin} → \tg{achin} (food) \\
+\tg{am} (object marker) & \tg{vm} (also \tg{am}) & \textit{am} → \tg{vm} \\
+\end{longtable}
+
+\textbf{Exceptions.} The future marker stays \tg{re}, and the dictionary’s \textit{pe} is standard \tg{pv}.
+
+\begin{rulebox}{The mapping is not one-to-one}
+The dictionary’s \textit{e} is sometimes a true \tg{e}: \textit{seene} “tree” is standard \tg{seenv}, not \tg{svvnv} (a different word). Conversion \must{MUST} therefore consider \textbf{every} candidate spelling (each \textit{e} → \tg{e} or \tg{v}, each \textit{v} → \tg{v} or \tg{w}, \textit{c} → \tg{ch}) and keep only candidates that exist in the lexicon:
+
+\begin{itemize}
+\item exactly one attested candidate → convert (\textit{loke} → \tg{lokv}, \textit{telo} → \tg{tvlo}, \textit{teedo} → \tg{tvvdo});
+
+\item several attested candidates → a person decides from context;
+
+\item no attested candidate → keep the original and ask a speaker.
+
+\end{itemize}
+
+An automatic converter \must{SHOULD} implement exactly this procedure and report the second and third cases for human review.
+
+\end{rulebox}
+
+\subsection{From the “Mooya” Bible spelling to the “Mookwng” (standard) spelling}\label{sec:5.2}
+
+The two Tagin Bible translations follow different spelling traditions. A comparison of their vocabularies shows these systematic differences:
+
+\begin{longtable}{P{0.245}P{0.158}P{0.597}}
+\toprule
+\thead{Pattern} & \thead{How common} & \thead{Examples (Mooya → standard)} \\
+\midrule
+\endhead
+\bottomrule
+\endfoot
+\textbf{Restore initial} \textbf{\tg{h}} & very common & \tg{vbv} → \tg{hvbv}, \tg{vjak} → \tg{hvjak}, \tg{okv} → \tg{hokv}*, \tg{oogv} → \tg{hoogv}, \tg{vkv lvgabv} → \tg{hvkv lvga bv} \\
+Split joined phrases & common & \tg{ogulvgabv} → \tg{hugu lvga bv}, \tg{holvgavbolo} → \tg{ho lvga bv hvbolo}, \tg{oguaingbv} → \tg{hugu aing bv}, \tg{oguaingnv} → \tg{hugu aing nv} \\
+\tg{v} → \tg{w} & occasional & \tg{gvrja} → \tg{gwrja}, \tg{lvkcho} → \tg{lwkcho}, \tg{lvklin} → \tg{lwklin}, \tg{mvnglwk} → \tg{mwnglwk}, \tg{mvngpa} → \tg{mwngpa}, \tg{mvngnam} → \tg{mwngnam} \\
+\tg{o} → \tg{u} & occasional & \tg{lvko} → \tg{lvku}, \tg{nonyi} → \tg{nunyi}, \tg{nonu} → \tg{nunu}, \tg{oyi} → \tg{uyi} \\
+Vowel and consonant length & occasional & \tg{iki} → \tg{ikki}, \tg{rigvdogv} → \tg{rigvdoogv}, \tg{koching} → \tg{kooching} (also inside longer words: \tg{kochinglo} → \tg{koochinglo}), \tg{kokwng} → \tg{kookwng}, \tg{logo} → \tg{loogo}, \tg{lonyi} → \tg{loonyi}, \tg{sogv} → \tg{soogv}, \tg{dwlo} → \tg{dww lo}, \tg{dowa} → \tg{doww v} \\
+\tg{um} → \tg{vm} & rare & \tg{um} → \tg{vm} (the object marker and “that”) \\
+\end{longtable}
+
+* \tg{okv} “and then” (CCONJ) is also a real standard word. Restore the \tg{h} only where the Mooya text means \tg{hokv} “that one there” (DET), and decide from the parallel Mookwng verse.
+
+\textbf{The Mooya–Mookwng word list.} A list compiled from the two Bibles gives the Mookwng spelling of about 570 Mooya words and is used for conversion. It distinguishes a capitalised, sentence-initial form from the lowercase one (\textit{Vdwlo} “when” → \tg{hwdwlo}). Where the list contradicts a ruling of this book, the book wins: \tg{okv} stays \tg{okv} (R15), the plural marker stays \tg{vdw} (R16) and \tg{um} becomes \tg{vm} (R17); see R40.
+
+\subsection{From IPA or linguistic transcription}\label{sec:5.3}
+
+\tg{ə} → \tg{v}, \tg{ɨ} → \tg{w}, \tg{ŋ} → \tg{ng}, \tg{ɲ} → \tg{ny}, \tg{tɕ} / \tg{c} → \tg{ch}, \tg{dʑ} → \tg{j}; a long-vowel mark (\tg{ː}) → doubled vowel; tone marks → removed (tone is not written in MRST).
+
+\subsection{Loanwords}\label{sec:5.4}
+
+Loanwords are spelled the way Tagin speakers pronounce them (more samples in §\secref{D.4}):
+
+\begin{longtable}{P{0.194}P{0.291}P{0.515}}
+\toprule
+\thead{English sound} & \thead{Tagin} & \thead{Example} \\
+\midrule
+\endhead
+\bottomrule
+\endfoot
+f, ph & \tg{p} & \textit{selfie} → \tg{selpii}, \textit{wi-fi} → \tg{uai-pai}, \textit{phone} → \tg{pon} \\
+v & \tg{b} & \textit{avatar} → \tg{abatar}, \textit{vlog} → \tg{blog}, \textit{governor} → \tg{gobornor} \\
+z & \tg{j} & \textit{zoom} → \tg{juum}, \textit{zero} → \tg{jiro} \\
+schwa & \tg{v} & \textit{influencer} → \tg{influensvr}, \textit{metaverse} → \tg{metabvrs} \\
+th & \tg{t} or \tg{d} & \textit{hypothesis} → \tg{haipotvsis}, \textit{algorithm} → \tg{elgoridvm} \\
+w at the start of a word & \tg{u} & \textit{wi-fi} → \tg{uai-pai}, \textit{smartwatch} → \tg{smartuach} \\
+long vowels & doubled & \textit{meme} → \tg{miim}, \textit{reels} → \tg{riils} \\
+units of measure & as pronounced & \textit{kilometre} → \tg{kilomitar}, \textit{metre} → \tg{mitar}, \textit{feet} → \tg{pit}, \textit{miles} → \tg{mails} (R44) \\
+abbreviations & the original letters, lowercase & \textit{NFT} → \tg{nft}, \textit{UPI} → \tg{upi}, \textit{DNA} → \tg{dna}, \textit{CD} → \tg{cd}; never letter names such as \tg{en-ep-ti} (§\secref{4.3}) \\
+hyphenated foreign names and terms & keep every hyphen & \textit{Mazar-i-Sharif} → \tg{majar-i-sarip}, \textit{proof-of-work} → \tg{pruf-op-uvrk} (§\secref{4.3}) \\
+\end{longtable}
+
+Personal and place names follow the same rules: \textit{David} → \tg{devid}, \textit{Sophia} → \tg{sopia}, \textit{Itanagar} → \tg{itanagar}. Everything is lowercase.
+
+\subsection{From Galo spelling (for comparison only)}\label{sec:5.5}
+
+Galo \tg{q} = Tagin \tg{ng}, Galo \tg{x} = Tagin \tg{ny}, and Galo double consonants (\tg{okkv}) correspond to Tagin single consonants (\tg{okv}). The Galo backtick (a tone mark) has no Tagin equivalent.
+
+\begin{rulebox}{Rule}
+Galo text is \textbf{never} converted into Tagin. These correspondences are for aligning the two languages in parallel and comparative work (Appendix \secref{J}).
+
+\end{rulebox}
+
+\section{Spelling normalization}\label{sec:6}
+
+Normalization removes \textit{inconsistent spellings of the same word}. It never removes genuine variation between speakers (§\secref{6.2}) and never merges different words that happen to look alike (§\secref{6.3}).
+
+\subsection{Normalization table}\label{sec:6.1}
+
+Apply these as whole-token replacements: the form must not touch another letter or a hyphen on either side. The table applies to annotated text \textbf{and} to any parallel text in the same collection, at the same time.
+
+\begin{longtable}{P{0.276}P{0.187}P{0.537}}
+\toprule
+\thead{Variant(s)} & \thead{Standard} & \thead{Meaning / condition} \\
+\midrule
+\endhead
+\bottomrule
+\endfoot
+\tg{um} (meaning “that” or “yes”) & \textbf{\tg{vm}} & Only inside a phrase. The standalone dictionary word \tg{um} (“hold in the mouth”, “forget”) stays. \\
+\tg{vh} & \textbf{\tg{v}} & the subject / topic particle; \tg{hv} is a different particle and stays \\
+\tg{vla} & \textbf{\tg{hvla}} & “saying, speaking” \\
+\tg{helo} & \textbf{\tg{heloo}} & “hello” \\
+\tg{aalle} & \textbf{\tg{alle}} & “oh no!” \\
+\tg{polo} (moon, month) & \textbf{\tg{poolo}} & \tg{poolu} and \tg{poolo} are both valid dialect forms; for \tg{polo} in other compounds see §\secref{4.3} \\
+\tg{poolu alu} & \textbf{\tg{poolu-alu}} & the name of a day \\
+\tg{tani} & \textbf{\tg{tanyi}} & the ancestor Tani / Abotani \\
+\tg{bongv} & \textbf{\tg{boongv}} & “one who …”; also in \tg{atu boongv} “oneself” (R36) \\
+\tg{nonu} & \textbf{\tg{nunu}} & “you all”, also at the start of longer words: \tg{nonua} → \tg{nunua}, \tg{nonuno} → \tg{nununo} (R33) \\
+\tg{nonyi} & \textbf{\tg{nunyi}} & “you two” (R34) \\
+\tg{lvgabv} & \textbf{\tg{lvga bv}} & “because, for”, also in \tg{hugu lvga bv}, \tg{hvkv lvga bv} (R41) \\
+\tg{bunugv} / \tg{hugulo} / \tg{gvrila} / \tg{ngogv} & \textbf{\tg{bunu gv}} / \textbf{\tg{hugu lo}} / \textbf{\tg{gvri la}} / \textbf{\tg{ngo gv}} & “their” / “where” / (R41) / “my” \\
+\tg{ataranya} & \textbf{\tg{atar-anya}} & “last, end” \\
+\tg{ataranyabv} & \textbf{\tg{atar-anya bv}} & “the last one” \\
+\tg{tavk} & \textbf{\tg{tawk}} & windmill palm leaf (\textit{Trachycarpus fortunei}) \\
+\tg{adw} = plural marker & \textbf{\tg{vdw}} & e.g. \tg{ho vdw hv} “those…”, \tg{nyii vdw} “the people” \\
+\tg{adw gv} & \textbf{\tg{vdw gv}} & “their” \\
+\tg{adw} = “short” & \textbf{\tg{adww}} & dialect form \tg{adwng} \\
+\tg{vdwgv} / \tg{vdwgvlo} / \tg{vdwlo} & \textbf{\tg{vdw gv}} / \textbf{\tg{vdw gvlo}} / \textbf{\tg{vdw lo}} & the plural marker is always its own token \\
+\tg{nyi} meaning “person, people” & \textbf{\tg{nyii}} & the tests are in §\secref{11.1}, including the position tests R45–R48 \\
+\tg{nyi adw} & \textbf{\tg{nyii vdw}} & “the people” \\
+\tg{nyi mwnwng} / \tg{nyi mvnww} & \textbf{\tg{nyii mwnwng}} / \textbf{\tg{nyii mvnww}} & “everyone” \\
+\tg{nam} meaning “house” & \textbf{\tg{naam}} & \tg{nam so aato} → \tg{naam so aato} “come into the house” \\
+\tg{kunyibokar} & \textbf{\tg{kunyi-bokar}} & a paired compound (§\secref{4.3}) \\
+\tg{rokpu-podo-polo} & \textbf{\tg{rokpu-podo polo}} & “cockerel”; one hyphen at most (§\secref{4.3}) \\
+a \textbf{native} Tagin word with two or more hyphens & first two parts hyphenated, the rest separate words & e.g. \tg{rokpu-podo-polo} → \textbf{\tg{rokpu-podo polo}}. Hyphenated foreign names and terms keep all their hyphens: \tg{majar-i-sarip}, \tg{pruf-op-uvrk} (§\secref{4.3}) \\
+an abbreviation spelled with letter names & the original abbreviation, lowercase & \tg{en-ep-ti} → \textbf{\tg{nft}}, \tg{yu-pi-ai} → \textbf{\tg{upi}}, \tg{si-di} / \tg{sidi} → \textbf{\tg{cd}} (§\secref{4.3}) \\
+a double hyphen \tg{--} inside a word & one hyphen & a typo: \tg{boosik--bomik} → \textbf{\tg{boosik-bomik}} (§\secref{4.3}) \\
+\tg{mvnwng} & \textbf{\tg{mwnwng}} & “all”; both forms are correct, and the standard uses \tg{mwnwng} (R49) \\
+\tg{pinw} & \textbf{\tg{piinw}} & eight (R50) \\
+\tg{dogum bv} & \textbf{\tg{doogum bv}} & “stormy” (R50) \\
+\tg{hai} as the question particle & \textbf{\tg{ai}} & \tg{hai} is the shamanic word for water (R51) \\
+\tg{ai} meaning “heavy” & \textbf{\tg{aii}} & \tg{vii} is also correct (R53) \\
+\tg{ado} (come) & \textbf{\tg{aado}} & “has come” (R52) \\
+\tg{carkin} & \textbf{\tg{charkin}} & one small round thing; \tg{charking} is a variant (R50) \\
+any uppercase letter & lowercase & §\secref{4.1} \\
+\end{longtable}
+
+\subsection{Dialect variants: keep them as they are}\label{sec:6.2}
+
+These pairs \must{MUST NOT} be merged. Give them the \textbf{same tags}.
+
+\begin{longtable}{P{0.681}P{0.168}P{0.150}}
+\toprule
+\thead{Variants} & \thead{Meaning} & \thead{Tags} \\
+\midrule
+\endhead
+\bottomrule
+\endfoot
+\tg{ngunu} / \tg{ngulu} / \tg{ngun} / \tg{ngul} & we & PRON \\
+\tg{bulu} / \tg{bunu} & they & PRON \\
+\tg{mwnww} / \tg{mwlww} / \tg{mwlw} / \tg{mvnww} & everyone & PRON \\
+\tg{ngam} / \tg{ngom} & me, mine & PRON \\
+\tg{ajin} / \tg{ajen} & friend & NOUN, O \\
+\tg{amin} / \tg{amen} & name & NOUN \\
+\tg{mintam} / \tg{mintom} / \tg{mentom} & tell & VERB \\
+\tg{poolu} / \tg{poolo} & moon, month & NOUN \\
+\tg{nyibu} / \tg{nyubu} & priest, shaman & NOUN, CULT \\
+\tg{adww} / \tg{adwng} & short & ADJ \\
+\tg{aii} / \tg{vii} & heavy & ADJ \\
+\tg{charkin} / \tg{charking} & one small round thing (\tg{charkin} is the primary spelling) & NUM \\
+\tg{-ng} ending vs doubled vowel (\tg{kamdung} / \tg{kamduu}, \tg{vvming} / \tg{vvmii}, \tg{chvbwng} / \tg{chvbww}) & the same word & same tags \\
+month names: \tg{lwmi} / \tg{limi}, \tg{lvchar} / \tg{lwchar}, \tg{hilu} / \tg{hiil}, \tg{svngtv} / \tg{svvt}, \tg{para} / \tg{pwra}, \tg{ralw} / \tg{ralv} & Appendix \secref{C} & NOUN, DATE \\
+season names: \tg{dvra} / \tg{dwra}, \tg{dvrw} / \tg{dwrw} & winter, summer & NOUN, DATE \\
+the l / n, m / b, d / j, h / y, e / i, o / u and a / o alternations (§\secref{2.3}) & the same word & same tags \\
+\end{longtable}
+
+Only merge a pair if the normalization table (§\secref{6.1}) lists it.
+
+\subsection{Pairs that look alike but are different words: never merge}\label{sec:6.3}
+
+\begin{longtable}{P{0.376}P{0.624}}
+\toprule
+\thead{Pair} & \thead{Difference} \\
+\midrule
+\endhead
+\bottomrule
+\endfoot
+\tg{nam} / \tg{naam} & verbal-noun ending or “you” (object) vs “house” \\
+\tg{nam} / \tg{nom} & \tg{nam} is the verbal-noun ending or “you”; \tg{nom} is only “you” (object form) \\
+\tg{nyi} / \tg{nyii} & object marker for people vs “person” \\
+\tg{jinam} / \tg{jiinam} & “give” vs “plant crops” \\
+\tg{go} / \tg{gu} & two different determiners \\
+\tg{alo} / \tg{alu} & “bone; there” vs “day” \\
+\tg{doodo} / \tg{doopa} & two different tense forms \\
+\tg{hvjak} / \tg{sijak} & two different words for “now” (synonyms) \\
+\tg{so} / \tg{soka} & “here” vs “at this exact spot” \\
+\tg{aachi} / \tg{achi} & two different words \\
+\tg{pa} / \tg{paa} & particle, “having”, and the root “cut” vs “morning, bright” \\
+\tg{ai} / \tg{hai} & question particle or “elder sister” vs the shamanic word for water \\
+\tg{ai} / \tg{aii} & question particle or “elder sister” vs “heavy” \\
+\tg{okv} / \tg{hokv} & “and then” vs “that one there” \\
+\tg{polo} in compounds / \tg{poolo} & see §\secref{4.3} \\
+\tg{um} (hold in the mouth, forget) / \tg{vm} & see §\secref{6.1} \\
+\end{longtable}
+
+\clearpage
+\part{Segmentation}
+
+\section{Tokenization}\label{sec:7}
+
+\subsection{Rules}\label{sec:7.1}
+
+\begin{longtable}{P{0.719}P{0.281}}
+\toprule
+\thead{Rule} & \thead{Example} \\
+\midrule
+\endhead
+\bottomrule
+\endfoot
+Separate words at spaces. & \tg{ngo puri do .} → 4 tokens \\
+Every punctuation mark is its own token: \tg{, . ? ! ; : ( ) " '} and dashes. & \tg{vm , ngo chindo .} \\
+An ellipsis \tg{...} is three \tg{.} tokens; the single character \tg{…} is one token. & \tg{. . .} \\
+A hyphenated compound is \textbf{one} token. A native Tagin word contains at most one hyphen; a hyphenated foreign name or term is one token and keeps all its hyphens; an abbreviation is one token in its original letters (\tg{nft}) (§\secref{4.3}). & \tg{si-donyi} \\
+A classifier-numeral is one token (§\secref{3.6}). & \tg{dorkin}, \tg{pvnyi} \\
+Numbers written in digits are one token, including internal separators. & \tg{2024}, \tg{15}, \tg{1,000}, \tg{3.5} \\
+\textbf{Scripture references:} a single reference is one NUM token. A range is split into NUM + dash + NUM. & \tg{20:31}; \tg{3:21—4:13} → \tg{3:21 — 4:13}; \tg{3:1-12} → \tg{3:1 - 12} \\
+Currency amounts and abbreviations stay as written and are one token. & \tg{\$5}, \tg{st.}, \tg{d.c.} \\
+Web addresses, e-mail addresses, hashtags and user handles are one token each. & \tg{\#sidonyi}, \tg{@tagin} \\
+\end{longtable}
+
+\subsection{Particles are separate tokens}\label{sec:7.2}
+
+Tagin particles follow a word but are \textbf{written and tokenized separately}. This is the standard convention.
+
+\begin{longtable}{P{0.475}P{0.525}}
+\toprule
+\thead{Written joined (non-standard)} & \thead{Tokenized (standard)} \\
+\midrule
+\endhead
+\bottomrule
+\endfoot
+\tg{vdwgv} & \tg{vdw} + \tg{gv} \\
+\tg{vdwgvlo} & \tg{vdw} + \tg{gvlo} \\
+\tg{vdwlo} & \tg{vdw} + \tg{lo} \\
+\tg{atar-anyabv} & \tg{atar-anya} + \tg{bv} \\
+\tg{jisunyi}, \tg{pwknvyarnvnyi}, \tg{paulnyi} & \tg{jisu} + \tg{nyi}, \tg{pwknvyarnv} + \tg{nyi}, \tg{paul} + \tg{nyi} (R35) \\
+\tg{vngjire}, \tg{minjire} & \tg{vngji} + \tg{re}, \tg{minji} + \tg{re} (future \tg{re}, R37) \\
+\tg{vngroto}, \tg{linroto} & \tg{vngro} + \tg{to}, \tg{linro} + \tg{to} (command \tg{to}; \tg{ro} stays with the verb, R37) \\
+\tg{lvgabv}, \tg{bunugv}, \tg{hugulo}, \tg{gvrila}, \tg{ngogv} & \tg{lvga} + \tg{bv}, \tg{bunu} + \tg{gv}, \tg{hugu} + \tg{lo}, \tg{gvri} + \tg{la}, \tg{ngo} + \tg{gv} (R41) \\
+\tg{nonugv}, \tg{mwnwngnga}, \tg{naamlo} & \tg{nunu} + \tg{gv}, \tg{mwnwng} + \tg{nga}, \tg{naam} + \tg{lo} \\
+\end{longtable}
+
+\textbf{Names and} \textbf{\tg{nyi}}\textbf{.} A name and the marker \tg{nyi} are always two tokens, for people and for God alike: \tg{jisu nyi}, \tg{pwknvyarnv nyi}, \tg{kristo nyi}, \tg{meri nyi} (R35).
+
+\textbf{Lexicalised exceptions.} Some words have a particle permanently fused to them and are kept as single tokens: the possessive pronouns \tg{ngokv}, \tg{nokv}, \tg{noogv}; the word \tg{jire}, which stays one word when it stands alone; and \tg{adu roto}, which is written as it is (R37). A form is lexicalised when speakers treat it as one word and it appears as a headword or fixed form in the dictionary. When in doubt, split, and record the case for adjudication.
+
+\textbf{Words kept whole} (R42). These look like a word and a particle but are written as one word: \tg{hvla}, \tg{hvkv}, \tg{hvka}, \tg{vdw}, \tg{sinv}, \tg{nvdw}, \tg{kanw}, \tg{gvngv}, \tg{gvnga}, \tg{gvnam}, \tg{alvbv}, \tg{atugv}, \tg{arwnglo}, \tg{nyibv}, \tg{lakv}, \tg{sikunv}, \tg{minsunam}, \tg{mvngpunam}, \tg{vvsinam}.
+
+\textbf{Different words joined and apart} (R42). These are written joined or apart according to meaning, and both spellings stay as they are: \tg{hvbolo} / \tg{hv bolo}, \tg{hvnam} / \tg{hv nam}, \tg{hogv} / \tg{ho gv}, \tg{nyia} / \tg{nyi a}, \tg{nyika} / \tg{nyi ka}, \tg{nyilo} / \tg{nyi lo}, \tg{nyingv} / \tg{nyi ngv}, \tg{naama} / \tg{naam a}, \tg{soka} / \tg{so ka}, \tg{sika} / \tg{si ka}, \tg{sima} / \tg{si ma}, \tg{sire} / \tg{si re}, \tg{kano} / \tg{ka no}, \tg{kanam} / \tg{ka nam}, \tg{akoka} / \tg{ako ka}, \tg{aama} / \tg{aam a}, \tg{aadu} / \tg{a adu}, \tg{anw} / \tg{a nw}, \tg{anyia} / \tg{a nyia}, \tg{asia} / \tg{asi a}, \tg{aminv} / \tg{amin v}, \tg{lookv} / \tg{lo okv}, \tg{hala} / \tg{ha la}, \tg{yanam} / \tg{ya nam}, \tg{gvso} / \tg{gv so}, \tg{gvlaak} / \tg{gv laak}, \tg{lodvbv} / \tg{lo dvbv}, \tg{nyipamv} / \tg{nyipam v}, \tg{paadunv} / \tg{paa dunv}, \tg{ngonyia} / \tg{ngo nyia}, \tg{nonyia} / \tg{no nyia}.
+
+\textbf{Schemes that attach markers.} Some Tagin resources keep case markers \textit{attached} to the word (\tg{daporijo-lu}). To convert such data, split at the known marker boundary; the entity label stays on the content word and the marker is PART / O (§\secref{16}).
+
+\subsection{Data formats}\label{sec:7.3}
+
+An annotated token carries three layers: its \textbf{form}, its \textbf{part of speech} and its \textbf{entity label}. Any of the formats below \must{MAY} be used; they carry the same information and can be converted into one another without loss. Files \must{MUST} be UTF-8, in NFC, with one sentence per record.
+
+\subsubsection{CoNLL-U (recommended for archiving and exchange)}\label{sec:7.3.1}
+
+CoNLL-U is the format of the Universal Dependencies project. Each token is one line of ten tab-separated columns; sentences are separated by a blank line and preceded by comment lines. The POS tag goes in column 4 (UPOS), the entity label in column 10 (MISC) as \tg{NER=…}. Columns that are not annotated hold an underscore.
+
+\begin{Verbatim}[fontsize=\small,frame=leftline,framesep=8pt]
+# sent_id = example-001
+# text = takar puri do .
+# text_en = Takar studies.
+1    takar    _    PROPN    _    _    _    _    _    NER=B-PER
+2    puri    _    VERB    _    _    _    _    _    NER=O
+3    do    _    PART    _    _    _    _    _    NER=O
+4    .    _    PUNCT    _    _    _    _    _    NER=O
+\end{Verbatim}
+
+Recommended sentence comments: \tg{sent\_id} (unique and stable), \tg{text} (the sentence in MRST), \tg{text\_en} (English translation), and, where known, \tg{source}, \tg{register} and \tg{variety}.
+
+\subsubsection{JSON (for software pipelines)}\label{sec:7.3.2}
+
+A corpus is a list of sentences; each sentence is a list of tokens; each token has exactly the three fields \tg{word}, \tg{pos} and \tg{ner}.
+
+\begin{Verbatim}[fontsize=\small,frame=leftline,framesep=8pt]
+[[{"word": "takar", "pos": "PROPN", "ner": "B-PER"},
+  {"word": "puri",  "pos": "VERB",  "ner": "O"},
+  {"word": "do",    "pos": "PART",  "ner": "O"},
+  {"word": ".",     "pos": "PUNCT", "ner": "O"}]]
+\end{Verbatim}
+
+Write non-ASCII characters directly (not as \tg{\textbackslash{}u} escapes). Sentence metadata, when needed, is kept in a parallel list with the same order and the same sentence identifiers.
+
+\subsubsection{Parallel text}\label{sec:7.3.3}
+
+A parallel (bitext) file pairs each Tagin sentence with its translation, one pair per record, with the columns \tg{tagin} and \tg{english} (and further languages as needed). Spelling rules apply to the Tagin column only. The Tagin column \must{SHOULD} be identical to the tokenized sentence joined with single spaces, so that annotation and translation can always be re-aligned.
+
+\section{Sentence segmentation}\label{sec:8}
+
+\begin{enumerate}
+\item \textbf{One unit per sentence.} A sentence is a complete utterance. A dictionary headword, a title or a short phrase \must{MAY} stand alone as a sentence.
+
+\item \textbf{Every sentence ends with punctuation.} Use \tg{.} unless the text is clearly a question (\tg{?}) or an exclamation (\tg{!}). Where the source has no final punctuation, add \tg{.}.
+
+\item \textbf{Chants and verses} have no internal full stops, so split them into verse lines:
+
+\begin{itemize}
+\item Split at a comma that ends a line. A piece of fewer than three words stays attached to the next line.
+
+\item If there are no commas, split after the line-final verb or particle (\tg{laju}, \tg{laaju}, \tg{to}, \tg{riato}, \tg{bvju}).
+
+\item End each line with \tg{.}.
+
+\item A chant’s closing \textbf{reciter’s name} is its own sentence (\tg{takio soki .}).
+
+\end{itemize}
+\item \textbf{Quoted speech} stays inside the sentence that introduces it, with its quotation marks as separate tokens. A long quotation that contains several sentences is split at its own sentence boundaries.
+
+\item \textbf{No exact duplicates.} A released collection \must{MUST NOT} contain the same sentence twice with the same words \textit{and} the same tags. Genuine repetitions in a text (refrains, formulae) are kept once per collection and their frequency recorded in the metadata if it matters.
+
+\item \textbf{No invented entities.} Sentences generated from templates or by machine \must{MUST NOT} contain invented names of people, places or organisations. Synthetic sentences with real entities \must{MAY} be included only if they are labelled as synthetic in the data statement (Chapter \secref{20}).
+
+\end{enumerate}
+
+\clearpage
+\part{Part-of-Speech Tagging}
+
+\section{The tagset}\label{sec:9}
+
+The part-of-speech tagset is the \textbf{Universal POS tagset} (UPOS) of the Universal Dependencies project. Tagin uses \textbf{13} of its 17 tags.
+
+\begin{longtable}{P{0.104}P{0.580}P{0.316}}
+\toprule
+\thead{Tag} & \thead{What it covers in Tagin} & \thead{Examples} \\
+\midrule
+\endhead
+\bottomrule
+\endfoot
+\textbf{PART} & case markers, tense / aspect / mood markers, negation, topic, plural, question and discourse particles; the verbal-noun ending \tg{nam} & \tg{lo}, \tg{gv}, \tg{nyi}, \tg{vm}, \tg{do}, \tg{re}, \tg{ma}, \tg{vdw}, \tg{hv} \\
+\textbf{NOUN} & common nouns, including nouns formed from verbs; names of deities, spirits, festivals and rituals (§\secref{10.3}) & \tg{nyii}, \tg{naam}, \tg{isi}, \tg{donyi}, \tg{si-donyi} \\
+\textbf{VERB} & verbs, including verbs that follow another verb & \tg{kaagia}, \tg{puri}, \tg{jila}, \tg{dubv}, \tg{hvla} \\
+\textbf{PROPN} & names of people, places and organisations; names of tribes, communities, languages and religions & \tg{takar}, \tg{dapo}, \tg{tagin}, \tg{inglish} \\
+\textbf{PRON} & personal, question and quantifying pronouns & \tg{ngo}, \tg{nam}, \tg{bulu}, \tg{hvye}, \tg{mwnww} \\
+\textbf{DET} & demonstratives, the pointing word \tg{nga}, “a / one”, “all” & \tg{so}, \tg{ho}, \tg{nga}, \tg{go}, \tg{mwnwng} \\
+\textbf{ADJ} & adjectives & \tg{alv}, \tg{aii} / \tg{vii} (heavy), \tg{nutun} \\
+\textbf{ADV} & adverbs & \tg{hookv}, \tg{hvkam}, \tg{sije} \\
+\textbf{CCONJ} & conjunctions & \tg{okv}, \tg{hvbv}, \tg{jeka}, \tg{la} \\
+\textbf{NUM} & numerals, classifier-numerals, ordinals, digits, scripture references & \tg{akin}, \tg{dorkin}, \tg{2024}, \tg{3:16} \\
+\textbf{INTJ} & interjections, and \tg{vm} “yes” & \tg{alle}, \tg{heloo}, \tg{umbonika} \\
+\textbf{PUNCT} & punctuation & \tg{. , ?} \\
+\textbf{X} & foreign or abbreviated tokens that are not Tagin words & \tg{of}, \tg{st.}, \tg{\$5} \\
+\end{longtable}
+
+\subsection{Tags that Tagin does not use}\label{sec:9.1}
+
+\begin{longtable}{P{0.117}P{0.883}}
+\toprule
+\thead{UPOS tag Why} & \thead{it is not used, and what to use instead} \\
+\midrule
+\endhead
+\bottomrule
+\endfoot
+\textbf{ADP} & Tagin has no adpositions of its own: the words that translate English prepositions and postpositions are case particles → \textbf{PART}. \\
+\textbf{AUX} & Tense, aspect and mood are carried by particles → \textbf{PART}. A full verb that follows another verb stays \textbf{VERB}. \\
+\textbf{SCONJ} & Clause linkage is marked by particles after the verb (→ \textbf{PART}) or by coordinating words (→ \textbf{CCONJ}). \\
+\textbf{SYM} & Symbols are removed in normalization (§\secref{4.2}); currency amounts are \textbf{X}; mathematical signs in running text are \textbf{PUNCT}. \\
+\end{longtable}
+
+\begin{rulebox}{Rule}
+The tags ADP, AUX, SCONJ and SYM \must{MUST NOT} appear in Tagin data that conforms to this standard.
+
+\end{rulebox}
+
+\subsection{Converting from other tagsets}\label{sec:9.2}
+
+Older Tagin POS resources used other tagsets. Convert them like this:
+
+\begin{longtable}{P{0.358}P{0.642}}
+\toprule
+\thead{Old tag} & \thead{New tag} \\
+\midrule
+\endhead
+\bottomrule
+\endfoot
+ADP (“accusative”, “case”, “preposition”) & \textbf{PART} \\
+CONJ & \textbf{CCONJ} \\
+AUX & PART (a tense marker) or VERB (a verb that follows another verb) \\
+SCONJ & PART (a marker after the verb) or CCONJ (a linking word) \\
+PHRASE & split the phrase into tokens and tag each one \\
+“simple”, “past”, “present”, “tense” & PART for the marker token; VERB for the verb it follows \\
+NNP, NN, VB, JJ, RB and other Penn-style tags & the corresponding UPOS tag, then check the result against Chapter \secref{10} \\
+\end{longtable}
+
+\section{How to decide a POS tag}\label{sec:10}
+
+Ask these questions \textbf{in order}, and stop at the first “yes”:
+
+\begin{enumerate}
+\item \textbf{Is it punctuation?} → PUNCT
+
+\item \textbf{Is it a foreign or abbreviated token that is not a Tagin word} (\tg{of}, \tg{st.}, \tg{\$5})? → X
+
+\item \textbf{Is it a number, a classifier-numeral, an ordinal or a scripture reference?} → NUM
+
+\item \textbf{Is it an exclamation, or} \textbf{\tg{vm}} \textbf{meaning “yes”?} → INTJ
+
+\item \textbf{Is it a case, tense, aspect, mood, negation, topic, plural, question or discourse marker} (Appendix \secref{A})? → PART
+
+\item \textbf{Does it link clauses or nouns} (\tg{okv}, \tg{hvbv}, \tg{la} between nouns…)? → CCONJ
+
+\item \textbf{Does it stand in for a person or thing} (I, you, who, everyone…)? → PRON
+
+\item \textbf{Does it point to or quantify a noun} (this, that, a, all)? → DET
+
+\item \textbf{Is it the name of a deity, spirit, ancestral being, festival or ritual?} → NOUN (and usually CULT, §\secref{14.5})
+
+\item \textbf{Is it the name of a specific person, place, organisation, tribe, community, language or religion?} → PROPN
+
+\item \textbf{Is it an action or a state?} → VERB
+
+\item \textbf{Does it describe a noun?} → ADJ. \textbf{Does it describe a verb, an adjective or a whole clause?} → ADV
+
+\item \textbf{Otherwise} → NOUN
+
+\end{enumerate}
+
+\begin{rulebox}{Meaning decides}
+When a translation exists, tag each word by \textbf{what it means in the translation}. When there is no translation, use the readings and tests in Chapter \secref{11} and the word lists in Appendix \secref{A}. If the tag is still uncertain, mark the token as uncertain and send it to adjudication (§\secref{18.4}). Never guess.
+
+\end{rulebox}
+
+\subsection{PART}\label{sec:10.1}
+
+The full inventory is in Appendix \secref{A}. Specific rules:
+
+\begin{itemize}
+\item \tg{nyi} is the object / recipient marker for \textbf{people} (§\secref{3.2}). It is always PART.
+
+\item \tg{nam} right after a verb → PART (verbal-noun ending). \tg{nam} meaning “(to) you” → PRON (§\secref{3.3}).
+
+\item \tg{vdw} → PART, always its own token, NER always O.
+
+\item \tg{a}, \tg{ah} → PART.
+
+\item \tg{ai} → PART at the end of a sentence; NOUN for “elder sister”. “Heavy” is \tg{aii} / \tg{vii} → ADJ.
+
+\item \tg{nvngv} → PART when it links clauses; DET when it means “that” right after a noun.
+
+\item \tg{la} → PART, except between two nouns, names or pronouns, where it is CCONJ (§\secref{10.6}).
+
+\end{itemize}
+
+\subsection{VERB}\label{sec:10.2}
+
+\begin{itemize}
+\item Verbs that follow another verb stay VERB: \tg{kula}, \tg{jila}, \tg{dubv}, \tg{tvla}, \tg{hvla}.
+
+\item Verb + \tg{-nam} written as one word → VERB. Use NOUN only when the translation is a noun: \tg{mvvnam} “a lie”, \tg{dvnam} “food”.
+
+\item \textbf{Tag by what the translation says was done:} \tg{aaku} “visited”, \tg{vvdum} “met”, \tg{tvjii} “agree”, \tg{yaaro} “won”, \tg{sipa} “died”, \tg{chvbww} “hug”, \tg{hingia} “like”, \tg{aanwk} “approach”, \tg{aato} “please come”, \tg{dvki} “eat daily”.
+
+\end{itemize}
+
+\subsection{NOUN}\label{sec:10.3}
+
+\begin{itemize}
+\item \tg{nyii} (person), \tg{boongv} (one who…), \tg{donyi} (sun), \tg{poolu} / \tg{poolo} (moon, month), \tg{tawk} (palm leaf), \tg{ajin} / \tg{ajen} (friend), \tg{achi}, \tg{seeyu} (last night), and verbal nouns in \tg{-nam} when the translation is a noun.
+
+\item \tg{acham} → NOUN when it means “group, subset, cluster”.
+
+\item \tg{atar-anya} → NOUN when it stands alone (“the end”).
+
+\item \textbf{Names of deities, spirits, ancestral and mythological beings, festivals and rituals are NOUN}, carrying the entity label CULT: \tg{si-donyi}, \tg{abu-tanyi}, \tg{donyi uyu}, \tg{doring-chijing}, \tg{uyu}. These names are built from, and often identical to, ordinary Tagin nouns (\tg{donyi} “sun”, \tg{uyu} “spirit”), so they share the tag NOUN; the entity label records that they are names.
+
+\item \textbf{Everyday words are NOUN even when they look like names or are loanwords:} \tg{pvga} (a hornbill), \tg{tador} (earthworm), \tg{school}, \tg{sipai} (army), \tg{hospetal}, \tg{elekson}, \tg{sikitwri} (secretary), \tg{gobornor} (governor), \tg{yabin} (goat, donkey).
+
+\item Kinship terms and titles are NOUN (\tg{abu}, \tg{achi}, \tg{axi}), also when they stand before a name (§\secref{15.3}).
+
+\end{itemize}
+
+\subsection{PROPN}\label{sec:10.4}
+
+\begin{itemize}
+\item \textbf{Names of people, places and organisations}, including every word of a multi-word name (\tg{rajiv gandhi university}: three PROPN).
+
+\item \textbf{Tribe and community names:} \tg{tagin}, \tg{galo}, \tg{nyishi}, \tg{adi}, \tg{apatani}.
+
+\item \textbf{Religion names:} \tg{donyi-polo} as the name of the faith.
+
+\item \textbf{Language names} (\tg{inglish}, \tg{french}) → PROPN with NER O.
+
+\item \textbf{Names of foreign peoples and groups} (\tg{jius} Jews, \tg{jentail} Gentiles) → PROPN with NER O.
+
+\item \textbf{Never PROPN:} adjectives like \tg{sanga-hara} (disappointed), \tg{dumda-tabyar} (busy), \tg{mooya-moi} (embarrassed); the interjection \tg{umbonika} (thank you); verbs like \tg{rima}, \tg{aato}, \tg{kaaria}; paired chant words and ritual compounds that do not name a specific being, place or group: tag these by their meaning, usually NOUN or VERB.
+
+\end{itemize}
+
+\begin{rulebox}{Rule}
+A PROPN token with entity label O is allowed only for a language name or the name of a foreign people or group. Every other PROPN is inside an entity.
+
+\end{rulebox}
+
+\subsection{PRON, DET, ADJ, ADV}\label{sec:10.5}
+
+\begin{itemize}
+\item \textbf{PRON:} personal pronouns and their object and possessive forms; question words; indefinites (§\secref{3.3}; §\secref{A.3}). \tg{nam} “(to) you” → PRON. \tg{nga} “me / my” → PRON; \tg{nga} pointing back to a noun → DET (§\secref{3.5}). \tg{ngom} is never ADJ.
+
+\item \textbf{DET:} \tg{ngv}, \tg{so} (this; here), \tg{si}, \tg{ho}, \tg{gu}, \tg{go}, \tg{hokv}, \tg{olo}, \tg{tolo}, \tg{bolo} (also when it means “if” after a verb), \tg{hvkv}, \tg{hoka}, \tg{hogu}, \tg{hvmi}, \tg{hookv}, \tg{boolo}, \tg{golo}, \tg{hvv}, \tg{mwnwng} (all). \tg{go} / \tg{gu} “a, one” → DET.
+
+\item \textbf{ADJ:} \tg{alv}, \tg{aku} (one, some), \tg{ao}, \tg{kama}, \tg{nama}, \tg{aama}, \tg{nyigam}, \tg{ugu}, \tg{gulo}, \tg{nyuma}, \tg{nyiba}, \tg{bilv}, \tg{arv}; \tg{aii} / \tg{vii} “heavy”, \tg{nutun} “new”, \tg{dvpu} “tasty”, \tg{agar-ayar} “tired”, \tg{ako} “one (of)”, \tg{angin-ayok} “countless”, \tg{sanga-hara} “disappointed”. \tg{atar-anya} directly before a noun → ADJ (“last”).
+
+\item \textbf{ADV:} \tg{gubv}, \tg{achvlv}, \tg{alvbv}, \tg{dunv}, \tg{kai}, \tg{soka}, \tg{alvnv}, \tg{mare}, \tg{gunv}, \tg{soka} (at this exact spot), \tg{ribo}, \tg{rimu}, \tg{maadu}, \tg{hookv} “later”, \tg{hvkam} “how”, \tg{takbv} “towards”, \tg{sije} “now”, \tg{yaagu} “a lot”.
+
+\end{itemize}
+
+\subsection{CCONJ, NUM, INTJ}\label{sec:10.6}
+
+\begin{itemize}
+\item \textbf{CCONJ:} always \tg{okv}, \tg{hvbv}, \tg{hvka}, \tg{jeka} (“but / also”), \tg{nyila}, \tg{namv}, \tg{gvla}, \tg{gola}, \tg{ola}, \tg{jebv}, \tg{gvbv}, \tg{nvpvla}; \tg{kam} when it links two clauses (“if”). After a verb, \tg{kam} is VERB.
+
+\item \textbf{\tg{la}} \textbf{between two nouns, names or pronouns} → \textbf{CCONJ} (\tg{tara la tapa}), but not after a question word. Otherwise \tg{la} → PART.
+
+\item \textbf{NUM:} numerals, classifier-numerals, ordinals, digits, scripture references; \tg{acham} when it means “ten”.
+
+\item \textbf{INTJ:} \tg{vm} “yes” (clause-initial and followed by a comma), \tg{heloo}, \tg{alle}, \tg{anyung}, \tg{umbonika}, \tg{haalung-haalung}. INTJ always has NER O.
+
+\end{itemize}
+
+\section{Words with more than one reading}\label{sec:11}
+
+Tag these words \textbf{by meaning}. Use the translation when one exists.
+
+\subsection{\textbf{\tg{nyi}} and \textbf{\tg{nyii}}}\label{sec:11.1}
+
+\begin{longtable}{P{0.406}P{0.594}}
+\toprule
+\thead{Reading → spelling and tag} & \thead{How to tell / examples} \\
+\midrule
+\endhead
+\bottomrule
+\endfoot
+object or recipient marker for a person → \tg{nyi}, PART & It follows the person it marks: \tg{nyii mwlww takar nyi kaagia do} “everyone likes \textbf{Takar}”; \tg{yaro nyi isi jito} “give water \textbf{to Yaro}”. \\
+person, people → \tg{nyii}, NOUN & The translation has “person, people, man, everyone, anyone, someone”. Patterns: \tg{nyii mwnww} / \tg{mwlww} / \tg{mwnwng} “everyone”; \tg{X nv nyii} “a person who is X” (\tg{nyikki nv nyii} “the wise man”); \textit{verb} + \tg{nv nyii} (\tg{ngui pyoknv nyii} “fish dealer”); \tg{ho} / \tg{so} / \tg{si} / \tg{hvkv nyii} “that / this / such person”; \tg{nyii kvbi} “other people”; \tg{nyii aku} “anyone”; \tg{nom nyii kaapv nv ri?} “did anybody see you?” \\
+\end{longtable}
+
+\begin{rulebox}{Without a translation}
+In chants and narratives without a translation, \tg{nyi} that is \textit{not} directly after a person’s name, a pronoun or a noun for a person, and that stands where a noun is expected (as subject, before a determiner, or before \tg{vdw}), means “people”: write \tg{nyii} and tag NOUN.
+
+\end{rulebox}
+
+\begin{rulebox}{Position tests (R45–R48)}
+Apply these tests in order; they settle almost every case before the translation is needed.
+
+\begin{enumerate}
+\item \textbf{Directly after a person’s name, a pronoun (also its object form:} \textbf{\tg{bunua}}\textbf{,} \textbf{\tg{nunua}}\textbf{) or a kinship term} it is the marker \tg{nyi}: \tg{jisu nyi}, \tg{pwknvyarnv nyi}, \tg{takar nyi}, \tg{bunu nyi}, \tg{abu nyi}. A country, team or agency acting as a person counts as a name: \tg{india nyi}, \tg{polis nyi}. This test comes first.
+
+\item \textbf{At the start of a clause}, that is first in the sentence or right after a comma, colon, semicolon, quotation mark, \tg{!} or \tg{?}, it is \tg{nyii}: \tg{, nyii ako jisu nyi minto} “a man said to Jesus”; \tg{" nyii gv hugu go rinyu manamv} “what people cannot do” (R45).
+
+\item \textbf{Before a word that counts, groups or points at it}, namely \tg{mwnwng}, \tg{mwnww}, \tg{mwlww}, \tg{mvnww}, the plural \tg{vdw} or \tg{hvdw} (also \tg{-a}, \tg{-v}, \tg{-gv}), \tg{gwdw}, \tg{kvbi}, \tg{aku}, \tg{ako}, \tg{angv} or \tg{achialv}, it is \tg{nyii}: \tg{nyii hvdwa} “the people”, \tg{nyii ako} “a certain man”, \tg{nyii angv} “that man” (R46).
+
+\item \textbf{Before a case or topic particle} (\tg{v}, \tg{hv}, \tg{gv}, \tg{nga}, \tg{vm}) \textbf{or at the end of the sentence}, and \textbf{before a determiner or a number} (\tg{go}, \tg{gunv}, \tg{ngv}, \tg{akin}, \tg{anyi}, \tg{mego}, \tg{dvdv}), it is \tg{nyii}, because only a noun takes these: \tg{kvgonv nyii v amw v lvngtak} “the people who hear the word gladly”; \tg{kvvbi nyii gv lvga bv riji} “do it for other people” (R47).
+
+\item \textbf{After} \tg{ho}, \tg{so}, \tg{si}, \tg{hvkv}, \tg{hoka} or \tg{kvvbi} “other” it is \tg{nyii} “that / this / such / other person”.
+
+\item \textbf{After a word ending in} \textbf{\tg{-nv}} (“one who…”) \textbf{or after a possessive} (\tg{X gv}, \tg{ngoogv}, \tg{ninyigv}, \tg{soogv}) it is \tg{nyii}: \tg{alv manv nyii nga} “the wicked man”, \tg{hvkvnv nyii} “such a person”, \tg{ngoogv nyii} “my people”. The marker never follows a possessive (R48).
+
+\item Otherwise decide by meaning, using the table above.
+
+\end{enumerate}
+
+\end{rulebox}
+
+\subsection{Other words}\label{sec:11.2}
+
+\begin{longtable}{P{0.153}P{0.305}P{0.541}}
+\toprule
+\thead{Word} & \thead{Reading → tag} & \thead{How to tell / example} \\
+\midrule
+\endhead
+\bottomrule
+\endfoot
+\textbf{\tg{vm}} & object marker, “that” → PART & \tg{vm leeto} “cuff him”, \tg{takar vm} \\
+ & “yes” → INTJ & clause-initial and followed by a comma: \tg{vm , ngo ngo gv napum vm kaagia do .} “yes, I like my nose” (the first \tg{vm} is “yes”, the second is the object marker) \\
+\textbf{\tg{la}} & “and” between nouns, names or pronouns → CCONJ & \tg{tara la tapa} \\
+ & after a verb or clause → PART & \tg{ngo bvmw la doodu} \\
+\textbf{\tg{acham}} & group, subset, cluster → NOUN & \tg{nyii acham gu} “a group of people” \\
+ & ten → NUM & \tg{bww ayu acham apo lo naam aapa} “he came home at ten” \\
+ & sleep → VERB & \tg{anga acham toh} “make the baby sleep” \\
+\textbf{\tg{ai}} & sentence particle → PART; “elder sister” → NOUN & \tg{ngo gv ai aado} “my elder sister has come” \\
+\textbf{\tg{aii} / \tg{vii}} & “heavy” → ADJ & \tg{vlw si aii do} “the stone is heavy” \\
+\textbf{\tg{nam}} & verbal-noun ending → PART; “(to) you” → PRON; misspelled “house” → correct to \tg{naam} & \tg{aaku nam} “the visiting” / \tg{nam ngo kaacham do} “I like you” / \tg{naam so aato} “come into the house” \\
+\textbf{\tg{nga}} & “me, my” → PRON; pointing back to the noun before it → DET & \tg{nga issi miang go jito} “give me some water” / \tg{ginchi naptw nga gamro} “the ginchi’s mouth has been sealed” \\
+\textbf{\tg{bolo}} & DET in every use, including “if” after a verb & \textit{Nyido oobolo, ngonu eema rey} “if it rains, we will not go” (R12) \\
+\textbf{\tg{kam}} & after a verb → VERB; linking two clauses, “if” → CCONJ & \tg{no arw-subu vm jida kam} / \tg{tara no hvnv nyilo kam ngo aama re} \\
+\textbf{\tg{atar-anya}} & before a noun → ADJ; alone → NOUN & \tg{atar-anya hupta} “last week” / \tg{atuake lokv atar-anya} “from first to last” \\
+\textbf{\tg{nvngv}} & clause linker → PART; “that” after a noun → DET & \tg{rokpu nvngv} “that rooster” \\
+\textbf{\tg{donyi}} & the sun → NOUN, O; the Sun deity → NOUN, CULT & \tg{donyi v poklin puku} “the sun has risen” / \tg{donyi uyu} “the Sun deity” (§\secref{14.5}) \\
+\textbf{\tg{poolu}} \textbf{/} \textbf{\tg{poolo}} & the moon → NOUN, O; month → NOUN, inside a DATE & \tg{no poolu vm kila re?} (the moon itself) / \tg{limi poolu} “the month Limi” \\
+\textbf{\tg{seeyu}} & “last night” → NOUN, B-DATE & \tg{seeyu ngo dakyin la} “I was standing \textbf{the whole night}”. The translation of \tg{ngo seeyu iji hamma la} as “in a dream” is loose: \tg{seeyu} is still the time word. \\
+\textbf{\tg{takar}} & personal name → PROPN; star → NOUN & \tg{takar gv amin} “the star’s name” \\
+\textbf{\tg{okv}} \textbf{/} \textbf{\tg{hokv}} & “and then” → CCONJ / “that one there” → DET & §\secref{5.2} \\
+\textbf{\tg{ho}}\textbf{,} \textbf{\tg{nom}}\textbf{,} \textbf{\tg{ram}}\textbf{,} \textbf{\tg{siyum}}\textbf{,} \textbf{\tg{seema}} & the ordinary word vs a name or homograph & \tg{ho chi min siti} and \tg{nom pen} are names (PROPN, LOC); \tg{siyum} “tonight” is NOUN (and also a place name, LOC); \tg{seema} “dead body” is NOUN \\
+\textbf{\tg{siliguri}} & a being in chants → NOUN, CULT; the city → PROPN, LOC & decide from the passage: chant context → CULT \\
+\textbf{\tg{dugi}}, \tg{dulom} and other clan names & clan → PROPN, CULT; part of a person’s name → PROPN, PER; village → PROPN, LOC & \tg{takar dugi} = B-PER I-PER (§\secref{E.2}) \\
+\end{longtable}
+
+\clearpage
+\part{Named-Entity Tagging}
+
+\section{The named-entity scheme}\label{sec:12}
+
+\subsection{Labels}\label{sec:12.1}
+
+\begin{itemize}
+\item \textbf{BIO:} \tg{B-TYPE} begins an entity, \tg{I-TYPE} continues it, and \tg{O} marks a token outside any entity.
+
+\item An \tg{I-X} token \must{MUST} follow a \tg{B-X} or \tg{I-X} of the same type.
+
+\item Entities are \textbf{flat}: they never overlap, never nest, and never cross a sentence boundary. Each token gets exactly one label.
+
+\item \textbf{Particles are never inside an entity:} \tg{takar nyi} → \tg{takar/B-PER nyi/O}. The only function words that may be inside an entity are those that are part of a name itself, such as the English \tg{and} or \tg{of} in an organisation’s official name.
+
+\end{itemize}
+
+\subsection{Types}\label{sec:12.2}
+
+\begin{longtable}{P{0.087}P{0.614}P{0.299}}
+\toprule
+\thead{Type} & \thead{What it covers} & \thead{Examples} \\
+\midrule
+\endhead
+\bottomrule
+\endfoot
+\textbf{PER} & real people, living or historical, named individually & \tg{takar}, \tg{geeta sharma}, \tg{jisu kristo} \\
+\textbf{LOC} & places and geographic features: villages, towns, districts, states, countries, rivers, lakes, mountains, waterfalls & \tg{daporijo}, \tg{upper subansiri}, \tg{jerusalem} \\
+\textbf{ORG} & institutions, companies, platforms, government bodies, councils, schools, churches as institutions & \tg{rajiv gandhi university}, \tg{facebook} \\
+\textbf{DATE} & days, months, seasons, years, times of day, dates, clock times and durations & \tg{limi poolu}, \tg{2024 anying}, \tg{aaru} \\
+\textbf{CULT} & culturally significant entities: deities and spirits, mythological beings, rituals and festivals, traditional roles, tribes and clans, cultural artifacts; animals and plants \textbf{in a ritual or symbolic context} & \tg{si-donyi}, \tg{nyibu}, \tg{abu-tanyi}, \tg{tagin} \\
+\end{longtable}
+
+\subsection{Span principles}\label{sec:12.3}
+
+\begin{enumerate}
+\item \textbf{Mark the whole name, and only the name.} A multi-word name is one span: \tg{upper/B-LOC subansiri/I-LOC}. Particles, case markers and punctuation that follow the name are O.
+
+\item \textbf{Longest name wins.} When a name contains another name, mark only the outer one with the outer type: \tg{rajiv gandhi university} is one ORG span, not a PER inside an ORG (§\secref{15.1}).
+
+\item \textbf{Coordinated names are separate spans:} \tg{tara/B-PER la/O tapa/B-PER}.
+
+\item \textbf{Adjacent entities of the same type} are separated by starting the second with \tg{B-}: two people named one after the other without a conjunction are \tg{B-PER B-PER}, not \tg{B-PER I-PER}, unless they are one person’s name.
+
+\item \textbf{Tag the kind of thing the name names.} A place name stays LOC even when it stands for the people or government of that place; a homograph that names a different thing gets that thing’s type (§\secref{15.2}).
+
+\end{enumerate}
+
+\section{How to decide an entity tag}\label{sec:13}
+
+Ask these questions \textbf{in order}, and stop at the first “yes”:
+
+\begin{enumerate}
+\item \textbf{Is the token a particle, pronoun, conjunction, determiner, punctuation or interjection?} → O. (The only exception is a function word that belongs to an official name, §\secref{12.1}.)
+
+\item \textbf{Is it a real person, living or historical?} → PER. Mythological, ancestral and spiritual beings → CULT.
+
+\item \textbf{Is it a place?} → LOC. A place that begins an organisation’s name is part of the ORG span when it belongs to the official name.
+
+\item \textbf{Is it an institution, company, platform or government body?} → ORG.
+
+\item \textbf{Does it locate something in time} (a day, month, season, year, time of day, date, duration)? → DATE.
+
+\item \textbf{Does it carry cultural, ritual or symbolic meaning} \textbf{\textit{in this sentence}}\textbf{?} → CULT.
+
+\item \textbf{Otherwise} → O.
+
+\end{enumerate}
+
+\begin{rulebox}{The context test for CULT}
+The same word can be CULT in one sentence and O in another. Everyday animals, food, plants, body parts, tools and natural objects are \textbf{O}. They become CULT only when the sentence is about a ritual, a sacrifice, an offering, a deity or a sacred practice.
+
+\begin{itemize}
+\item \tg{subu} sacrificed at \tg{si-donyi} → CULT; \tg{subu} grazing → O.
+
+\item \tg{donyi uyu} “the Sun deity” → CULT; \tg{donyi v poklin puku} “the sun has risen” → O.
+
+\item \tg{napum} “nose”, \tg{ngui} “fish” at the market, \tg{addin} “meat” being cooked → O.
+
+\end{itemize}
+
+\end{rulebox}
+
+\section{The entity types}\label{sec:14}
+
+\subsection{PER}\label{sec:14.1}
+
+\begin{itemize}
+\item \textbf{Personal names}, with a full name as one span: \tg{takar}, \tg{yania dubi}, \tg{geeta sharma}, \tg{tanyi dugi dulom}, \tg{jisu kristo}.
+
+\item A reciter’s name at the end of a chant (\tg{takio soki}) → PER.
+
+\item A clan name that is part of a person’s name → inside the PER span (\tg{takar/B-PER dugi/I-PER}).
+
+\item A title directly before a name belongs to the span when the two together form the name by which the person is known (§\secref{15.3}).
+
+\item \textbf{Not PER:} kinship terms on their own (\tg{abu} father, \tg{ai} elder sister); groups of people (\tg{jius}, \tg{jentail}); the particle after a name; ancestral and mythological beings (→ CULT).
+
+\end{itemize}
+
+\subsection{LOC}\label{sec:14.2}
+
+\begin{itemize}
+\item \textbf{Places:} villages, towns, circles, districts, states, countries, continents, rivers, lakes, mountains, passes, waterfalls: \tg{daporijo}, \tg{dapo}, \tg{itanagar}, \tg{arunachal pradesh}, \tg{upper subansiri}, \tg{nyemv kardum}, \tg{anv nungring}, \tg{jerusalem}, \tg{nom pen}, \tg{nyumchi-nyumtv}.
+
+\item A multi-word place name is one span, including a generic word that is part of the name (\tg{dibang valley}, \tg{west siang}).
+
+\item A place that is the site of an organisation but not part of its name is a separate LOC span.
+
+\item Gazetteer: §\secref{D.3}.
+
+\end{itemize}
+
+\subsection{ORG}\label{sec:14.3}
+
+\begin{itemize}
+\item \textbf{Institutions, schools, colleges, universities, hospitals, banks, government offices, councils, political parties, churches as institutions, companies and online platforms:} \tg{rajiv gandhi university}, \tg{nerist}, \tg{state bank of india itanagar}, \tg{tcs}, \tg{facebook}.
+
+\item The whole official name is one span, including any place in the name: \tg{pasighat/B-ORG municipal/I-ORG council/I-ORG}.
+
+\item Generic mentions (“the school”, “the government”) without a name are O.
+
+\item Organisation names \must{MUST NOT} be invented or generated from templates (Chapter \secref{8}).
+
+\end{itemize}
+
+\subsection{DATE}\label{sec:14.4}
+
+\begin{longtable}{P{0.365}P{0.635}}
+\toprule
+\thead{Pattern} & \thead{Tagging} \\
+\midrule
+\endhead
+\bottomrule
+\endfoot
+day, time and season words & \tg{alu} (day), \tg{alo}, \tg{apo} (hour, time), \tg{aaru} / \tg{aru}, \tg{meeru}, \tg{anying} (year), \tg{selu} (today), \tg{aryum} (night), \tg{svlu} → B-DATE \\
+\textbf{month name +} \textbf{\tg{poolu}} \textbf{/} \textbf{\tg{poolo}} & one span: \tg{limi/B-DATE poolu/I-DATE} (month names: Appendix \secref{C}) \\
+\tg{aari poolu} “next month”, \tg{mvnying anying} “last year” & B-DATE I-DATE \\
+\tg{poolu-alu} (a named day) & one token, B-DATE \\
+\tg{poolu pwom} / \tg{poolu pwnyi} (moon phases used as times) & \tg{poolu/B-DATE pwom/I-DATE} \\
+year + \tg{anying} & \tg{2024/B-DATE anying/I-DATE} \\
+number + \tg{tarwk} + \tg{alu} & \tg{12/B-DATE tarwk/I-DATE alu/I-DATE} \\
+clock time & \tg{ayu/B-DATE acham/I-DATE apo/I-DATE} (“at ten o’clock”) \\
+number + \tg{anying} & \tg{acham/B-DATE anying/I-DATE} (“ten years”) \\
+named days & \tg{gumpu alu}, \tg{chvngtum alu}, \tg{dootv alu}, \tg{doogum alu}, \tg{karbu alu} → B-DATE I-DATE \\
+“one day, some day” & only the day word is DATE: \tg{alu/B-DATE gunyi/O} \\
+“half an hour” & \tg{apo/B-DATE tuugu/I-DATE} \\
+day-counting numerals & \tg{lonyi} (two days) → B-DATE \\
+a festival used as a point in time & the festival name stays CULT: \tg{si-donyi/B-CULT lo/O} “at Si-Donyi” \\
+\end{longtable}
+
+\textbf{Particles between date parts are O,} so one date can form several spans: \tg{2024/B-DATE anying/I-DATE gv/O limi/B-DATE poolu/I-DATE} (Appendix \secref{F}).
+
+\subsection{CULT}\label{sec:14.5}
+
+\textbf{Include:}
+
+\begin{itemize}
+\item \textbf{Tribes, clans and communities:} \tg{tagin}, \tg{galo}; the clan names listed in §\secref{E.2}.
+
+\item \textbf{Religion, deities, spirits and mythological beings:} \tg{si-donyi}, \tg{donyi-polo}, \tg{uyu}, \tg{abu-tanyi}, \tg{atu-topo}, \tg{atu-sii}, \tg{riumching}, \tg{riumdo}, \tg{doring-chijing}, \tg{donyi uyu}, and every name in §\secref{D.1}.
+
+\item \textbf{Rituals, festivals and practices:} \tg{si-donyi} (the festival, 3–6 January), \tg{mwra-keki}, \tg{gionam-jarnam}.
+
+\item \textbf{Traditional roles and institutions:} \tg{nyibu} (priest, shaman), \tg{doopam} (village council).
+
+\item \textbf{Ritual-register words} (§\secref{D.2}): \tg{vjwng} (ritual “sun”), \tg{svnyi} (ritual “mithun”).
+
+\item \textbf{Cultural artifacts:} \tg{svching-panv}, \tg{oppo} (as a ritual offering), \tg{vjing}, \tg{bvknyi} (lady’s walking stick), \tg{oriok}.
+
+\item \textbf{Animals, plants and food in a ritual or symbolic role:} the mithun, pig or fowl of a sacrifice; an offering; an omen animal.
+
+\end{itemize}
+
+\textbf{Exclude (O):}
+
+\begin{itemize}
+\item \textbf{Standalone} \textbf{\tg{donyi}}\textbf{,} \textbf{\tg{poolu}} \textbf{and} \textbf{\tg{poolo}} in their literal sense (the sun, the moon). They are CULT only in a multi-word divine name (\tg{donyi uyu}, \tg{donyi-polo}) or when the sentence addresses or worships them as deities.
+
+\item \textbf{Everyday uses of animals, food, plants and body parts} (\tg{subu} grazing, \tg{ngui} fish at the market, \tg{addin} meat being cooked, \tg{napum} nose).
+
+\item \textbf{\tg{iji}} (clothes), \textbf{\tg{tawk}} (palm leaf) and other ordinary objects.
+
+\item \textbf{Language names} (\tg{inglish}, \tg{french}) and \textbf{names of foreign peoples} (\tg{jius}, \tg{jentail}).
+
+\item Kinship terms, interjections and ordinary nouns: \tg{alle} (interjection), \tg{ajen} / \tg{ajin} (friend).
+
+\end{itemize}
+
+\section{Difficult entity cases}\label{sec:15}
+
+This chapter settles the cases on which careful annotators most often disagree. Each rule is chosen so that two annotators working independently will reach the same answer.
+
+\subsection{Names inside names}\label{sec:15.1}
+
+Only the outermost name is marked, with the type of the whole.
+
+\begin{example}
+\exline{rajiv/PROPN/B-ORG \es gandhi/PROPN/I-ORG \es university/PROPN/I-ORG}
+\exline{state/PROPN/B-ORG \es bank/PROPN/I-ORG \es of/PROPN/I-ORG \es india/PROPN/I-ORG \es itanagar/PROPN/I-ORG}
+\end{example}
+
+\tg{rajiv gandhi} is not marked PER and \tg{india} is not marked LOC inside these names. A festival named after a deity, or a village named after a clan, is marked with the type of the festival (CULT) or the village (LOC).
+
+\subsection{Metonymy and homographs}\label{sec:15.2}
+
+\begin{itemize}
+\item \textbf{A place name keeps LOC} when it stands for the people, the government or a team of that place: \tg{itanagar} “the government in Itanagar” → LOC.
+
+\item \textbf{An organisation name keeps ORG} when it stands for its building or campus: “at the hospital \textit{X}” → ORG.
+
+\item \textbf{A homograph} that names a different thing is tagged by what it names: \tg{siliguri} as a being in a chant → CULT, the city → LOC; \tg{takar} “star” → O, the person → PER; \tg{seema} “dead body” → O, the personal name → PER.
+
+\end{itemize}
+
+\subsection{Titles, kinship terms and forms of address}\label{sec:15.3}
+
+\begin{itemize}
+\item A \textbf{kinship term or title on its own} is NOUN, O: \tg{abu} “father”, \tg{achi} “brother”.
+
+\item A title \textbf{directly before a name}, where the two together are how the person is known, is part of the PER span. The title keeps its POS (NOUN) and takes the \tg{B-PER} label; the name continues the span: in Galo, \tg{axi/NOUN/B-PER aqam/PROPN/I-PER}.
+
+\item A title that merely describes the person (“the teacher Takar”) is outside the span: \tg{takar} alone is PER.
+
+\item Honorific names of deities that begin with a kinship word (\tg{abu-tanyi}, \tg{atu-topo}) are one CULT token.
+
+\end{itemize}
+
+\subsection{Coordination and lists}\label{sec:15.4}
+
+Each name in a list is its own span, even when the names share a word:
+
+\begin{example}
+\exline{tara/PROPN/B-PER \es la/CCONJ/O \es tapa/PROPN/B-PER}
+\exline{upper/PROPN/B-LOC \es subansiri/PROPN/I-LOC \es ,/PUNCT/O \es west/PROPN/B-LOC \es siang/PROPN/I-LOC}
+\end{example}
+
+When a shared word is not repeated (“Upper and Lower Subansiri”), mark the complete name as one span and the incomplete one as a separate span: \tg{upper/B-LOC la/O lower/B-LOC subansiri/I-LOC}.
+
+\subsection{Particles and case markers after names}\label{sec:15.5}
+
+Case markers, the plural \tg{vdw} and all other particles are O, even when they are written joined to the name in the source. Split them first (§\secref{7.2}):
+
+\begin{example}
+\exline{daporijo/PROPN/B-LOC \es lo/PART/O \es (not \es "daporijolo")}
+\exline{takar/PROPN/B-PER \es nyi/PART/O}
+\end{example}
+
+\subsection{Foreign, English and code-mixed names}\label{sec:15.6}
+
+\begin{itemize}
+\item Names from English, Hindi or any other language are tagged exactly like Tagin names, after respelling in MRST and lowercasing (§\secref{5.4}).
+
+\item Names in scripture follow the same rules: \tg{jisu kristo} → PER; \tg{jerusalem} → LOC. Scripture references (\tg{3:16}) are NUM, O.
+
+\item Names of peoples and groups (\tg{jius} Jews, \tg{jentail} Gentiles) and language names (\tg{inglish}) are PROPN, O.
+
+\item Brand names used as ordinary words (“a Facebook post”) are still ORG when they name the company or platform.
+
+\end{itemize}
+
+\subsection{Names used as ordinary words}\label{sec:15.7}
+
+A name used to describe rather than to refer is not an entity: “a Takar-like person”, “Tagin-style houses”. The tribe name in such an adjectival use is PROPN, O. A deity or festival mentioned only as a word being explained (“the word \textit{si-donyi} means…”) is still CULT, because it names the being or festival.
+
+\subsection{Dates without a fixed point}\label{sec:15.8}
+
+Relative and indefinite time expressions are DATE when they contain a time word (\tg{aaru} “tomorrow”, \tg{aari poolu} “next month”). Only the time word is marked; quantifiers and particles around it are O: \tg{alu/B-DATE gunyi/O} “one day”. Words for frequency without a time word (“often”, “always”) are ADV, O.
+
+\subsection{When the rules are not enough}\label{sec:15.9}
+
+If a case is not covered, choose the reading that the translation supports, mark the token as uncertain, and send it to adjudication (§\secref{18.4}). Adjudicators record the ruling in the project’s decision log; recurring rulings are proposed for the next edition of this book (Chapter \secref{22}).
+
+\section{Crosswalk to other entity schemes}\label{sec:16}
+
+Tagin data annotated under other entity schemes can be mapped to this one. The fine-grained ethno-cultural scheme of Tagin-EtLiNER (Appendix \secref{K}) maps as follows:
+
+\begin{longtable}{P{0.729}P{0.271}}
+\toprule
+\thead{Fine-grained type} & \thead{This book} \\
+\midrule
+\endhead
+\bottomrule
+\endfoot
+MYTH (mythological and spiritual beings) & CULT \\
+RITP (ritual practices and festivals) & CULT \\
+TROL (traditional roles) & CULT \\
+ARTI (cultural artifacts) & CULT \\
+SOC (clans, hereditary lineages) & CULT \\
+ANM (animals and birds) & CULT in a ritual or symbolic context; O otherwise \\
+GPE (towns, states, countries) & LOC \\
+PER, LOC, ORG, DATE & unchanged \\
+\end{longtable}
+
+The coarse CoNLL-2003 scheme maps as: PER → PER, LOC → LOC, ORG → ORG, MISC → CULT when the entity is cultural or religious, otherwise O (MISC entities such as nationalities and events have no type here). Scripture, time and number annotations from other schemes map to DATE only when they locate something in time.
+
+\textbf{Tokenization difference.} Schemes that keep case markers attached (\tg{daporijo-lu} = B-LOC) are converted by splitting off the marker, keeping the label on the content word, and tagging the marker PART / O. To convert back, join the two and keep the content word’s label.
+
+\textbf{Going to a finer scheme.} Because CULT is a union of finer types, converting \textit{from} this book to a fine-grained scheme needs a human (or a gazetteer, Appendix \secref{D}) to choose the fine type. The mapping above is lossless only in the direction shown.
+
+\clearpage
+\part{Making and Maintaining Data}
+
+\section{The annotation workflow}\label{sec:17}
+
+Every new Tagin dataset passes through the same stages. Skipping a stage \must{MUST} be recorded in the data statement.
+
+\begin{longtable}{P{0.202}P{0.642}P{0.156}}
+\toprule
+\thead{Stage} & \thead{What to do} & \thead{Output} \\
+\midrule
+\endhead
+\bottomrule
+\endfoot
+1. \textbf{Consent and scope} & Agree with speakers and community bodies on what is recorded, how it will be used and shared, and at which access level (Chapter \secref{23}). & a consent record \\
+2. \textbf{Collection} & Record or collect text with metadata: speaker (pseudonymised), village or region, register (everyday, ritual, scripture, school, media), date, source. & raw text + metadata \\
+3. \textbf{Transcription} & Write in the standard spelling (Chapter \secref{4}). If the source uses another system, convert it (Chapter \secref{5}). & standard text \\
+4. \textbf{Normalization} & Apply the normalization table (§\secref{6.1}) and the character rules (§\secref{4.2}); review every item a converter could not decide. & normalized text + review list \\
+5. \textbf{Segmentation} & Tokenize (Chapter \secref{7}) and split sentences (Chapter \secref{8}). & tokens \\
+6. \textbf{Translation} & Add an English translation for every sentence whenever possible. The translation decides many tags (Chapter \secref{10}). & parallel text \\
+7. \textbf{Pre-annotation} & Optional: a lexicon lookup or a model proposes tags (§\secref{19.3}). & draft tags \\
+8. \textbf{Annotation} & At least two trained annotators tag independently, following Parts IV–V. & two annotation sets \\
+9. \textbf{Adjudication} & An adjudicator resolves every disagreement and records the reason (§\secref{18.4}). & gold tags + decision log \\
+10. \textbf{Validation} & Run every check in Chapter \secref{21}; everything must pass. & validation report \\
+11. \textbf{Community review} & Speakers review a sample, and all sacred or sensitive material, before release. & review notes \\
+12. \textbf{Release} & Version number, data statement (Chapter \secref{20}), licence, access level, edition of this book. & released dataset \\
+\end{longtable}
+
+\begin{rulebox}{Gold data}
+Only data that has passed stages 8–10 may be called \textit{gold}. Data annotated by one person, or by a model and checked by one person, is \textit{silver} and \must{MUST} be labelled as such.
+
+\end{rulebox}
+
+\section{Annotators, training and adjudication}\label{sec:18}
+
+\subsection{Who annotates}\label{sec:18.1}
+
+Annotators \must{SHOULD} be fluent Tagin speakers who read the standard orthography confidently. At least one person in every annotation team \must{MUST} be a native speaker. Linguists and engineers who are not speakers \must{MAY} annotate POS in material with reliable translations, but their work \must{MUST} be adjudicated by a speaker.
+
+\subsection{Training and qualification}\label{sec:18.2}
+
+\begin{enumerate}
+\item \textbf{Study.} The annotator reads Parts \secref{I}–V of this book and the quick reference card (Appendix \secref{H}).
+
+\item \textbf{Guided practice.} The annotator tags at least 100 sentences alongside an experienced annotator, discussing every difference.
+
+\item \textbf{Qualification test.} The annotator tags 200 sentences of existing gold data, drawn from several registers, without help.
+
+\item \textbf{Threshold.} The annotator qualifies with POS accuracy ≥ 95\% and entity F1 ≥ 85\% against the gold. Otherwise, the errors are reviewed and a new test set is used.
+
+\item \textbf{Refresher.} After every new edition of this book, and after any break of more than three months, annotators review the edition history (Appendix \secref{L}) and tag a short calibration set.
+
+\end{enumerate}
+
+\subsection{Independent double annotation}\label{sec:18.3}
+
+Two annotators tag the same sentences \textbf{without seeing each other’s work}. Pre-annotations, if used, \must{MUST} be shown to both or to neither. Each annotator \must{MAY} mark any token as \textit{uncertain} and add a short note; uncertainty marks are part of the output and go to adjudication.
+
+\subsection{Adjudication}\label{sec:18.4}
+
+An adjudicator — an experienced annotator who is a native speaker, and who did not annotate the sentence — resolves every disagreement and every uncertainty mark.
+
+\begin{enumerate}
+\item Look up the rule in this book that covers the case, and apply it.
+
+\item If the book does not decide the case, use the translation and ask a second speaker when needed.
+
+\item Record every decision in the project’s \textbf{decision log}: the sentence identifier, the token, both annotations, the ruling, and the reason (a section of this book, or the evidence used).
+
+\item When the same kind of decision recurs, propose it as a rule for the next edition of this book (Chapter \secref{22}).
+
+\end{enumerate}
+
+\begin{rulebox}{Rule}
+Adjudication \must{MUST NOT} be done by majority vote alone. Every ruling cites a rule of this book or the evidence on which it rests.
+
+\end{rulebox}
+
+\section{Quality targets and agreement}\label{sec:19}
+
+\subsection{Targets}\label{sec:19.1}
+
+\begin{longtable}{P{0.696}P{0.304}}
+\toprule
+\thead{Measure} & \thead{Target} \\
+\midrule
+\endhead
+\bottomrule
+\endfoot
+POS agreement between annotators (Cohen’s κ, per token) & ≥ 0.85 \\
+NER agreement between annotators (span-level F1, exact match) & ≥ 0.80 overall; ≥ 0.70 for CULT \\
+Share of tokens still marked uncertain after adjudication & ≤ 1\% \\
+Validation checks passed (Chapter \secref{21}) & 100\% \\
+Sentences with a translation & ≥ 60\% \\
+\end{longtable}
+
+\subsection{Measuring agreement}\label{sec:19.2}
+
+\begin{itemize}
+\item \textbf{When.} Measure agreement on a pilot of at least 500 sentences before annotating a whole new domain or register, and on a random 10\% of all later batches.
+
+\item \textbf{POS.} Compute Cohen’s κ over all tokens, and also per tag, to find the tags that need clearer rules. With more than two annotators, use Krippendorff’s α.
+
+\item \textbf{NER.} Compute precision, recall and F1 of one annotator’s spans against the other’s, counting a span as matched only when its boundaries \textit{and} type are identical. Report the scores per type as well as overall.
+
+\item \textbf{Report.} Publish the agreement scores, the sample size and the method in the data statement (Chapter \secref{20}).
+
+\end{itemize}
+
+When agreement is below target, list the disputed cases, decide them, extend the project’s guidelines (and, where they are general, this book), and re-annotate the affected material. Do not raise agreement by simply retraining annotators on the disputed sentences.
+
+\subsection{Model-assisted annotation}\label{sec:19.3}
+
+Tag suggestions from a lexicon, a trained tagger or a large language model \must{MAY} be used to speed up annotation, under these conditions:
+
+\begin{enumerate}
+\item Suggestions are shown as \textit{suggestions}. Every token is still checked by a person.
+
+\item Agreement is measured on a sample annotated \textit{without} suggestions, to detect annotators simply accepting what the model proposed.
+
+\item The data statement records which model or lexicon was used, on how much of the data, and how suggestions were presented.
+
+\item Machine-generated \textit{text} (as opposed to machine-suggested \textit{tags}) is synthetic and \must{MUST} be labelled as such (Chapter \secref{8}).
+
+\item Sacred or restricted material \must{MUST NOT} be sent to an external service without the permission required for it (Chapter \secref{23}).
+
+\end{enumerate}
+
+\section{Data statement}\label{sec:20}
+
+Every released Tagin dataset \must{MUST} be accompanied by a data statement. Copy the headings below and fill them in.
+
+\begin{enumerate}
+\item \textbf{Title, version and identifier.} A stable name, a version number, a release date and, where possible, a persistent identifier.
+
+\item \textbf{Curation rationale.} Why the data was collected and what it is for.
+
+\item \textbf{Language variety.} Tagin (\tg{tgj}); region (upper / lower, villages); register (everyday, ritual, scripture, school, media); the spelling system of the source and how it was converted.
+
+\item \textbf{Speakers and authors.} Number, age range, gender distribution, villages. Pseudonymise; never publish personal identifiers without consent.
+
+\item \textbf{Annotators.} Number, whether they are native speakers, training received, qualification scores, agreement scores (Chapter \secref{19}).
+
+\item \textbf{Text characteristics.} Genres, time period, size (sentences and tokens), share of sentences with translations, share and kind of synthetic content.
+
+\item \textbf{Annotation process.} Stages followed and any skipped (Chapter \secref{17}); pre-annotation tools and models used (§\secref{19.3}); gold or silver status.
+
+\item \textbf{Standard.} “Annotated according to \textit{The Tagin Annotation Rule Book}, edition \edition{}”, plus any project-specific deviations, each with its reason.
+
+\item \textbf{Provenance, licence and access.} Sources and permissions; licence (for example CC BY-SA 4.0 for community-approved open text); access level (open, community or restricted, §\secref{23.2}); restrictions on sacred content; contact for take-down requests.
+
+\item \textbf{Known limitations.} Varieties or registers that are missing or under-represented, and any systematic uncertainties.
+
+\end{enumerate}
+
+\section{Validation checklist}\label{sec:21}
+
+Data that conforms to this standard passes every check below. The checks are mechanical and \must{SHOULD} be run automatically on every file before release; any failure is fixed, not waived.
+
+\subsection{Format}\label{sec:21.1}
+
+\begin{checklist}
+\item Every token has exactly a form, a POS tag and an entity label; the form is non-empty and contains no spaces.
+
+\item The file is UTF-8 in NFC; sentence identifiers are unique.
+
+\item No native word token contains more than one hyphen; only hyphenated foreign names and terms (\tg{majar-i-sarip}) may contain several. Abbreviations are in their original letters, never spelled with letter names (\tg{nft}, not \tg{en-ep-ti}). No token contains a double hyphen \tg{--}, and none begins or ends with a hyphen (§\secref{4.3}). A hyphen standing alone as a PUNCT token, as in a scripture range, is allowed.
+
+\item Every sentence ends with a PUNCT token.
+
+\item No exact duplicate sentences (same forms and same tags).
+
+\end{checklist}
+
+\subsection{Characters and spelling}\label{sec:21.2}
+
+\begin{checklist}
+\item No uppercase letters. No IPA letters, no Cyrillic or Greek look-alikes, no curly quotes, no zero-width or other invisible characters (§\secref{4.2}).
+
+\item None of the non-standard spellings in the normalization table remain: \tg{vh}, \tg{vla}, \tg{helo}, \tg{aalle}, \tg{tani}, \tg{bongv}, \tg{ataranya}, \tg{tavk}, \tg{kunyibokar}, \tg{pinw}, \tg{dogum bv}, \tg{carkin}, \tg{adw} as the plural, \tg{vdwgv}, \tg{vdwlo}, \tg{vdwgvlo}, standalone \tg{polo}, \tg{um} inside a phrase, the sequence \tg{poolu alu}, \tg{nonu} and words beginning with it, \tg{nonyi}, and the joined forms \tg{lvgabv}, \tg{bunugv}, \tg{hugulo}, \tg{gvrila} and \tg{ngogv}.
+
+\item No name is joined to \tg{nyi} (\tg{jisunyi}, \tg{pwknvyarnvnyi}, \tg{paulnyi}), and no verb is joined to the future \tg{re} or the command \tg{to} (\tg{vngjire}, \tg{vngroto}), apart from the exceptions in §\secref{7.2}.
+
+\end{checklist}
+
+\subsection{Tags}\label{sec:21.3}
+
+\begin{checklist}
+\item The POS tag is one of the 13 tags of Chapter \secref{9}; ADP, AUX, SCONJ and SYM never occur.
+
+\item The entity label is \tg{O} or \tg{B-} / \tg{I-} + PER, LOC, ORG, DATE or CULT; every \tg{I-X} follows \tg{B-X} or \tg{I-X}.
+
+\item PUNCT, PART, PRON, CCONJ, DET and INTJ tokens have entity label O (except function words inside an official name, §\secref{12.1}).
+
+\item X contains only foreign or abbreviated leftovers.
+
+\item PROPN with entity label O is only a language name or the name of a foreign people or group (§\secref{10.4}).
+
+\end{checklist}
+
+\subsection{Word-specific rules}\label{sec:21.4}
+
+\begin{checklist}
+\item \tg{nyi} is always PART; \tg{nyii} is always NOUN; \tg{naam} is always NOUN.
+
+\item \tg{vdw} is always PART with entity label O.
+
+\item \tg{okv}, \tg{hvbv}, \tg{hvka}, \tg{jeka} and \tg{nyila} are always CCONJ.
+
+\item \tg{kula}, \tg{jila}, \tg{dubv} and \tg{hvla} are always VERB.
+
+\item \tg{la} is CCONJ only between two NOUN, PROPN or PRON tokens; otherwise PART.
+
+\item Standalone \tg{donyi}, \tg{poolu} and \tg{poolo} with entity label CULT are reviewed by a person (§\secref{14.5}).
+
+\item Everyday nouns with entity label CULT (animals, food, body parts) are reviewed by a person against the context test (Chapter \secref{13}).
+
+\end{checklist}
+
+The last two checks produce a review list rather than an automatic failure: a person confirms each item or corrects it.
+
+\section{Maintaining this standard}\label{sec:22}
+
+A standard is only useful if it is stable, and only trusted if it can be corrected. This chapter describes how the book changes.
+
+\subsection{Editions}\label{sec:22.1}
+
+Editions are numbered \textit{major.minor}.
+
+\begin{itemize}
+\item A \textbf{major} edition changes what a correct annotation is: a tag is added, removed or redefined, or a rule is reversed. Data annotated under an earlier major edition \must{SHOULD} be updated before it is combined with newer data.
+
+\item A \textbf{minor} edition clarifies or extends the rules without making earlier correct annotations wrong: new examples, new word lists, new sections for cases the book did not cover.
+
+\item Corrections of typing errors that change no rule do not change the edition number.
+
+\end{itemize}
+
+Every change is listed in the edition history (Appendix \secref{L}), and every rule decided on evidence is recorded in the decision register (Appendix \secref{G}).
+
+\subsection{Proposing a change}\label{sec:22.2}
+
+Anyone may propose a change: a speaker, a teacher, an annotator, a scholar. A proposal states:
+
+\begin{enumerate}
+\item the rule or case concerned, with the section of this book;
+
+\item real examples, with translations, showing the problem;
+
+\item the proposed rule; and
+
+\item the evidence: speakers’ judgements, dictionary entries, translations, published work.
+
+\end{enumerate}
+
+\subsection{Deciding a change}\label{sec:22.3}
+
+The maintainer reviews the proposal with native-speaker reviewers. Proposals that touch sacred or culturally sensitive matters are also reviewed by the relevant community authorities. The decision, with its reasons, is added to the decision register. When speakers and the book disagree, the book is corrected.
+
+\subsection{Applying a change}\label{sec:22.4}
+
+An adopted rule is applied to all maintained data \textit{and} to its parallel text at the same time, and the new edition is released with its history entry. Datasets state the edition they follow (Chapter \secref{20}), so users can always tell which rules a file obeys.
+
+\clearpage
+\part{Stewardship and Ethics}
+
+\section{Caring for Tagin data}\label{sec:23}
+
+Tagin speech and text belong first to the Tagin people. Anyone creating or using Tagin data \must{SHOULD} follow the \textbf{CARE principles} for Indigenous data governance (Collective benefit, Authority to control, Responsibility, Ethics) together with the \textbf{FAIR principles} (Findable, Accessible, Interoperable, Reusable). FAIR makes data usable; CARE makes sure that its use serves the people it comes from.
+
+\subsection{Principles}\label{sec:23.1}
+
+\begin{enumerate}
+\item \textbf{Informed consent.} Record, transcribe and publish only with the speaker’s informed consent, given in a language the speaker understands. For communal knowledge (myths, genealogies, place lore, ritual texts) also seek community consent, for example from the Tagin Cultural Society or village elders.
+
+\item \textbf{Sacred and ritual material.} Chants of the \tg{nyibu}, invocations and restricted ritual knowledge may not be meant for public release. Mark such material as restricted (§\secref{23.2}) and obtain explicit permission before publishing it or training models on it. Never mock, alter or remix sacred texts.
+
+\item \textbf{Personal information.} Pseudonymise speakers. Do not publish phone numbers, addresses, health information or private conversations.
+
+\item \textbf{Attribution.} Credit speakers, translators and annotators, with their consent, in every release.
+
+\item \textbf{Benefit to the community.} Return resources to the community in usable form: dictionaries, school materials, keyboards, spell-checkers, speech tools, and the models trained on community data.
+
+\item \textbf{Respect for variation.} No variety is “wrong”. Upper and lower speech, the everyday and ritual registers, and the forms of older and younger speakers are all Tagin.
+
+\item \textbf{Honesty about synthetic data.} Label machine-generated and template sentences clearly; never present them as natural speech.
+
+\end{enumerate}
+
+\subsection{Access levels}\label{sec:23.2}
+
+Every text and recording \must{MUST} carry one of three access levels in its metadata:
+
+\begin{longtable}{P{0.135}P{0.865}}
+\toprule
+\thead{Level} & \thead{Meaning} \\
+\midrule
+\endhead
+\bottomrule
+\endfoot
+\textbf{open} & May be published and used by anyone under the dataset’s licence, including for training publicly released models. \\
+\textbf{community} & May be shared with and used by the Tagin community and by projects that have the community’s permission; not for public release. \\
+\textbf{restricted} & Sacred, ritual or personal material. Kept only with the permission of the knowledge holders, used only for the purposes they agree to, and never included in public datasets or public models. \\
+\end{longtable}
+
+Where the community wishes, cultural provenance and protocols \must{MAY} also be expressed with Traditional Knowledge (TK) and Biocultural (BC) Labels from the Local Contexts initiative.
+
+\subsection{Take-down and correction}\label{sec:23.3}
+
+Every release names a contact. A request from a speaker, a family or a community authority to correct or withdraw material is acted on promptly: the material is removed from the next release and from any public copy under the project’s control, and the removal is recorded. Models trained on withdrawn restricted material \must{SHOULD} be retrained or withdrawn.
+
+\clearpage
+\part*{Appendices}
+\addcontentsline{toc}{part}{Appendices}
+
+\appendix
+
+\section{Grammatical words}\label{sec:A}
+
+All forms are in the standard spelling. These lists are the closed classes of Tagin: when a token is one of these forms, its tag is found here unless Chapter \secref{11} gives it another reading.
+
+\subsection{Case, plural and discourse particles (PART)}\label{sec:A.1}
+
+\begin{longtable}{P{0.313}P{0.687}}
+\toprule
+\thead{Form} & \thead{Function} \\
+\midrule
+\endhead
+\bottomrule
+\endfoot
+\tg{lo} & location “in, at, on” \\
+\tg{gv}, \tg{gvlo} & possessive “of, ’s” \\
+\tg{nyi} & object / recipient marker for people \\
+\tg{bv} & “towards, for”; adverb-former (“-ly”); continuous aspect \\
+\tg{hv} & topic marker \\
+\tg{vm}, \tg{am} & object / recipient marker for non-humans; “that” \\
+\tg{nv} & “one who, that which” (relative) \\
+\tg{v} & subject / topic marker \\
+\tg{lokv}, \tg{lookv} & “with, by means of, from” \\
+\tg{kv} & possessive; “then, okay” \\
+\tg{bvlo}, \tg{tvlo}, \tg{vlo} & direction + location: down / up / level \\
+\tg{vdw}, \tg{vdwv}, \tg{vdwa}, \tg{gwdw}, \tg{wdw} & plural \\
+\tg{ka} & “also, too, even”; request \\
+\tg{lvga}, followed by \tg{bv}: \tg{lvga bv} & “because, for” (two tokens, R41) \\
+\tg{nam} & verbal-noun ending (after a verb; “you” is PRON, §\secref{3.3}) \\
+\end{longtable}
+
+\subsection{Tense, aspect, mood and polarity (PART)}\label{sec:A.2}
+
+\begin{longtable}{P{0.552}P{0.448}}
+\toprule
+\thead{Forms} & \thead{Meaning} \\
+\midrule
+\endhead
+\bottomrule
+\endfoot
+\tg{do} & present, habitual \\
+\tg{du}, \tg{dun}, \tg{rin} & continuous \\
+\tg{ro}, \tg{roku}, \tg{ku}, \tg{puku}, \tg{pvku}, \tg{pv} & perfect \\
+\tg{pa}, \tg{pato}, \tg{pvn} & past \\
+\tg{la}, \tg{tvla}, \tg{tola} & sequence, past perfect (\tg{tvla} as a full verb after a verb is VERB) \\
+\tg{re} & future \\
+\tg{riku} & future perfect \\
+\tg{ma}, \tg{madu}, \tg{mado}, \tg{mabv}, \tg{maabv} & negation \\
+\tg{to} & command \\
+\tg{ka}, \tg{kv}, \tg{bvkv} & request \\
+\tg{yo}, \tg{ram}, \tg{kuram} & negative command, inability \\
+\tg{ju}, \tg{laju} & “let’s” \\
+\tg{laka} & wish \\
+\tg{ai}, \tg{ri}, \tg{nvi}, \tg{la} & question \\
+\tg{ai}, \tg{tho}, \tg{ha}, \tg{ham}, \tg{yu}, \tg{ya}, \tg{ke}, \tg{na}, \tg{da}, \tg{a}, \tg{ah} & sentence-final particles \\
+\end{longtable}
+
+\subsection{Pronouns (PRON)}\label{sec:A.3}
+
+\tg{ngo}, \tg{no}, \tg{nam} (you, object), \tg{bww}, \tg{mw}, \tg{nw}, \tg{ngunu}, \tg{ngulu}, \tg{ngun}, \tg{ngul}, \tg{nunu}, \tg{nulu}, \tg{bulu}, \tg{bunu}, \tg{ngunyi}, \tg{nunyi}, \tg{ninyia}, \tg{bunyi}, \tg{ngom}, \tg{ngam}, \tg{nga} (me, my), \tg{nom}, \tg{ngvm}, \tg{ngokv}, \tg{nokv}, \tg{noogv}, \tg{ninyigv}, \tg{hugu}, \tg{hvyv}, \tg{hvye}, \tg{hwdw}, \tg{akw}, \tg{kvbi}, \tg{mwnww}, \tg{mwlww}, \tg{mwlw}, \tg{mvnww}, \tg{gwdww}, \tg{mvygu}, \tg{alakv}, \tg{naakum}
+
+\subsection{Determiners (DET)}\label{sec:A.4}
+
+\tg{ngv}, \tg{nga} (pointing), \tg{so}, \tg{si}, \tg{ho}, \tg{gu}, \tg{go}, \tg{mwnwng} (also \tg{mvnwng}), \tg{hokv}, \tg{olo}, \tg{tolo}, \tg{bolo} (also “if” after a verb), \tg{boolo}, \tg{golo}, \tg{hvjak}, \tg{hvkv}, \tg{hoka}, \tg{hogu}, \tg{hvgu}, \tg{hvmi}, \tg{hookv}, \tg{nyepak}, \tg{sokv}, \tg{hvv}, \tg{nvngv} (“that”, after a noun)
+
+\subsection{Conjunctions (CCONJ)}\label{sec:A.5}
+
+\tg{okv}, \tg{hvbv}, \tg{la} (between nouns, names or pronouns), \tg{namv}, \tg{gvla}, \tg{jeka}, \tg{rijeka}, \tg{hvka}, \tg{ola}, \tg{jebv}, \tg{gvbv}, \tg{gola}, \tg{nyila}, \tg{nvpvla}, \tg{kam} (linking two clauses)
+
+\subsection{Interjections (INTJ)}\label{sec:A.6}
+
+\tg{vm} (yes), \tg{heloo}, \tg{alle}, \tg{anyung}, \tg{anyuu}, \tg{umbonika}, \tg{umbonyi}, \tg{umbo}, \tg{haalung-haalung}, \tg{aiya}, \tg{albe}, \tg{humm}
+
+\section{Numerals and classifiers}\label{sec:B}
+
+\begin{longtable}{P{0.078}P{0.105}P{0.080}P{0.522}P{0.099}P{0.116}}
+\toprule
+\thead{Value} & \thead{Cardinal} & \thead{Value} & \thead{Cardinal} & \thead{Value} & \thead{Cardinal} \\
+\midrule
+\endhead
+\bottomrule
+\endfoot
+0 & \tg{aro} & 6 & \tg{akye} / \tg{akhe} & 20 & \tg{chamnyi} \\
+1 & \tg{akin} & 7 & \tg{kanw} & 30 & \tg{chamom} \\
+2 & \tg{anyi} & 8 & \tg{piinw} & 100 & \tg{lvkin} \\
+3 & \tg{aom} & 9 & \tg{kya} & 1,000 & \tg{jarkin} \\
+4 & \tg{api} & 10 & \tg{ari} / \tg{aring} / \tg{chamkin} & 10,000 & \tg{jari} \\
+5 & \tg{angu} & a ten & \tg{acham} & 100,000 & \tg{jari jari} \\
+\end{longtable}
+
+\textbf{Joining numbers:} \tg{gula} (“plus”): \tg{arigula akin} 11, \tg{aring gula api} 14, \tg{chamnyi gula akye} 26, \tg{lvgula champi} 140.
+
+\textbf{Classifier prefixes.} The classifier replaces the initial \tg{a} of the numeral; the whole word is \textbf{one token, NUM}.
+
+\begin{longtable}{P{0.132}P{0.451}P{0.417}}
+\toprule
+\thead{Prefix} & \thead{What it counts} & \thead{Example} \\
+\midrule
+\endhead
+\bottomrule
+\endfoot
+\tg{dor-} / \tg{do-} & animals & \tg{subu dorkin} one mithun \\
+\tg{pv-} & big round things (stones, fruit, balls) & \tg{tape pvkin} one pumpkin \\
+\tg{char-} & small round things (beads, seeds, insects) & \tg{tasi charkin} one bead \\
+\tg{tak-} & flat things (plates, planks, bread) & \tg{roti taknyi} two roti \\
+\tg{bu-} / \tg{bung-} & long hollow things (pipes, bamboo) & \tg{heju buring} ten bamboos \\
+\tg{po-} & long solid things (logs, batteries) & \tg{pokin}, \tg{ponyi} \\
+\tg{so-} & rope-like things & \tg{sokin}, \tg{sonyi} \\
+\tg{bar-} & discs, money, swords & \tg{morko barnyi} two rupees \\
+\tg{bor-} & paper, leaves, mats, cloth & \tg{oku borom} three leaves \\
+\tg{rum-} & kinds of clothes & \tg{eji rumkin} one cloth \\
+\tg{kar-} & coils & \tg{kokar karpi} four coils \\
+\tg{paa-} & packets & \tg{biscuit paangu} five packets \\
+\tg{lo-} & days & \tg{lonyi} two days \\
+\tg{le-} & times & \tg{lekin} once, \tg{lenyi} twice \\
+\end{longtable}
+
+\textbf{Ordinals:} cardinal + \tg{jinv} (\tg{anyi jinv} 2nd, \tg{chamnyi gula aom jinv} 23rd). For “first”, the word depends on the verb: \tg{atu} / \tg{acho} (at first), \tg{kaatu} (seen first), \tg{dootu} (sat first).
+
+\textbf{Distributive:} \tg{+sak} (\tg{nyii asak} each person).
+
+\textbf{Tagging.} All of these are NUM. A numeral inside a date or time expression is part of the DATE span (§\secref{14.4}); otherwise its entity label is O.
+
+\section{Calendar}\label{sec:C}
+
+\subsection{Months and seasons}\label{sec:C.1}
+
+The standard form comes first; the other forms are regional variants of the same name (§\secref{6.2}) and are kept as written. All are NOUN. A month name followed by \tg{poolu} / \tg{poolo} (“month”) forms one DATE span: \tg{lwmi/B-DATE poolu/I-DATE}.
+
+\begin{longtable}{P{0.122}P{0.113}P{0.765}}
+\toprule
+\thead{Month} & \thead{Standard} & \thead{Regional variants} \\
+\midrule
+\endhead
+\bottomrule
+\endfoot
+January & \tg{rajo} & — \\
+February & \tg{lwmi} & \tg{limi} \\
+March & \tg{lvkang} & — \\
+April & \tg{lvchar} & \tg{lwchar} \\
+May & \tg{hilu} & \tg{hiil} \\
+June & \tg{talu} & — \\
+July & \tg{svngngu} & — \\
+August & \tg{svngtv} & \tg{svvt} \\
+September & \tg{para} & \tg{pwra} \\
+October & \tg{lwbw} & — \\
+November & \tg{ralw} & \tg{ralv} \\
+December & \tg{ratv} & — \\
+winter & \tg{dvra} & \tg{dwra} \\
+spring & \tg{modw} & — \\
+summer & \tg{dvrw} & \tg{dwrw} \\
+autumn & \tg{jedw} & — \\
+\end{longtable}
+
+Some villages use further month names of their own, such as \tg{tenlv}, \tg{lwkw} and \tg{seeu}. They are tagged by the same rule: NOUN, and DATE together with a following \tg{poolu} / \tg{poolo}.
+
+\subsection{Time words}\label{sec:C.2}
+
+Each of these begins a DATE span (§\secref{14.4}):
+
+\tg{alu} / \tg{alo} (day), \tg{apo} (hour, time), \tg{anying} (year), \tg{aaru} / \tg{aru} (morning, tomorrow), \tg{meeru} / \tg{meyru} (yesterday), \tg{seeru} (morning), \tg{selu} (today), \tg{seeyu} (last night), \tg{aryum} (night), \tg{ayu} (midnight), \tg{svlu}, \tg{loodak} (daily), \tg{kamchi} (early morning), \tg{atu-aki}, \tg{svlu-meeru}; the named days \tg{gumpu alu}, \tg{chvngtum alu}, \tg{dootv alu}, \tg{doogum alu}, \tg{karbu alu}, \tg{poolu-alu}.
+
+\section{Gazetteers}\label{sec:D}
+
+\subsection{Deities, spirits and mythological beings}\label{sec:D.1}
+
+Every name in this list is tagged \textbf{NOUN} with the entity label \textbf{CULT} (§\secref{10.3}, §\secref{14.5}). The names are given here as they are usually written in English-language sources, with capitals. In annotated text they are written in the standard spelling, in lowercase, with paired names joined by a hyphen (\tg{abu-tanyi}, \tg{si-donyi}, \tg{donyi-polo}).
+
+These descriptions record beliefs held by Tagin people. They are presented with respect, as community knowledge, and are not to be used out of context.
+
+\begin{longtable}{P{0.074}P{0.269}P{0.657}}
+\toprule
+\thead{\#} & \thead{Name} & \thead{Description} \\
+\midrule
+\endhead
+\bottomrule
+\endfoot
+1 & Abotani, Abotanyi & The first human and divine forefather of the Tagins and of the other Tani tribes of Arunachal Pradesh. Also known as Nibo. \\
+2 & Ane-Yape, Aneyapv & The divine foremother: the holy mother of the Tagins. \\
+3 & Abo-Apa Uyu & The family deity of the ancestral spirits, who watch over the well-being of their descendants. \\
+4 & Bibu-Libu & Deity of well-being. \\
+5 & Bootar Wiyu & The lord who protects a person from evil spirits and from harm done by others in society. \\
+6 & Bootee Radey & The god of wealth in all its forms, whose blessing helps to relieve poverty. \\
+7 & Buru & Water deity. \\
+8 & Chene Mayu Wiyu & The goddess who cares for the unborn child in the mother’s womb. She may also punish it. \\
+9 & Changbar’s Taming (\tg{nyemv}) and Dobar’s Yami (\tg{nyilo}) & A mythological couple who eloped and married. Their child was miscarried, and this is held to be the origin of most impurity on earth. \\
+10 & Chi Wiyu & The spirit that can complete a newborn’s body if anything is lacking at birth. The priest seeks its blessing through a ritual. \\
+11 & Chingtum Bootee & The lord of the home, whose blessing and love bring prosperity to the household and its members. \\
+12 & Chipo & The mother of spirits, who arose from Sechi. \\
+13 & Chungne & The female form of an angel, from whom the Anyi Chungne Ponung troupe descends. \\
+14 & Damma-Kano & Spirits that bring poverty, famine and misfortune. \\
+15 & Danne Uyu & The goddess of crops, whose blessing brings bumper harvests. \\
+16 & Didik Wiyu & The spirit that can cause and cure stomach ailments. \\
+17 & Diri-Ane & Deity of grain. \\
+18 & Doji & Land deity. \\
+19 & Donyi Gompa & The abode where human souls are kept under the supreme spirit. Rituals are performed to remain safe there and to keep the family growing rather than dying out. \\
+20 & Donyi Wiyu & The sun, revered as a powerful female deity with great power over all. \\
+21 & Donyi-Polo & The Sun and the Moon together as the supreme divinity, source of well-being and prosperity for all. From it comes the Donyi-Polo faith. \\
+22 & Doley Uyu & A spirit lord that easily afflicts people with illness, mainly fever. \\
+23 & Doring Chijing & A spiritual person who could foretell the future, and from whom divination by chicken liver and eggs originated. The lord of wisdom. \\
+24 & Dugu Loyii Tamit & The goddess of rice, once married to Abotanyi. \\
+25 & Gangding Wiyu & A holy spirit that protects health by hiding a person’s soul in a safe place. In its ritual the person hides from evil spirits by changing dress: men wear women’s clothes and women wear men’s. \\
+26 & Ghiri Uyu & The spirit that drives a person to murder. \\
+27 & Gungte Uyu & The spirit that brings great rituals and great success. It came to earth from heaven with the two sisters Hoik and Huji (local vegetables). \\
+28 & Gute-Gamro & Gods of prosperity. \\
+29 & Hammi Panam Wiyu & The lord who, when offered a ritual sacrifice, curses thieves and wrongdoers. \\
+30 & Heme Galing & A holder of spiritual power whose gifted soul can fly like a bird. \\
+31 & Hibu-Tamu & God and goddess of creation; spiritual supporters of a person’s soul for a healthy and prosperous life. \\
+32 & Hilo Wiyu & The lord of many of life’s capabilities, to whom the mithun (\textit{Bos frontalis}) was sacrificed for the well-being of the people concerned. Invoked for the welfare of the family. \\
+33 & Hite Dekru & A sharp-pointed, poisonous evil spirit. \\
+34 & Huru-Tamu & A dangerous spirit. \\
+35 & Inju & A female deity who dwells on earth and stays with humans and animals. \\
+36 & Ishing and Ili & Two spirits held responsible for miscarriage and stillbirth. \\
+37 & Issi Wiyu & The spirit of water. \\
+38 & Jaring Wiyu & The deity of the neighbourhood. \\
+39 & Jedi-Ane & The mother of the soil: the deity of everything that grows on land, such as food grains. \\
+40 & Jelo, Galing & The god who controls the power of thought and speech. Through this spirit (also called Jalo) the priest foretells the future, chanting while beads turn on a red thread. It also brings success in trapping, marriage and similar matters. \\
+41 & Jiit-Ane & The youngest daughter of Donyi (the sun) and wife of Abotani. She is believed to have given people their domestic animals and food grains. \\
+42 & Kiasing Wiyu & A holy spirit that helps a person’s soul to become a priest or a hunter, and to gain wealth and other valuables. \\
+43 & Kibu-Libu, Hakki Ramki & The spirit of a close relative after his or her death. \\
+44 & Kibu-Ryabu, Kibo-Ramlo & A race of spirits that counters and punishes irresponsible human actions, keeping the balance and flow of life. \\
+45 & Komdu & One of the spirits that help in easy childbirth. \\
+46 & Kungbu Dekne Ningpho & A small evil spirit associated with bitterness and poisonous substances. \\
+47 & Kuryum-Kulu & The creator of Donyi (the sun), Polo (the moon) and Hai (water, rivers). \\
+48 & Labok Wiyu & A spirit that helps a family to grow. In its ritual a bamboo tube is struck; a loud sound foretells more family members in the near future. \\
+49 & Langge-Langya & A spirit that strikes with a stick those who do not observe taboos. \\
+50 & Lengri Niki & A deity honoured by the priest as his protector, believed to dwell in the priest’s house. \\
+51 & Likte and Rote & Evil spirits dwelling in the sky and watching all human beings on earth. They generally cause bodily pain. \\
+52 & Lika & A minor spirit of Doli that causes mild communicable diseases. \\
+53 & Loi Wiyu & The spirit, and ritual, of healthy digestion. \\
+54 & Longre Yullo & The guardian deity of righteousness, invoked especially during the making of Tachi-Tha and other rites. \\
+55 & Mangjing Yapom & The lord or king of the mountain. \\
+56 & Mitung Wiyu & Mostly evil spirits, raised by priests, that bring bad luck and decline to a family. \\
+57 & Nepo & The spirit whose action causes stomach ailments such as pain, diarrhoea and indigestion. \\
+58 & Niya Loma & The lord of the smithy, maker of beautiful and deadly weapons and of other useful things. \\
+59 & Nikum Pokom & The lord of spiritual knowledge. \\
+60 & Nioro Uyi & The lord or king of the forest. \\
+61 & Niging Nilo, Channe Panne & The god of orators, through whom one becomes a good speaker. \\
+62 & Nikiok-Nyibu Uyu & The lord who gives some people the gifts of a mediator: to chant and to become a priest. \\
+63 & Nyida Uyu & The lord who enables a person to arrange great marriage alliances. \\
+64 & Niki-Jilo & The spirit that guides the priest (\tg{nyibu}) safely and gives him strength. \\
+65 & Nioding-Babu Botar Wiyu & The lord whose blessing brings wealth and success in hunting. Observed by men and women, with various taboos, also for fertility. \\
+66 & Nitekoku & A spirit believed to help in conception and birth. \\
+67 & Nite-Nigam Uyu & Holy spirits that help a person to become wealthy. \\
+68 & Nyia (Sotung Wiyu) & A lord who, when offered a sacrifice in a case of elopement, kills the guilty person. \\
+69 & Nyili Uyu & Spirits living beneath the earth that bring natural death. \\
+70 & Nyobo-Somen & An evil spirit of other clans that hunts the soul (\textit{yall}) of the deceased like a fox. \\
+71 & Orom & An evil spirit; the spirit of the dead. \\
+72 & Oram-Gengne Uyu & The spirit of one who has died, or is about to die, that disturbs the living. \\
+73 & Opo Poi & A spirit that watches those who break the taboos (\textit{arii riinum}) of an observed ritual. \\
+74 & Opo-Uyu & Spirits. \\
+75 & Pagia Wiyu & A spirit that helps to foretell a person’s future. In its ritual a cock is hung from the topmost post of the house, and people shoot at it with bows and arrows while the priest chants the names of callings (hunter, officer, orator…). Hitting the target during a calling foretells that future. \\
+76 & Pakki (Kiri-Kiate) & God of strength and courage. \\
+77 & Palo-Malo & Deity of strength. \\
+78 & Pane-Mane & Deity of wealth. \\
+79 & Pokan Dodu & An important god of the same rank as Dori. \\
+80 & Polo & The moon: a symbol of the beauty of the night and of goodness. \\
+81 & Pootee Hilo & Deity of prosperity. \\
+82 & Poomin Wiyu & The deity who accepts the sacrifice of small animals, such as pigs and goats, for well-being. \\
+83 & Poote Wiyu & The deity who accepts the sacrifice of large animals, such as cows (\textit{seei}) and mithun (\textit{sebe}), for well-being. \\
+84 & Potar Wiyu & The spirit to whom rituals are performed for protection and safety outside the home. \\
+85 & Pirya Uyu & The spirit that controls a person’s mind and understanding according to its will. \\
+86 & Potor Wiyu & The spirit, and ritual, that prevents epidemics in the community and the village. \\
+87 & Pugo Polo & The moon. \\
+88 & Hinggo Polo & The moon. \\
+89 & Pui Donyi & The almighty sun. \\
+90 & Vji Donyi & The almighty sun. \\
+91 & Puri (Jigri-Riary) & God and goddess of luck and power. \\
+92 & Puyi & God of dawn. \\
+93 & Hinji & God of dawn. \\
+94 & Ramlo & The rituals and ceremonies for human well-being. \\
+95 & Ramne Wiyu & Ancestral spirits that come to a person with wishes or to bless. Its ritual requires different kinds of animals. \\
+96 & Reishi Wiyu & A spirit that brings illness again if the taboos were not observed properly. \\
+97 & Riaram Wiyu & The lord who does evil in society, especially by leading young people into casual relationships. \\
+98 & Rinte-Parte & A holy spirit that brings bumper harvests and increases the store of food. \\
+99 & Riumchingjering & The eldest son of Kulu-Kuryum, whose brothers were Riumching and Riumdo; a being of great wisdom and knowledge. As a mythological lord he divided himself into Seching Chingringchijing and Nyido Doringchyjing to look after his brothers: Riumching, who became Seching (the earth), and Riumdo, who became the peaceful Nyido-Kolo (the sky). \\
+100 & Ringte Uyu & Evil spirits, provoked by wrongdoing within a related family, that bring illness and bad luck to a person. \\
+101 & Ryalo Wiyu & The lord of spiritual blessing for the whole family. \\
+102 & Ryabu & The male form of an angel, from whom the Achi Ryabu Ponung troupe of men descends. \\
+103 & Sangru Wiyu & The spirit that can pardon past wrongdoing. In its ritual, with the help of a priest, a white or black hen is tied to a Tani or Tago tree; when the chanting is complete, the tree is cut down. \\
+104 & Seching Uyu & The earthly lord. \\
+105 & Svchii & The earthly lord. \\
+106 & Seh Uyu & The king or lord of the jungle. \\
+107 & Sebe Uyu & The lord of the mithun (\textit{sebe}, \textit{Bos frontalis}). \\
+108 & Seki Sebe Wiyu & The lord to whom a mithun is sacrificed for the blessing of the family. \\
+109 & Si Chenga & A male deity dwelling inside the earth. \\
+110 & Si-Donyi & The Earth and the Sun as the combined almighty. The Si-Donyi festival honours them to receive their blessing. \\
+111 & Sili & A spirit behind modern troubles, to whom money is offered at the altar in place of an egg or a chicken. \\
+112 & Si-Moro & The judge created by Doring Chijing (Dorichiji) as head of judicial authority, to preside whenever justice is needed. \\
+113 & Sichi-Nyodo Wiyu & The god of soil and rain. Siching and Nyodo, the earth and the sky, are the children of Kurium Kulu. \\
+114 & Soniyu Iyu & The spirit that leads to incest between sister and brother, or to unnatural death. \\
+115 & Sotung-Eraft & Spirits invoked to punish an enemy; also the name of this ritual. \\
+116 & Sotung Wiyu & A spirit that listens to the priest’s chanting to bring bad luck when this is demanded. A wrongdoer may even die when this ritual is performed. \\
+117 & Taling Chane Wiyu & The spirit of the sky. (\textit{Wiyu} are the spirits of unnatural death.) \\
+118 & Tamhilo & God of the fate and destiny of humankind. \\
+119 & Tamu Wiyu & A spirit of fertility that helps a family to grow in number. \\
+120 & Tanium Wiyu & A spirit of jealousy and ill will towards others. Rituals and sacrifices are made to turn it favourable. \\
+121 & Tangji Wiyu & The spirit, and ritual, that supports women’s health. \\
+122 & Tapar Wiyu & A spirit that grants long life. In its ritual a hen is beheaded; if its body keeps moving for a long time, this foretells a long life. \\
+123 & Tapu Wiyu & A spirit that causes hearing problems, and whose blessing can cure them. \\
+124 & Tarbu Debu & The goddess of the household. \\
+125 & Uyu (Wiyu) & Spirit in general, good or bad. \\
+126 & Wiyu Mirang & A spirit that takes human form, in any shape it wishes. \\
+127 & Yachung Wiyu & Spirits that bring uncontrolled desire and the harm that follows from it. \\
+128 & Yarne Uyu & The deity who endows people with fame and abilities. \\
+129 & Yapom Wiyu & The spirit of high mountains and deep forests, which claims the forests, their animals and birds, and the rugged land as its own. It can carry a person away to places of its choosing, and its blessing can make a person a priest (\tg{nyibu}). \\
+130 & Yalu Nanam & The ritual in which the priest brings back the soul of a living person from the realm of evil spirits, where some spirits hide human souls. \\
+131 & Yallung Uyu & Spirits that make people quarrelsome. \\
+132 & Yirne Wiyu & The spirit that encourages and increases the strength of a person and of the priest. \\
+133 & Yubu Wiyu & A spirit that blesses a person in every way. It has two forms: Yubu Botar, the lesser, and Yubu Bote, the greater. \\
+134 & Yullo Uyu & The great ceremony of peace, which invites happiness and prosperity. \\
+135 & Funying Uyu & A kind of spirit that easily causes harm in many ways. \\
+\end{longtable}
+
+\subsection{Everyday and ritual register}\label{sec:D.2}
+
+Ritual-register words occur in chants and priestly speech. Tag them with the same POS as their everyday equivalent; in a ritual context their entity label is \textbf{CULT}.
+
+\begin{longtable}{P{0.335}P{0.337}P{0.328}}
+\toprule
+\thead{English} & \thead{Everyday word} & \thead{Ritual word} \\
+\midrule
+\endhead
+\bottomrule
+\endfoot
+sun & \tg{donyi} & \tg{vjwng} (\tg{vjww}) \\
+water, sea & \tg{isi} & \tg{hai} \\
+pig & \tg{irik} (\tg{vrik}) & \tg{tachwng} \\
+poultry & \tg{porok} & \tg{tabi} \\
+mithun & \tg{subu} & \tg{svnyi} \\
+woman & \tg{nyimv} & \tg{bvnyi} \\
+fish & \tg{ngui} & \tg{ringchi} \\
+rat & \tg{kubung} (\tg{kubuu}) & \tg{bungpi} \\
+bird & \tg{pvta} & \tg{taachvk} \\
+\end{longtable}
+
+\subsection{Place names of Arunachal Pradesh}\label{sec:D.3}
+
+Districts, circles, towns and villages, in lowercase standard form. Every name is \textbf{PROPN} and a \textbf{LOC} span; multi-word names are one span.
+
+\tg{aalo}, \tg{anelih}, \tg{anini}, \tg{anjaw}, \tg{arzoo}, \tg{bagra}, \tg{balemu}, \tg{balijan}, \tg{bameng}, \tg{bana}, \tg{bandardewa}, \tg{baririjo}, \tg{basar}, \tg{bhalukpong}, \tg{bilat}, \tg{boleng}, \tg{bomdila}, \tg{bordumsa}, \tg{borduria}, \tg{buragaon}, \tg{chaglagam}, \tg{chambang}, \tg{changlang}, \tg{chetam}, \tg{chongkham}, \tg{dadam}, \tg{dambuen}, \tg{damin}, \tg{daporijo}, \tg{darak}, \tg{daring}, \tg{debeyer}, \tg{deed}, \tg{deomali}, \tg{desali}, \tg{dibang valley}, \tg{digbak}, \tg{dirang}, \tg{dissing paso}, \tg{diyun}, \tg{dudunkhar}, \tg{dumporijo}, \tg{east kameng}, \tg{east siang}, \tg{etalin}, \tg{gangte}, \tg{geku}, \tg{gelling}, \tg{gensi}, \tg{gepen}, \tg{giba}, \tg{goiliang}, \tg{gumto}, \tg{gusar}, \tg{gyawepurang}, \tg{hawai}, \tg{hayuliang}, \tg{hunli}, \tg{itanagar}, \tg{jairampur}, \tg{jamin}, \tg{jamiri}, \tg{jang}, \tg{jengging}, \tg{kakoi}, \tg{kalaktang}, \tg{kamba}, \tg{kamle}, \tg{kamporijo}, \tg{kangku}, \tg{kantang}, \tg{kanubari}, \tg{kasim putu}, \tg{katan}, \tg{kaying}, \tg{kharsang}, \tg{khenewa}, \tg{khimiyang}, \tg{kibithoo}, \tg{kimin}, \tg{kodak}, \tg{koloriang}, \tg{kora}, \tg{koronu}, \tg{koyu}, \tg{kra daadi}, \tg{kurung kumey}, \tg{lada}, \tg{lathao}, \tg{launu}, \tg{lazu}, \tg{lemmi}, \tg{leparada}, \tg{leporiang}, \tg{likabali}, \tg{limeking}, \tg{liromoba}, \tg{lohit}, \tg{longding}, \tg{longo}, \tg{lower dibang valley}, \tg{lower siang}, \tg{lower subansiri}, \tg{lumla}, \tg{lyngok}, \tg{mahadevpur}, \tg{manchal}, \tg{manmao}, \tg{mariyang}, \tg{maro}, \tg{matengliang}, \tg{mebo}, \tg{mechuka}, \tg{mengio}, \tg{miao}, \tg{mipi}, \tg{monigong}, \tg{mukto}, \tg{nacho}, \tg{nafra}, \tg{nampong}, \tg{namsai}, \tg{namsing}, \tg{namtok}, \tg{nari}, \tg{new seren}, \tg{nilling}, \tg{nyapin}, \tg{old ziro}, \tg{oyan}, \tg{paglam}, \tg{pakke-kessang}, \tg{pakoti}, \tg{palin}, \tg{palling}, \tg{pangin}, \tg{pania}, \tg{papum pare}, \tg{parang}, \tg{parbuk}, \tg{paro}, \tg{parsiparlo}, \tg{pasighat}, \tg{passa}, \tg{payum}, \tg{phassang}, \tg{pidi}, \tg{pijirang}, \tg{pipsorang}, \tg{pipu}, \tg{piyong}, \tg{pongchau}, \tg{puchi geko}, \tg{raga}, \tg{renuk}, \tg{richu krong}, \tg{riga}, \tg{rima-putok}, \tg{roing}, \tg{ruksin}, \tg{rumgong}, \tg{rupa}, \tg{sagalee}, \tg{sangram}, \tg{sarli}, \tg{seijosa}, \tg{seppa}, \tg{sewa}, \tg{shergaon}, \tg{shi-yomi}, \tg{siang}, \tg{silsango}, \tg{singa}, \tg{singchung}, \tg{siyum}, \tg{soha}, \tg{sunpura}, \tg{taksing}, \tg{tali}, \tg{taliha}, \tg{tarasso}, \tg{tato}, \tg{tawang}, \tg{tezu}, \tg{thembang}, \tg{thingbu}, \tg{thrizino}, \tg{tirap}, \tg{tirbin}, \tg{toru}, \tg{tuting}, \tg{upper siang}, \tg{upper subansiri}, \tg{vijoynagar}, \tg{wakka}, \tg{wakro}, \tg{walong}, \tg{west kameng}, \tg{west siang}, \tg{yachuli}, \tg{yagrung}, \tg{yangte}, \tg{yatdam}, \tg{yazali}, \tg{yingkiong}, \tg{yomcha}, \tg{yupia}, \tg{zemithang}, \tg{ziro}.
+
+\subsection{Loanword transcription samples}\label{sec:D.4}
+
+These show how English words are spelled in Tagin (rules in §\secref{5.4}).
+
+\begin{longtable}{P{0.251}P{0.253}P{0.253}P{0.244}}
+\toprule
+\thead{English} & \thead{Tagin (MRST)} & \thead{English} & \thead{Tagin (MRST)} \\
+\midrule
+\endhead
+\bottomrule
+\endfoot
+Google & \tg{gugvl} & Airbnb & \tg{eyvrbinbi} \\
+selfie & \tg{selpii} & gadget & \tg{geyjet} \\
+meme & \tg{miim} & freelancer & \tg{prilensvr} \\
+hashtag & \tg{hesteg} & cryptocurrency & \tg{kriptokarvnsi} \\
+Zoom & \tg{juum} & cloud computing & \tg{klaud kompiuting} \\
+podcast & \tg{podkest} & Bluetooth & \tg{blu-tut} \\
+Wi-Fi & \tg{uai-pai} & smartwatch & \tg{smartuach} \\
+emoji & \tg{imoji} & e-wallet & \tg{i-ualet} \\
+app & \tg{ep} & self-driving & \tg{selp-draibing} \\
+metaverse & \tg{metabvrs} & FaceTime & \tg{pestaim} \\
+blockchain & \tg{blockchein} & deepfake & \tg{dippek} \\
+chatbot & \tg{chetbot} & NFT & \tg{nft} \\
+vlog & \tg{blog} & algorithm & \tg{elgoridvm} \\
+Netflix & \tg{netfliks} & quantum computing & \tg{kuantvm kompyuting} \\
+screenshot & \tg{skrinsot} & hypothesis & \tg{haipotvsis} \\
+influencer & \tg{influensvr} & derivative & \tg{deribetib} \\
+avatar & \tg{abatar} & nanotechnology & \tg{nenoteknoloji} \\
+YouTube & \tg{yutyub} & Big Bang & \tg{big beng} \\
+Instagram & \tg{instagram} & machine learning & \tg{mvshin lvrning} \\
+reels & \tg{riils} & artificial intelligence & \tg{artipisvl intelijens} \\
+TikTok & \tg{tiktok} & DNA sequencing & \tg{dna sikuensing} \\
+Snapchat & \tg{snepchet} & astrobiology & \tg{estrobaioloji} \\
+livestream & \tg{laibstrim} & gravitational waves & \tg{grebitesvnel uebs} \\
+e-commerce & \tg{ikomvrs} & gene editing & \tg{jin editin} \\
+drone & \tg{dron} & neural network & \tg{nyurvl netuork} \\
+smartphone & \tg{smartpon} & statistical model & \tg{stetistikvl model} \\
+laptop & \tg{leptop} & black hole & \tg{blek hol} \\
+dark matter & \tg{dark metvr} & CRISPR & \tg{krispvr} \\
+string theory & \tg{istring tiori} & zero gravity & \tg{jiro grabiti} \\
+Higgs boson & \tg{higs boson} &  &  \\
+\end{longtable}
+
+\section{Kinship terms and clans}\label{sec:E}
+
+\subsection{Kinship terms}\label{sec:E.1}
+
+All kinship terms are \textbf{NOUN} with entity label \textbf{O}.
+
+\begin{longtable}{P{0.256}P{0.126}P{0.122}P{0.257}P{0.126}P{0.113}}
+\toprule
+\thead{Meaning} & \thead{Standard} & \thead{Dictionary} & \thead{Meaning} & \thead{Standard} & \thead{Dictionary} \\
+\midrule
+\endhead
+\bottomrule
+\endfoot
+father & \tg{abu} & abu & mother & \tg{anv} & ane \\
+brother & \tg{achi} & achi & sister & \tg{anyi} / \tg{atv} & anyi / ate \\
+husband & \tg{nyilo} & nyilu & wife & \tg{nying} & nying \\
+son & \tg{khu nyilo} & khu nyilo & daughter & \tg{khu nyimv} & khu nyime \\
+grandfather, ancestor & \tg{atu}, \tg{apa} & atu / apa & grandmother & \tg{ayu} & ayu \\
+man & \tg{nyiga} & nyiga & woman & \tg{nyimv} & nyime \\
+young man & \tg{yaapa} & yaapa & girl & \tg{nyijar} & nyijar \\
+child, baby & \tg{anga} & — & parents, ancestors & \tg{abu-apa} & abuapa \\
+\end{longtable}
+
+The dictionary also lists \textit{nikam} (old man) and \textit{heu} (old woman). A kinship term that begins the name of a deity or ancestral being is part of that name: \tg{abu-tanyi} is one token, NOUN, CULT.
+
+\subsection{Clans and lineages}\label{sec:E.2}
+
+Tagin clans and lineages include the following (lowercase annotation forms):
+
+\tg{duchok}, \tg{mosing-mosu}, \tg{tamin}, \tg{leyu}, \tg{reri}, \tg{natam-gyadu}, \tg{nah}, \tg{gyama}, \tg{tache-tagia}, \tg{tasi}, \tg{dui}, \tg{topo}, \tg{tani-tator}, \tg{cherom-chera}, \tg{buning}, \tg{heche}, \tg{kodak-konia}, \tg{pombu}, \tg{bagang}, \tg{aiyeng}, \tg{paji}, \tg{dulom}, \tg{dugi}.
+
+\begin{longtable}{P{0.600}P{0.400}}
+\toprule
+\thead{Use} & \thead{Tags} \\
+\midrule
+\endhead
+\bottomrule
+\endfoot
+a clan as a group of people & PROPN, \textbf{CULT} \\
+a clan name inside a person’s name & PROPN, inside the \textbf{PER} span: \tg{takar/B-PER dugi/I-PER} \\
+a village named after a clan & PROPN, \textbf{LOC} \\
+\end{longtable}
+
+\section{Worked examples}\label{sec:F}
+
+Each example is written token by token as \textit{word/POS/NER}, followed by its English translation. The notes explain the decisions that are easy to get wrong.
+
+\subsection{The object marker for people and “person”}\label{sec:F.1}
+
+\begin{example}
+\exline{nyii/NOUN/O \es mwlww/PRON/O \es takar/PROPN/B-PER \es nyi/PART/O \es kaagia/VERB/O \es do/PART/O \es ./PUNCT/O}
+\exline{"Everybody likes Takar."}
+\end{example}
+
+\tg{nyii} is “people” (with \tg{mwlww}, “everyone”). \tg{nyi} marks Takar as the person who is liked (§\secref{11.1}).
+
+\subsection{“Yes” and the object marker}\label{sec:F.2}
+
+\begin{example}
+\exline{vm/INTJ/O \es ,/PUNCT/O \es ngo/PRON/O \es ngo/PRON/O \es gv/PART/O \es napum/NOUN/O \es vm/PART/O \es kaagia/VERB/O \es do/PART/O \es ./PUNCT/O}
+\exline{"Yes, I like my nose."}
+\end{example}
+
+The first \tg{vm} is clause-initial and followed by a comma → INTJ “yes”. The second marks the object → PART. \tg{napum} “nose” is an everyday body part → O (§\secref{14.5}).
+
+\subsection{\textbf{\tg{la}} as “and”}\label{sec:F.3}
+
+\begin{example}
+\exline{tara/PROPN/B-PER \es la/CCONJ/O \es tapa/PROPN/B-PER \es addin/NOUN/O \es baabam/VERB/O \es do/PART/O \es ./PUNCT/O}
+\exline{"Tara and Tapa are roasting meat together."}
+\end{example}
+
+\tg{la} joins two names → CCONJ, and each name is its own span (§\secref{15.4}). \tg{addin} “meat” being cooked is everyday food → O.
+
+\subsection{A full date}\label{sec:F.4}
+
+\begin{example}
+\exline{ngo/PRON/O \es 2024/NUM/B-DATE \es anying/NOUN/I-DATE \es gv/PART/O \es limi/NOUN/B-DATE \es poolu/NOUN/I-DATE \es gv/PART/O}
+\exline{12/NUM/B-DATE \es tarwk/NOUN/I-DATE \es alu/NOUN/I-DATE \es lo/PART/O \es vvkar/VERB/O \es re/PART/O \es ./PUNCT/O}
+\exline{"I will go out on the 12th of the month Limi, 2024."}
+\end{example}
+
+There are three DATE spans; the particles \tg{gv} and \tg{lo} between them are O (§\secref{14.4}). \tg{limi} is a regional form of the February month name \tg{lwmi} and is kept as written (Appendix \secref{C}).
+
+\subsection{Clock time and \textbf{\tg{acham}} “ten”}\label{sec:F.5}
+
+\begin{example}
+\exline{bww/PRON/O \es ayu/NOUN/B-DATE \es acham/NUM/I-DATE \es apo/NOUN/I-DATE \es lo/PART/O \es naam/NOUN/O \es aapa/VERB/O \es ./PUNCT/O}
+\exline{"He came home at ten."}
+\end{example}
+
+\subsection{The literal sun}\label{sec:F.6}
+
+\begin{example}
+\exline{donyi/NOUN/O \es v/PART/O \es poklin/VERB/O \es puku/PART/O \es ./PUNCT/O}
+\exline{"The sun has risen."}
+\end{example}
+
+The sun as a heavenly body → O. Only the deity is CULT (§\secref{11.2}).
+
+\subsection{A person and an organisation}\label{sec:F.7}
+
+\begin{example}
+\exline{takar/PROPN/B-PER \es rajiv/PROPN/B-ORG \es gandhi/PROPN/I-ORG \es university/PROPN/I-ORG \es lo/PART/O \es puri/VERB/O \es do/PART/O \es ./PUNCT/O}
+\exline{"Takar studies at Rajiv Gandhi University."}
+\end{example}
+
+\tg{takar} and the university are adjacent entities of different types, so each begins with \tg{B-}. The person’s name inside the university’s name is not marked separately (§\secref{15.1}).
+
+\subsection{A religious name}\label{sec:F.8}
+
+\begin{example}
+\exline{si-donyi/NOUN/B-CULT \es hilo/NOUN/I-CULT \es uyu/NOUN/I-CULT \es hv/PART/O \es …}
+\end{example}
+
+Names of deities and spirits are NOUN with the label CULT (§\secref{10.3}); the topic particle after the name is O.
+
+\subsection{\textbf{\tg{nyii}} in a role noun}\label{sec:F.9}
+
+\begin{example}
+\exline{v/PART/O \es ngui/NOUN/O \es pyoknv/VERB/O \es nyii/NOUN/O \es rido/VERB/O \es ./PUNCT/O}
+\exline{"He is a fish dealer."}
+\end{example}
+
+\tg{pyoknv nyii} “a person who sells” → \tg{nyii} NOUN. Fish sold at the market is everyday food → O.
+
+\subsection{A verb and a noun chosen by the translation}\label{sec:F.10}
+
+\begin{example}
+\exline{ngom/PRON/O \es achuk/NOUN/O \es go/DET/O \es tamsar/NOUN/O \es jila/VERB/O \es kv/PART/O \es ./PUNCT/O}
+\exline{"Give me some advice."}
+\end{example}
+
+\tg{tamsar} is “advice” in the translation → NOUN, not VERB. \tg{jila} “give” is a verb after another word → VERB (§\secref{10.2}).
+
+\subsection{A time word with a loose translation}\label{sec:F.11}
+
+\begin{example}
+\exline{ngo/PRON/O \es seeyu/NOUN/B-DATE \es iji/NOUN/O \es hamma/VERB/O \es la/PART/O \es ./PUNCT/O}
+\exline{"I was stitching cloth in a dream [last night]."}
+\end{example}
+
+\tg{seeyu} means “last night” and is a time word → B-DATE, even though the translation renders the sentence as a dream (§\secref{11.2}). \tg{iji} “clothes” is an ordinary object → O. \tg{la} after a verb → PART.
+
+\section{Decision register}\label{sec:G}
+
+Every question that was once open, or on which annotators once disagreed, is recorded here with its ruling. The rulings are part of the standard. New rulings are added under the procedure of Chapter \secref{22}.
+
+\begin{longtable}{P{0.074}P{0.281}P{0.431}P{0.214}}
+\toprule
+\thead{ID} & \thead{Question} & \thead{Ruling} & \thead{See} \\
+\midrule
+\endhead
+\bottomrule
+\endfoot
+R1 & What does \tg{nyi} mark? & The object or recipient when it is a \textbf{person}; never the agent. Always PART. “Person, people” is \tg{nyii}, NOUN. & §\secref{3.2} \\
+R2 & How is \tg{nyi} read in chants without a translation? & Where it stands in a noun position (subject, before a determiner, before \tg{vdw}), it is “people”: \tg{nyii}, NOUN. & §\secref{11.1} \\
+R3 & Is \tg{nam} “you”? & Yes, in the sense “(to) you” → PRON. After a verb it is the verbal-noun ending → PART. Written for “house” it is corrected to \tg{naam}. & §\secref{3.3} \\
+R4 & Is \tg{nga} an article “the”? & No. After a noun it is a pointing determiner (DET). Meaning “me, my” it is PRON. & §\secref{3.5} \\
+R5 & Are everyday animals, foods and body parts CULT? & No: they are O. They are CULT only in a ritual, sacrificial or symbolic context. & §\secref{14.5} \\
+R6 & Is standalone \tg{donyi} the sun or the deity? & The sun, O, unless the sentence addresses or worships it as a deity, or it is part of a divine name (\tg{donyi uyu}, \tg{donyi-polo}). The same holds for \tg{poolu} / \tg{poolo}. & §\secref{14.5} \\
+R7 & Is \tg{seeyu} a time word? & Yes. It means “last night”: NOUN, B-DATE, also where a translation renders the sentence loosely (“in a dream”). & §\secref{11.2} \\
+R8 & When may PROPN have entity label O? & Only for language names and the names of foreign peoples and groups. Paired chant words and ritual compounds that do not name something are tagged by meaning. & §\secref{10.4} \\
+R9 & How are month names standardised? & The reference list gives the standard form; regional forms (\tg{limi}, \tg{lwchar}, \tg{hiil}, \tg{svvt}, \tg{pwra}, \tg{ralv}, and others) are kept as dialect variants with the same tags. & Appendix \secref{C} \\
+R10 & What POS do names of deities, spirits and festivals take? & NOUN, with entity label CULT. Names of tribes, communities, languages and religions are PROPN. & §\secref{10.3} \\
+R11 & How is a homograph such as \tg{siliguri} or \tg{dugi} tagged? & By what it names in the passage: a being in a chant → CULT; a town or village → LOC; part of a person’s name → PER; a clan → CULT. & §\secref{11.2} \\
+R12 & Is \tg{bolo} a determiner? & Yes, in every use, including “if” after a verb, like \tg{olo}, \tg{tolo} and \tg{boolo}. One tag keeps the form consistent. & §\secref{10.5} \\
+R13 & May template or synthetic sentences be used? & Never with invented names. With real entities, only if labelled synthetic in the data statement. & Ch. \secref{8} \\
+R14 & Are \tg{kula}, \tg{jila}, \tg{dubv}, \tg{hvla} particles? & No: they are VERB. \tg{vla} is written \tg{hvla}. & §\secref{10.2} \\
+R15 & What class are \tg{okv}, \tg{hvbv}, \tg{hvka}, \tg{jeka}, \tg{nyila}? & Always CCONJ. \tg{la} is CCONJ only between two nouns, names or pronouns, otherwise PART. & §\secref{10.6} \\
+R16 & How is the plural marker written? & \tg{vdw}, always its own token, PART, O. \tg{adw} “short” is written \tg{adww}. & §\secref{6.1} \\
+R17 & What is \tg{vm} / \tg{um}? & \tg{um} inside a phrase is written \tg{vm}. \tg{vm} is PART (object marker, “that”), or INTJ “yes” when clause-initial before a comma. & §\secref{11.2} \\
+R18 & Are capital letters used? & No. All text is lowercase; names are identified by their tags. & §\secref{4.1} \\
+R19 & How are scripture references tokenized? & One NUM token per reference; a range is NUM + dash + NUM. & §\secref{7.1} \\
+R20 & What is \tg{acham}? & “group” → NOUN; “ten” → NUM; “sleep” → VERB. & §\secref{11.2} \\
+R21 & Is a title before a name part of the name? & Yes, when the two together are how the person is known; otherwise no. & §\secref{15.3} \\
+R22 & How are \tg{helo} / \tg{heloo} and \tg{aalle} / \tg{alle} written and tagged? & \tg{heloo} and \tg{alle}: INTJ, O. & §\secref{6.1} \\
+R23 & Are clothes (\tg{iji}) and palm leaf (\tg{tawk}) cultural artifacts? & No: ordinary objects, NOUN, O. & §\secref{14.5} \\
+R24 & How are \tg{jius} and \tg{jentail} tagged? & PROPN, O (names of foreign groups). & §\secref{10.4} \\
+R25 & Is \tg{poolu alu} one token? & Yes: \tg{poolu-alu}, the name of a day, B-DATE. & §\secref{14.4} \\
+R26 & What is \tg{kam}? & After a verb → VERB. Linking two clauses (“if”) → CCONJ. & §\secref{11.2} \\
+R27 & What is \tg{aku}? & ADJ (“one, some”), not PRON or DET. & §\secref{10.5} \\
+R28 & Are \tg{so}, \tg{ho}, \tg{hoka}, \tg{soka} case particles? & No: \tg{so}, \tg{ho}, \tg{hoka} are DET; \tg{soka} is ADV. & §\secref{3.2} \\
+R29 & How many vowels does Tagin have? & Seven: \tg{a}, \tg{e}, \tg{i}, \tg{o}, \tg{u}, \tg{v} [ə] and \tg{w} [ɨ], each short or long. \tg{e} [e] and \tg{v} [ə] are different vowels, although the dictionary writes both as \textit{e}. & §\secref{2.1} \\
+R30 & How many hyphens may a token contain? & A \textbf{native Tagin word}: at most one. A hyphen joins exactly two parts; further parts are separate words: \tg{rokpu-podo polo}, not \tg{rokpu-podo-polo}. \textbf{Foreign words} may contain more than one (R31). & §\secref{4.3} \\
+R31 & How are foreign words with several parts written? & Hyphenated foreign names and terms are one token and keep their hyphens: \tg{majar-i-sarip}, \tg{pruf-op-uvrk}. \textbf{Abbreviations keep their original letters}, in lowercase and without hyphens: \tg{nft}, \tg{upi}, \tg{dna}, \tg{cd}; never letter-name spellings such as \tg{en-ep-ti} or \tg{si-di}. & §\secref{4.3} \\
+R32 & Is a double hyphen \tg{--} inside a word ever correct? & No. It is a typo and is written as one hyphen: \tg{boosik--bomik} → \tg{boosik-bomik}. & §\secref{4.3} \\
+R33 & How is “you all” written? & \tg{nunu}, also at the start of longer words (\tg{nunua}, \tg{nununo}, \tg{nununogv}). \tg{nonu} is no longer a standard form. & §\secref{3.3} \\
+R34 & Is “you two” \tg{nonyi} or \tg{nunyi}? & \tg{nunyi}. This settles the conflict between the Mooya conversion table and the pronoun list of edition 3. & §\secref{3.3} \\
+R35 & Is a name joined to \tg{nyi} one token? & No. A name and \tg{nyi} are always two tokens, for people and for God alike: \tg{jisu nyi}, \tg{pwknvyarnv nyi}, \tg{paul nyi}, \tg{kristo nyi}. \tg{jisunyi} and \tg{pwknvyarnvnyi} are no longer lexicalised exceptions. & §\secref{7.2} \\
+R36 & How is “oneself” written? & \tg{atu boongv}, in line with \tg{bongv} → \tg{boongv} in the normalization table. & §\secref{6.1} \\
+R37 & Are the future \tg{re} and the command \tg{to} written apart from the verb? & Yes: \tg{vngjire} → \tg{vngji re}, \tg{vngroto} → \tg{vngro to}. In \textit{-roto}, \tg{ro} stays with the verb and \tg{to} is split; a \textit{roto} written apart after a verb joins that verb (\tg{vngyu roto} → \tg{vngyuro to}). Exceptions: \tg{jire} standing alone stays one word, and \tg{adu roto} is written as it is. & §\secref{7.2} \\
+R38 & How is \textit{koching} written? & \tg{kooching}, also inside longer words (\tg{koochinglo}, \tg{koochingso}); \textit{hokochingbv} is \tg{ho kooching bv}. & §\secref{5.2} \\
+R39 & How is Mooya \textit{oguaingbv} written? & \tg{hugu aing bv} in every spelling (\textit{oguaing bv}, \textit{nonu-oguaingbv}); \textit{oguaingnv} is \tg{hugu aing nv}. & §\secref{5.2} \\
+R40 & What does the Mooya–Mookwng word list decide? & It gives the Mookwng spelling of Mooya words and is used for conversion, reading capitalised sentence-initial forms separately (\textit{Vdwlo} “when” → \tg{hwdwlo}). Where it contradicts this book, the book wins: \tg{okv} stays (R15), the lowercase plural \tg{vdw} stays (R16), and \tg{um} becomes \tg{vm} (R17). & §\secref{5.2} \\
+R41 & Are \tg{lvgabv}, \tg{bunugv}, \tg{hugulo}, \tg{gvrila} and \tg{ngogv} single words? & No. The particle is written apart: \tg{lvga bv} “because, for” (\tg{hugu lvga bv}, \tg{hvkv lvga bv}), \tg{bunu gv} “their”, \tg{hugu lo} “where”, \tg{gvri la}, \tg{ngo gv} “my”. They are removed from the lists of single words (Appendix A, §\secref{7.2}). & §\secref{7.2} \\
+R42 & Which forms that look like a word and a particle stay whole? & The words listed in §\secref{7.2} (\tg{hvla}, \tg{hvkv}, \tg{vdw}, \tg{sinv}, \tg{alvbv}, \tg{atugv}…). Other pairs are different words when joined and when apart, and both stay as written (\tg{soka} / \tg{so ka}, \tg{nyilo} / \tg{nyi lo}). Everything else follows the general rule: split. & §\secref{7.2} \\
+R43 & Are paired compounds from scripture hyphenated? & Yes, like other paired compounds, with one hyphen: \tg{ajin-anying}, \tg{rinam-daknam}, \tg{ridung-singdung}, \tg{mvdur-ridur}, \tg{dvnam-tvngnam}, \tg{loonyi-loum}. & §\secref{4.3} \\
+R44 & How are units of measure and English notes in translated text written? & Units are spelled as Tagin speakers say them: \tg{kilomitar}, \tg{mitar}, \tg{pit} (feet), \tg{mails}; numbers are written in Tagin (\tg{hejar gola angyi kilomitar}). English notes left in a Tagin text are removed or rewritten in Tagin. & §\secref{5.4} \\
+R45 & Is \tg{nyi} at the start of a clause the marker or “people”? & “People”: \tg{nyii}, NOUN. A clause starts at the beginning of a sentence or after a comma, colon, semicolon, quotation mark, \tg{!} or \tg{?}. A review of 84 such occurrences in the Tagin–English parallel corpus found \tg{nyii} in every one. & §\secref{11.1} \\
+R46 & Is \tg{nyi} before a quantifier, plural or pointing word \tg{nyii}? & Yes (\tg{nyii mwnwng}, \tg{nyii hvdwa}, \tg{nyii kvbi}, \tg{nyii aku}, \tg{nyii ako}, \tg{nyii angv}), unless it directly follows a person’s name, a pronoun or a kinship term; then it is the marker \tg{nyi}. & §\secref{11.1} \\
+R47 & Is \tg{nyi} before a case or topic particle, a determiner or a number \tg{nyii}? & Yes: before \tg{v}, \tg{hv}, \tg{gv}, \tg{nga}, \tg{vm}, at the end of a sentence, and before \tg{go}, \tg{gunv}, \tg{ngv}, \tg{akin}, \tg{anyi}, \tg{mego}, \tg{dvdv} it stands where a noun is, so it is \tg{nyii} (\tg{nyii v}, \tg{nyii gv lvga bv}). The name-and-pronoun test still comes first. A review found \tg{nyii} in all 101 such cases. & §\secref{11.1} \\
+R48 & Is \tg{nyi} after a \tg{-nv} word or a possessive \tg{nyii}? & Yes. After a word ending in \tg{-nv} (“one who…”) it is “a person who…” (\tg{alv manv nyii}, \tg{hvkvnv nyii}), and after a possessive (\tg{X gv}, \tg{ngoogv}, \tg{ninyigv}) it is the noun, since the marker never follows a possessive. \tg{kvvbi nyii} is “other people”. & §\secref{11.1} \\
+R49 & Is “all” \tg{mwnwng} or \tg{mvnwng}? & Both are correct. The standard uses \tg{mwnwng}. & §\secref{6.1} \\
+R50 & How are eight, “stormy” and “one small round thing” written? & \tg{piinw}, \tg{doogum bv} and \tg{charkin}, with \tg{charking} as a variant. The classifier prefix is \tg{char-}, since native words have no bare \tg{c}. & §\secref{6.1} \\
+R51 & Are \tg{pa} / \tg{paa} and \tg{ai} / \tg{hai} the same words? & No. \tg{pa} is a particle, “having”, and the root “cut”; \tg{paa} is “morning, bright”. \tg{ai} is the question particle; \tg{hai} is the shamanic word for water. & §\secref{6.3} \\
+R52 & How is “has come” written? & \tg{aado}, not \tg{ado}, like \tg{aato} “come”. & §\secref{6.1} \\
+R53 & How is “heavy” written? & \tg{aii} or \tg{vii}, not \tg{ai}. Both are correct and are tagged ADJ. & §\secref{6.1}, §\secref{6.2} \\
+\end{longtable}
+
+\section{Quick reference card}\label{sec:H}
+
+\begin{longtable}{P{0.186}P{0.814}}
+\toprule
+\thead{Topic} & \thead{Rule} \\
+\midrule
+\endhead
+\bottomrule
+\endfoot
+\textbf{Letters} & \tg{a b ch d e g h i j k l m n ng ny o p r s t u v w y}; seven vowels \tg{a e i o u v w}, with \tg{v} = ə, \tg{w} = ɨ; long vowels doubled; tone not written \\
+\textbf{Case} & everything lowercase; straight quotes only \\
+\textbf{Hyphen} & joins two parts of one lexical unit → one token (\tg{si-donyi}, \tg{poolu-alu}); \textbf{never more than one hyphen in a Tagin word} (\tg{rokpu-podo polo}); \textbf{foreign names and terms keep all their hyphens} (\tg{majar-i-sarip}); abbreviations keep their original letters (\tg{nft}, \tg{upi}); \tg{--} is a typo \\
+\textbf{Tokens} & split at spaces; every punctuation mark is a token; particles are separate tokens (\tg{vdw gv}, not \tg{vdwgv}; \tg{jisu nyi}; \tg{vngji re}; \tg{vngro to}; \tg{lvga bv}; \tg{bunu gv}); words kept whole and joined/apart pairs in §\secref{7.2} \\
+\textbf{Sentences} & one utterance each; always end in punctuation; chants split into verse lines \\
+\textbf{POS order} & PUNCT → X → NUM → INTJ → PART → CCONJ → PRON → DET → deity/festival name = NOUN → other name = PROPN → VERB → ADJ / ADV → NOUN \\
+\textbf{Never} & ADP, AUX, SCONJ, SYM \\
+\textbf{Meaning decides} & tag by the translation; if uncertain, mark for adjudication \\
+\textbf{NER types} & PER, LOC, ORG, DATE, CULT; BIO labels; flat spans; longest name wins \\
+\textbf{Always O} & particles, pronouns, conjunctions, determiners, punctuation, interjections \\
+\textbf{CULT} & deities, spirits, rituals, festivals, traditional roles, tribes, clans, cultural artifacts; animals and food \textit{only} in ritual context \\
+\end{longtable}
+
+\begin{longtable}{P{0.293}P{0.707}}
+\toprule
+\thead{Word} & \thead{Reading → tag} \\
+\midrule
+\endhead
+\bottomrule
+\endfoot
+\tg{nyi} / \tg{nyii} & marker for a person → PART / “person” → NOUN; after a name or pronoun \tg{nyi}; in a noun position (clause start; before \tg{mwnwng}, \tg{hvdwa}, \tg{v}, \tg{gv}, \tg{go}, a number; after \tg{-nv} or a possessive) → \tg{nyii} (R45–R48) \\
+\tg{nam} & after a verb → PART; “you” → PRON; “house” → spell \tg{naam} \\
+\tg{nga} & after a noun, pointing → DET; “me, my” → PRON \\
+\tg{vm} & object marker, “that” → PART; clause-initial “yes” before a comma → INTJ \\
+\tg{la} & between two nouns / names / pronouns → CCONJ; otherwise PART \\
+\tg{acham} & group → NOUN; ten → NUM; sleep → VERB \\
+\tg{bolo} & DET in every use, including “if” \\
+\tg{so}, \tg{ho} / \tg{soka} & DET / ADV (not case particles) \\
+\tg{donyi}, \tg{poolu} & sun, moon → NOUN, O; in a divine name → CULT; month → DATE \\
+\tg{kula}, \tg{jila}, \tg{dubv}, \tg{hvla} & VERB \\
+\tg{okv}, \tg{hvbv}, \tg{hvka}, \tg{jeka}, \tg{nyila} & CCONJ \\
+\tg{vdw} & plural → PART, O, always its own token \\
+\end{longtable}
+
+\section{Glossary of terms}\label{sec:I}
+
+\begin{longtable}{P{0.206}P{0.794}}
+\toprule
+\thead{Term} & \thead{Meaning} \\
+\midrule
+\endhead
+\bottomrule
+\endfoot
+\textbf{Adjudication} & Resolving disagreements between annotators by applying this book, and recording the reason. \\
+\textbf{BIO} & The labelling scheme that marks the Beginning and Inside of each entity, and tokens Outside any entity. \\
+\textbf{Bitext} & Tagin sentences paired with their translations. \\
+\textbf{CARE} & Principles for Indigenous data governance: Collective benefit, Authority to control, Responsibility, Ethics. \\
+\textbf{Classifier} & A prefix on a numeral showing the shape or kind of thing counted. \\
+\textbf{CoNLL-U} & The tab-separated file format of the Universal Dependencies project. \\
+\textbf{CULT} & The entity type for culturally significant beings, practices, roles, groups and artifacts. \\
+\textbf{FAIR} & Principles for research data: Findable, Accessible, Interoperable, Reusable. \\
+\textbf{Gold data} & Data annotated independently by two people and adjudicated. \\
+\textbf{κ (kappa)} & Cohen’s measure of agreement between two annotators, corrected for chance. \\
+\textbf{Lexicalised} & Fixed as a single word in the language, even if it was once two. \\
+\textbf{MRST} & Modified Roman Script for Tagin, the standard spelling (also called the GinLish spelling). \\
+\textbf{Mooya / Mookwng} & The two spelling traditions of the Tagin Bible translations. \\
+\textbf{NFC} & Unicode Normalization Form C, the standard way of storing accented and combined characters. \\
+\textbf{Particle} & A short grammatical word that follows another word (case, tense, negation…); tagged PART. \\
+\textbf{Register} & A style of language for a setting, e.g. everyday or ritual. \\
+\textbf{Silver data} & Data annotated by one person, or by a model and checked by one person. \\
+\textbf{Span} & One or more consecutive tokens forming one entity. \\
+\textbf{Token} & One unit of text that receives one POS tag and one entity label. \\
+\textbf{UPOS} & The Universal Dependencies part-of-speech tagset. \\
+\end{longtable}
+
+\section{Tagin and Galo correspondences}\label{sec:J}
+
+Tagin and Galo are closely related Tani languages with the same set of sounds, written in different Roman scripts. This appendix supports parallel and comparative work. It is not a conversion table: Galo text is never converted into Tagin (§\secref{5.5}).
+
+\begin{longtable}{P{0.183}P{0.126}P{0.262}P{0.429}}
+\toprule
+\thead{Sound} & \thead{Tagin} & \thead{Galo} & \thead{Example (Tagin / Galo)} \\
+\midrule
+\endhead
+\bottomrule
+\endfoot
+ŋ & \tg{ng} & \tg{q} & \tg{ngo} / \tg{qo} “I” \\
+ɲ & \tg{ny} & \tg{x} & \tg{anyi} / \tg{axi} \\
+ə & \tg{v} & \tg{v} & \tg{vm} / \tg{`vm} \\
+ɨ & \tg{w} & \tg{w} & \tg{bww} / \tg{`bww} \\
+long vowel & doubled & doubled & \tg{naam} \\
+double consonant & not written & written & \tg{okv} / \tg{okkv} \\
+tone & not written & leading backtick \tg{`} & \tg{la} / \tg{`la} \\
+\end{longtable}
+
+\textbf{Shared grammatical words:}
+
+\begin{itemize}
+\item \textbf{Pronouns:} \tg{ngo} / \tg{qo}, \tg{no} / \tg{no}, \tg{bww} / \tg{`bww}, \tg{ngunu} / \tg{`qunu}, \tg{bulu} / \tg{`bulu}
+
+\item \textbf{Particles:} \tg{lo}, \tg{vm}, \tg{gv}, \tg{bv}, \tg{ku}, \tg{to}, \tg{ma} / \tg{maa}, \tg{re} / \tg{`ree}, \tg{do} / \tg{`duu}, \tg{la} / \tg{`la}
+
+\item \textbf{Determiner:} \tg{go}
+
+\item \textbf{Conjunctions:} \tg{okv} / \tg{okkv}, \tg{gola}, \tg{gvla}
+
+\end{itemize}
+
+Galo annotated under this book follows the same POS and NER rules, with these Galo-specific conventions:
+
+\begin{itemize}
+\item Galo \tg{acham} + a number word is one hyphenated NUM token: \tg{acham-`kanv} (70), \tg{acham-`piinv} (80), \tg{acham-`keqqaa} (90).
+
+\item \tg{`laa} is written \tg{`la}.
+
+\item The name of the ancestor Abotani is one token, \tg{abo-tanii} (NOUN, B-CULT), as Tagin \tg{abu-tanyi}.
+
+\item A title before a name forms one PER span: \tg{axi aqam} = B-PER I-PER.
+
+\end{itemize}
+
+\section{Sources}\label{sec:K}
+
+\subsection*{Tagin sources}
+
+\begin{itemize}
+\item \textit{Tagin Dictionary}, with grammar chapters: Alphabets and Phonology; Morphology and Syntax; Noun; Pronoun; Verb and Tense; Active and Passive Voice; Adverb; Article; Gerund; Conjunction; Mood; Adjectives; The Countings.
+
+\item \textit{Tagin Glossary}.
+
+\item \textit{Tagin Gaam Kitab}, school readers published by the State Council of Educational Research and Training (SCERT), Arunachal Pradesh.
+
+\item The Tagin Bible translations in the Mooya and Mookwng spelling traditions.
+
+\item Tagin–English and Tagin–Hindi parallel texts in the MRST (GinLish) spelling.
+
+\item Community-compiled lists of month names, deities and spirits, ritual and everyday vocabulary, and loanword transcriptions.
+
+\item Dugi, T. (2026). Tagin-EtLiNER: Tagin ethno-linguistic named entity recognition. \tg{https: //arxiv.org/abs/2603.09716}.
+
+\end{itemize}
+
+\subsection*{Scholarship on Tani languages}
+
+\begin{itemize}
+\item Sun, J. T.-S. (1993). \textit{A Historical-Comparative Study of the Tani (Mirish) Branch in Tibeto-Burman.} PhD thesis, University of California, Berkeley.
+
+\item Post, M. W. (2007). \textit{A Grammar of Galo.} PhD thesis, La Trobe University.
+
+\item Post, M. W. (2013). Defining and classifying Tani languages.
+
+\item Post, M. W. (2015). Sino-Tibetan negation and the case of Galo. \textit{Language and Linguistics} 16(3).
+
+\end{itemize}
+
+\subsection*{Annotation and data standards}
+
+\begin{itemize}
+\item de Marneffe, M.-C., Manning, C. D., Nivre, J. \& Zeman, D. (2021). Universal Dependencies. \textit{Computational Linguistics} 47(2).
+
+\item Tjong Kim Sang, E. F. \& De Meulder, F. (2003). Introduction to the CoNLL-2003 shared task: language-independent named entity recognition. \textit{Proceedings of CoNLL-2003}.
+
+\item Adelani, D. I. et al. (2021). MasakhaNER: Named entity recognition for African languages. \textit{Transactions of the ACL} 9.
+
+\item Artstein, R. \& Poesio, M. (2008). Inter-coder agreement for computational linguistics. \textit{Computational Linguistics} 34(4).
+
+\item Bender, E. M. \& Friedman, B. (2018). Data statements for natural language processing. \textit{Transactions of the ACL} 6.
+
+\item Carroll, S. R. et al. (2020). The CARE Principles for Indigenous Data Governance. \textit{Data Science Journal} 19.
+
+\item Wilkinson, M. D. et al. (2016). The FAIR Guiding Principles for scientific data management and stewardship. \textit{Scientific Data} 3.
+
+\item Bradner, S. (1997). RFC 2119 and Leiba, B. (2017). RFC 8174: Key words for use in RFCs to indicate requirement levels (BCP 14).
+
+\end{itemize}
+
+\subsection*{Reference facts}
+
+Classification, codes, speaker numbers and status: Census of India 2011; Glottolog \tg{tagi1241}; Ethnologue \tg{tgj}; UNESCO Atlas of the World’s Languages in Danger.
+
+\section{Edition history}\label{sec:L}
+
+\begin{longtable}{P{0.093}P{0.131}P{0.776}}
+\toprule
+\thead{Edition} & \thead{Date} & \thead{Changes} \\
+\midrule
+\endhead
+\bottomrule
+\endfoot
+\edition{} & 2026-12-21 & \textbf{Spelling rulings.} \tg{mwnwng} and \tg{mvnwng} “all” are both correct, and the standard uses \tg{mwnwng}. Eight is \tg{piinw}, “stormy” is \tg{doogum bv} and “one small round thing” is \tg{charkin} (variant \tg{charking}), with the classifier prefix \tg{char-}. \tg{pa} / \tg{paa} and \tg{ai} / \tg{hai} are listed as different words, the question particle is written \tg{ai}, “has come” is \tg{aado}, and “heavy” is \tg{aii} or \tg{vii}. Normalization table, word lists, validation checks and quick reference updated. Decision register R49–R53. \\
+5.1 & 2026-10-06 & \textbf{Position tests for} \textbf{\tg{nyi}} \textbf{and} \textbf{\tg{nyii}} (§\secref{11.1}): \tg{nyi} directly after a person’s name, pronoun or kinship term is the marker; \tg{nyi} at the start of a clause, before a quantifier, plural, case or topic particle, determiner or number, at the end of a sentence, after \tg{kvvbi}, after a \tg{-nv} word or after a possessive is \tg{nyii}. The tests come from a review of the 9,521 standalone \tg{nyi} in the Tagin–English parallel corpus. Normalization table and quick reference point to them. No earlier rule is reversed. Decision register R45–R48. \\
+5.0 & 2026-09-29 & \textbf{Completion of the native speaker’s review of the Tagin New Testament.} Particles are written apart in forms earlier listed as single words: \tg{lvga bv}, \tg{bunu gv}, \tg{hugu lo}, \tg{gvri la}, \tg{ngo gv}; \tg{lvgabv}, \tg{bunugv}, \tg{hugulo}, \tg{gvrila} and \tg{ngogv} are removed from Appendix A and from the lexicalised exceptions, and the book’s examples are updated. New lists of words kept whole and of pairs that are different words joined and apart. New examples of paired compounds, Mooya conversions (\tg{mvnglwk} → \tg{mwnglwk}, \tg{kokwng} → \tg{kookwng}, \tg{logo} → \tg{loogo}) and loanwords for units of measure (\tg{kilomitar}, \tg{mitar}, \tg{pit}, \tg{mails}). Normalization table, validation checks and quick reference updated. Major edition because earlier rules are reversed. Decision register R41–R44. \\
+4.0 & 2026-09-29 & \textbf{Rulings from a native speaker’s review of the Tagin New Testament (Mooya spelling).} “You all” is \tg{nunu} (also at the start of longer words) and “you two” is \tg{nunyi}; \tg{nonu} is removed from the pronoun lists. A name and \tg{nyi} are two tokens (\tg{jisu nyi}, \tg{pwknvyarnv nyi}); \tg{jisunyi} and \tg{pwknvyarnvnyi} are no longer lexicalised exceptions. The future \tg{re} and the command \tg{to} are written apart from the verb (\tg{vngji re}, \tg{vngro to}), with the exceptions \tg{jire} and \tg{adu roto}. “Oneself” is \tg{atu boongv}, and the passive marker is written \tg{boongv}. Mooya conversions added: \tg{koching} → \tg{kooching}, \tg{oguaingbv} → \tg{hugu aing bv}, \tg{nonu} → \tg{nunu}; the Mooya–Mookwng word list and its limits described. Validation checks and quick reference updated. Major edition because earlier rules are reversed. Decision register R33–R40. \\
+3.1 & 2026-09-28 & Hyphen rule refined: the one-hyphen limit applies to \textbf{native Tagin words}; hyphenated \textbf{foreign names and terms keep all their hyphens} (\tg{majar-i-sarip}, \tg{pruf-op-uvrk}). \textbf{Abbreviations keep their original letters} in lowercase (\tg{nft}, \tg{upi}, \tg{cd}) instead of letter-name spellings (\tg{en-ep-ti}, \tg{yu-pi-ai}, \tg{si-di} / \tg{sidi}). A double hyphen \tg{--} is a typo and is written as one (\tg{boosik--bomik} → \tg{boosik-bomik}). Decision register R30–R32. \\
+3.0 & 2026-09-28 & \textbf{General-purpose standard.} Tagin described with seven vowels (\tg{a e i o u v w}); \tg{e} added to the standard letters. A token contains at most one hyphen (\tg{rokpu-podo polo}), except abbreviations written with hyphenated English letter names (\tg{en-ep-ti}). All open questions decided and recorded in the decision register (Appendix \secref{G}): everyday animals, food and body parts are O; standalone sun and moon are O; \tg{seeyu} is the time word “last night”; untranslated \tg{nyi} in noun positions is \tg{nyii}; PROPN with O limited to language and foreign-group names; month names standardised with regional variants; homographs tagged by context; \tg{bolo} is DET in every use; \tg{kam} after a verb is VERB; \tg{aku} is ADJ; \tg{so}, \tg{ho}, \tg{hoka} are DET and \tg{soka} ADV; names of deities and festivals are NOUN + CULT. New chapters: difficult entity cases, annotators and adjudication, agreement measurement, model-assisted annotation, validation, maintenance of the standard, access levels and take-down. New formats: CoNLL-U. New appendices: decision register, quick reference card. Deity descriptions edited for clarity; place list cleaned and sorted. \\
+2.1 & 2026-09-28 & \tg{nam} “(to) you” is PRON; \tg{nam} for “house” is corrected to \tg{naam}; \tg{nga} is a pointing determiner (DET), not an article, and “me, my” is PRON; \tg{kunyibokar} is written \tg{kunyi-bokar}. \\
+2.0 & 2026-09-28 & Full rewrite: language profile; sound system and dialect alternations; grammar sketch with case, pronoun and tense-aspect-mood tables; conversion rules for the dictionary, Mooya, IPA and loanword spellings; POS and NER decision procedures; mapping from older tagsets; crosswalk to a fine-grained NER scheme; numerals and classifiers; calendar; gazetteers; kinship and clans; worked examples; workflow, quality targets, data statement; stewardship and ethics. \tg{nyi} established as the object / recipient marker for people. \\
+1.x & 2026-09-27 & First edition: spelling normalization (\tg{vh} → \tg{v}, \tg{polo} → \tg{poolo}, \tg{tani} → \tg{tanyi}, \tg{adw} → \tg{vdw} / \tg{adww}, \tg{nyi} → \tg{nyii}…), POS and NER conventions, chant splitting, lowercase text. \\
+\end{longtable}
+
+\end{document}

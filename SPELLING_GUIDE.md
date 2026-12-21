@@ -36,7 +36,7 @@ Both the Tagin Bible and GinLish are in this standard spelling (*The Tagin Annot
 | `ch` | [tɕ] | `achin` food | never ends a word |
 | `j` | [dʑ] | `jinam` to give | never ends a word |
 | `y` | [j] | `yalu` | never ends a word |
-| `r` | [ɾ] (flap) | `ritola` | |
+| `r` | [ɾ] (flap) | `ritola`, `takar` | |
 | `h` | [h] | `hugu` what | only at the start or in the middle of a word |
 | `b p m t d k g s l n` | as in English | | no [v]: English *v* → `b`; English *f* → `p` |
 
@@ -45,6 +45,8 @@ Both the Tagin Bible and GinLish are in this standard spelling (*The Tagin Annot
 - **Case:** everything is lowercase, names included.
 - **Hyphens:** a hyphen joins the two parts of one compound (`si-donyi`).
 - **Punctuation:** in the corpus, punctuation stands apart from words (`vm , ngo chindo .`).
+- **`mwnwng` and `mvnwng`:** both are correct, but write `mwnwng`.
+- **Preferred spellings:** `piinw` 8 (not `pinw`), `doogum bv` "stormy" (not `dogum bv`), `charkin` (not `carkin`; `charking` is a variant).
 
 ---
 
