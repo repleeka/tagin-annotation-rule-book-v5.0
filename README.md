@@ -16,7 +16,7 @@ This repository contains the official **Tagin Annotation Rule Book (Edition 5.2,
 
 ## What's new in Edition 5.2
 
-Edition 5.2 settles these spellings (rulings R49–R53):
+Edition 5.2 settles these spellings (rulings R49–R54):
 
 - **`mwnwng`** "all". `mvnwng` is also correct, but the standard uses `mwnwng`.
 - **`piinw`** 8, not `pinw`.
@@ -25,6 +25,7 @@ Edition 5.2 settles these spellings (rulings R49–R53):
 - **`pa`** (particle; "cut") and **`paa`** "morning, bright" are different words, and so are **`ai`** (question particle) and **`hai`** (shamanic word for water).
 - **`aado`** "has come", not `ado`.
 - **`aii`** or **`vii`** "heavy", not `ai`. Both are correct.
+- **`ma bvju`** as two words, not `mabvju` or `mabv ju`.
 
 Data prepared under an earlier edition should be updated to these spellings.
 
