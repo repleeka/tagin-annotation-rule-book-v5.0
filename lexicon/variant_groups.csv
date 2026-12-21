@@ -1,0 +1,918 @@
+standard_offered,variants (spelling>suggestion),variant_count,standard_count,standard_from,corpora,all_counts
+mwnwng ngv,mvnwngnga>mwnwng_nga manwngngv>mwnwng_ngv mvnwnnga>mwnwng_ngv mvnngnga>mwnwng_ngv mvnwngng>mwnwng_ngv umvnwnngv>mwnwng_ngv manwnngv>mwnwng_ngv,53,126,most used,Baman_Gyama Lardwk_Karv Take_Lusi Taliha,mvnwngngv:126 mvnwngnga:42 manwngngv:3 mvnwnnga:2 mvnngnga:2 mvnwngng:2 umvnwnngv:1 manwnngv:1
+mwnwng,mvnwng>mwnwng manwng>mwnwng,54,111,reviewed,Baman_Gyama Lardwk_Karv Riabu_Bate Take_Lusi Taliha Tungon,mwnwng:111 mvnwng:47 manwng:7
+tagin,takgin>tagin hutagin>tagin taaginv>tagin_v tagina>tagin tagino>tagin tagian>tagin,7,145,reviewed,Baman_Gyama Lardwk_Karv Riabu_Bate Take_Lusi Taliha Tungon,tagin:145 takgin:2 hutagin:1 taaginv:1 tagina:1 tagino:1 tagian:1
+ngunu gv,ngonuga>ngunu_gv ngonug>ngunu_gv ngonugo>ngunu_gv ngonuakv>ngunu_gv ngonugvv>ngunu_gv_v,21,123,most used,Ayo_Sarpa Baman_Gyama Giogam_Gumja Lardwk_Karv Take_Lusi Taliha,ngonugv:123 ngonuga:17 ngonug:1 ngonugo:1 ngonuakv:1 ngonugvv:1
+nampam,nampum>nampam nampama>nampam naampam>nampam nampammv>nampam_v nampm>nampam,8,96,reviewed,Ayo_Sarpa Baman_Gyama Lardwk_Karv Take_Lusi Taliha Tungon,nampam:96 nampum:3 nampama:2 naampam:1 nampammv:1 nampm:1
+dupit,dopit>dupit dupitv>dupit_v dvpit>dupit dupitu>dupit dupita>dupit dupiutv>dupit_v dupwt>dupit,44,54,most used,Taliha,dupit:54 dopit:17 dupitv:17 dvpit:5 dupitu:2 dupita:1 dupiutv:1 dupwt:1
+minam,monam>minam minmv>minam_v vvminam>minam minamu>minam minamvv>minam_v miinam>minam,8,73,reviewed,Baman_Gyama Lardwk_Karv Riabu_Bate Tagin_Proverbs_Female Take_Lusi Taliha Tungon,minam:73 monam:2 minmv:2 vvminam:1 minamu:1 minamvv:1 miinam:1
+talin,taalin>talin talian>talin,2,71,reviewed,Baman_Gyama Taliha Tungon,talin:71 taalin:1 talian:1
+inglis,inglisa>inglis inglisi>inglis aiinglis>inglis englis>inglis,5,67,reviewed,Lardwk_Karv Take_Lusi Tungon,inglis:67 inglisa:2 inglisi:1 aiinglis:1 englis:1
+morko,mvrko>morko,2,63,reviewed,Ayo_Sarpa Baman_Gyama Lardwk_Karv Take_Lusi Taliha Tungon,morko:63 mvrko:2
+mvlin,milin>mvlin malin>mvlin,15,45,reviewed,Giogam_Gumja Lardwk_Karv Take_Lusi Taliha Tungon,mvlin:45 milin:13 malin:2
+mindo,minda>min mindv>min_v mindi>min,6,52,reviewed,Baman_Gyama Lardwk_Karv Riabu_Bate Tagin_Proverbs_Female Take_Lusi Taliha Tungon,mindo:52 minda:3 mindv:2 mindi:1
+mintam,mintum>mintam,1,54,reviewed,Lardwk_Karv Take_Lusi Tungon,mintam:54 mintum:1
+lvkwng,lokwng>lvkwng lakwng>lvkwng,3,48,reviewed,Lardwk_Karv Take_Lusi Taliha Tungon,lvkwng:48 lokwng:2 lakwng:1
+nyigam,nyikam>nyigam nyegam>nyigam onyigam>nyigam nyigamva>nyigam,10,40,reviewed,Ayo_Sarpa Baman_Gyama Lardwk_Karv Riabu_Bate Take_Lusi Taliha Tungon,nyigam:40 nyikam:7 nyegam:1 onyigam:1 nyigamva:1
+kainam,kinam>kainam kinamv>kainam_v kinama>kainam ikinam>kainam,41,2,reviewed,Ayo_Sarpa Lardwk_Karv Take_Lusi Tungon,kainam:2 kinam:30 kinamv:7 kinama:3 ikinam:1
+mvnyikinyi,mvnyikvnyi>mvnyikinyi manyikinyi>mvnyikinyi mvnyikenyi>mvnyikinyi mvnyikanyi>mvnyikinyi mvnyiknyi>mvnyikinyi minyikinyi>mvnyikinyi,10,33,most used,Lardwk_Karv Tagin_Proverbs_Female Take_Lusi,mvnyikinyi:33 mvnyikvnyi:5 manyikinyi:1 mvnyikenyi:1 mvnyikanyi:1 mvnyiknyi:1 minyikinyi:1
+kunam,konam>kunam kunama>kunam kanunam>kunam vknam>kunam kunamav>kunam_v,13,29,reviewed,Lardwk_Karv Take_Lusi Taliha Tungon,kunam:29 konam:7 kunama:3 kanunam:1 vknam:1 kunamav:1
+svjak,sijak>svjak svjakko>svjak svvvjak>svjak svvjak>svjak,4,34,reviewed,Ayo_Sarpa Lardwk_Karv Take_Lusi Tungon,svjak:34 sijak:1 svjakko:1 svvvjak:1 svvjak:1
+mootum,mootam>mootum meotum>mootum motum>mootum,4,34,reviewed,Baman_Gyama Lardwk_Karv Take_Lusi Taliha Tungon,mootum:34 mootam:2 meotum:1 motum:1
+kitapv,kitap>kitapv,32,3,reviewed,Baman_Gyama Lardwk_Karv Riabu_Bate,kitapv:3 kitap:32
+kambv,kamba>kam kumambv>kam_bv,2,32,reviewed,Taliha Tungon,kambv:32 kamba:1 kumambv:1
+minsu,minsv>minsu_v minso>minsu minse>minsu mminsu>minsu minsa>minsu,20,13,reviewed,Baman_Gyama Lardwk_Karv Take_Lusi Taliha Tungon,minsu:13 minsv:16 minso:1 minse:1 mminsu:1 minsa:1
+kaatam,okvkaatam>kaatam katam>kaatam,2,31,reviewed,Lardwk_Karv Take_Lusi Taliha,kaatam:31 okvkaatam:1 katam:1
+karnv,karna>karnv,11,22,most used,Taliha,karnv:22 karna:11
+mindu,mintu>min,2,30,reviewed,Ayo_Sarpa Baman_Gyama Lardwk_Karv Tagin_Proverbs_Female Take_Lusi Taliha Tungon,mindu:30 mintu:2
+lvgab,olvgabv>lvgab_v lvgaba>lvgab ulvgabv>lvgab_v lvgabai>lvgab lvgap>lvgab,28,4,reviewed,Baman_Gyama Lardwk_Karv Take_Lusi Taliha,lvgab:4 olvgabv:22 lvgaba:3 ulvgabv:1 lvgabai:1 lvgap:1
+jaaring,jaring>jaaring jarring>jaaring,6,26,reviewed,Lardwk_Karv Take_Lusi Tungon,jaaring:26 jaring:5 jarring:1
+mvnam,mvnanam>mvnam,1,30,reviewed,Ayo_Sarpa Baman_Gyama Lardwk_Karv Riabu_Bate Take_Lusi Taliha Tungon,mvnam:30 mvnanam:1
+mwnwng gv,mvnwngg>mwnwng_gv mvnwngngvgv>mwnwng_gv_gv,2,29,most used,Baman_Gyama Take_Lusi Taliha,mvnwnggv:29 mvnwngg:1 mvnwngngvgv:1
+umbonyi,mbonyi>umbonyi ambonyi>umbonyi ombonyi>umbonyi,3,27,reviewed,Ayo_Sarpa Baman_Gyama Lardwk_Karv Taliha,umbonyi:27 mbonyi:1 ambonyi:1 ombonyi:1
+mwngla,mvngla>mwngla,22,8,reviewed,Baman_Gyama Riabu_Bate Taliha Tungon,mwngla:8 mvngla:22
+minji,minjv>minji_v minju>minji,2,27,reviewed,Ayo_Sarpa Baman_Gyama Lardwk_Karv Taliha Tungon,minji:27 minjv:1 minju:1
+minbolo,minbol>minbo minvbolo>minbo_lo,5,23,reviewed,Baman_Gyama Lardwk_Karv Take_Lusi Taliha Tungon,minbolo:23 minbol:4 minvbolo:1
+sokin,sakin>sokin sookin>sokin svkin>sokin,5,22,reviewed,Ayo_Sarpa Giogam_Gumja Lardwk_Karv Take_Lusi Taliha Tungon,sokin:22 sakin:2 sookin:2 svkin:1
+lvkin,lwkin>lvkin lvkina>lvkin lvkinna>lvkin lvgin>lvkin,6,21,reviewed,Lardwk_Karv Take_Lusi Taliha Tungon,lvkin:21 lwkin:3 lvkina:1 lvkinna:1 lvgin:1
+bormvboru,bormvborua>bormvboru bormvboruv>bormvboru_v pormvboru>bormvboru burmvboru>bormvboru,9,18,most used,Lardwk_Karv Taliha,bormvboru:18 bormvborua:3 bormvboruv:3 pormvboru:2 burmvboru:1
+amluk,amluka>amluk amlok>amluk amlukka>amluk_ka amlukk>amluk amlukgv>amluk_gv,8,18,most used,Taliha,amluk:18 amluka:3 amlok:2 amlukka:1 amlukk:1 amlukgv:1
+minta,minit>minta minvta>minta,2,24,reviewed,Lardwk_Karv Riabu_Bate Taliha Tungon,minta:24 minit:1 minvta:1
+yalung,yalwng>yalung,17,9,reviewed,Lardwk_Karv Take_Lusi Taliha Tungon,yalung:9 yalwng:17
+takar,takkar>takar takarrv>takar_v takro>takar,7,18,reviewed,Lardwk_Karv Taliha Tungon,takar:18 takkar:4 takarrv:2 takro:1
+champi,chimpi>champi champia>champi,2,23,reviewed,Lardwk_Karv Take_Lusi Tungon,champi:23 chimpi:1 champia:1
+doopam,dopam>doopam,1,24,reviewed,Lardwk_Karv Riabu_Bate Tagin_Proverbs_Female Take_Lusi Tungon,doopam:24 dopam:1
+chamnyi,chamnyao>cham chamnyia>cham,2,23,reviewed,Lardwk_Karv Take_Lusi Tungon,chamnyi:23 chamnyao:1 chamnyia:1
+jvsvbi,jasvbi>jvsvbi jisvbi>jvsvbi jesvbi>jvsvbi,9,16,most used,Taliha,jvsvbi:16 jasvbi:6 jisvbi:2 jesvbi:1
+porok,poroko>porok pvrok>porok poruk>porok,6,18,reviewed,Ayo_Sarpa Lardwk_Karv Riabu_Bate Take_Lusi Tungon,porok:18 poroko:3 pvrok:2 poruk:1
+kalar,kalara>kalar kalarv>kalar_v kaalara>kalar kaalar>kalar kular>kalar,14,10,most used,Take_Lusi Taliha,kalar:10 kalara:5 kalarv:4 kaalara:3 kaalar:1 kular:1
+kaabwk,kabwk>kaabwk,2,21,most used,Lardwk_Karv Take_Lusi Taliha,kaabwk:21 kabwk:2
+gamso,gamsv>gamso_v,1,22,reviewed,Lardwk_Karv Take_Lusi Tungon,gamso:22 gamsv:1
+minwng,mining>minwng minwngng>minwng minwnngv>minwng_v,15,7,reviewed,Ayo_Sarpa Baman_Gyama Lardwk_Karv Tagin_Proverbs_Female Take_Lusi Taliha,minwng:7 mining:13 minwngng:1 minwnngv:1
+vklvgabv,vklvgab>vklvgabv gvlvgabv>vklvgabv hvklvgabv>vklvgabv klgabv>vklvgabv vklvgabi>vklvgabv okalvgabv>vklvgabv oklvgabv>vklvgabv vkvlagabv>vklvgabv vkvlvgabo>vklvgabv kvlvgabv>vklvgabv,12,10,most used,Lardwk_Karv Take_Lusi Taliha,vklvgabv:10 vklvgab:2 gvlvgabv:2 hvklvgabv:1 klgabv:1 vklvgabi:1 okalvgabv:1 oklvgabv:1 vkvlagabv:1 vkvlvgabo:1 kvlvgabv:1
+borudw,borodw>borudw borudv>borudw_v boruadw>borudw boruvdw>borudw borudwv>borudw_v porudw>borudw boruadwv>borudw_v,13,9,most used,Taliha,borudw:9 borodw:4 borudv:2 boruadw:2 boruvdw:2 borudwv:1 porudw:1 boruadwv:1
+mvngdv,mvngdu>mvngdv mvngdo>mvngdv mingdv>mvngdv mvngdw>mvngdv mvngtv>mvngdv mvngda>mvngdv,18,4,reviewed,Baman_Gyama Lardwk_Karv Taliha Tungon,mvngdv:4 mvngdu:5 mvngdo:5 mingdv:3 mvngdw:3 mvngtv:1 mvngda:1
+charmin,chermin>charmin chiarmen>charmin charman>charmin chearmin>charmin chiarmin>charmin chearman>charmin chearmian>charmin charmen>charmin,13,9,most used,Lardwk_Karv Riabu_Bate Taliha,charmin:9 chermin:3 chiarmen:2 charman:2 chearmin:2 chiarmin:1 chearman:1 chearmian:1 charmen:1
+linsor,linsur>linsor,5,17,most used,Lardwk_Karv Take_Lusi,linsor:17 linsur:5
+laikula,laakula>laikula lakla>laikula alakula>laikula,7,14,reviewed,Baman_Gyama Lardwk_Karv Take_Lusi Taliha Tungon,laikula:14 laakula:3 lakla:2 alakula:2
+ribolo,aribolo>ribo_lo ariapbolo>ribo_lo,2,19,reviewed,Ayo_Sarpa Lardwk_Karv Take_Lusi Taliha Tungon,ribolo:19 aribolo:1 ariapbolo:1
+nyipak,nynyipakv>nyipak_v,1,20,reviewed,Ayo_Sarpa Lardwk_Karv Take_Lusi Taliha Tungon,nyipak:20 nynyipakv:1
+minama,monama>mina_ma minamiam>mina hvminama>mina_ma minammiam>mina minamia>mina,8,13,reviewed,Lardwk_Karv Take_Lusi Taliha,minama:13 monama:4 minamiam:1 hvminama:1 minammiam:1 minamia:1
+takarrvrv,takarvrv>takarrvrv dakarvrv>takarrvrv,2,19,most used,Lardwk_Karv,takarrvrv:19 takarvrv:1 dakarvrv:1
+pwkin,pukin>pwkin pwkno>pwkin pakin>pwkin pwkkin>pwkin,8,13,reviewed,Lardwk_Karv Take_Lusi Taliha Tungon,pwkin:13 pukin:4 pwkno:2 pakin:1 pwkkin:1
+mimbur,mimbar>mimbur membur>mimbur mimbor>mimbur mmbur>mimbur,19,2,reviewed,Take_Lusi Taliha Tungon,mimbur:2 mimbar:13 membur:3 mimbor:2 mmbur:1
+mvlwk,mvlwkg>mvlwk amlwk>mvlwk malwk>mvlwk,3,17,reviewed,Ayo_Sarpa Lardwk_Karv Take_Lusi Taliha Tungon,mvlwk:17 mvlwkg:1 amlwk:1 malwk:1
+kaanam,kanam>kaanam,3,17,reviewed,Lardwk_Karv Tagin_Proverbs_Female Taliha Tungon,kaanam:17 kanam:3
+rinam,rianam>rinam,1,19,reviewed,Baman_Gyama Lardwk_Karv Taliha Tungon,rinam:19 rianam:1
+sijon,sijona>sijon sejon>sijon sijonv>sijon_v,4,16,most used,Take_Lusi,sijon:16 sijona:2 sejon:1 sijonv:1
+kurium,kvrium>kurium karium>kurium,3,17,reviewed,Giogam_Gumja Lardwk_Karv Tagin_Proverbs_Female Tungon,kurium:17 kvrium:2 karium:1
+egjampvl,egjampl>egjampvl egjampul>egjampvl,2,18,reviewed,Lardwk_Karv Take_Lusi Taliha,egjampvl:18 egjampl:1 egjampul:1
+kopak,kupak>kopak,2,18,reviewed,Lardwk_Karv Tungon,kopak:18 kupak:2
+kaatwka,kaatvka>kaatwka kaatka>kaatwka katwka>kaatwka kaaktwk>kaatwka kaatwga>kaatwka katatvka>kaatwka kaatwkka>kaatwka,11,8,most used,Lardwk_Karv Take_Lusi,kaatwka:8 kaatvka:3 kaatka:2 katwka:2 kaaktwk:1 kaatwga:1 katatvka:1 kaatwkka:1
+purti,parti>purti porti>purti,16,3,reviewed,Lardwk_Karv Take_Lusi Taliha,purti:3 parti:9 porti:7
+chindo,chundo>chin_do,1,18,reviewed,Lardwk_Karv Take_Lusi Taliha Tungon,chindo:18 chundo:1
+lvngdw,lvngdu>lvngdw,16,3,reviewed,Lardwk_Karv Riabu_Bate Taliha Tungon,lvngdw:3 lvngdu:16
+doonam,donam>doonam donamv>doonam_v,3,15,reviewed,Lardwk_Karv Take_Lusi Taliha Tungon,doonam:15 donam:2 donamv:1
+sakdwng,sisakdwng>sakdwng,1,17,most used,Lardwk_Karv,sakdwng:17 sisakdwng:1
+yachok,yichok>yachok ayachokku>yachok,2,15,reviewed,Ayo_Sarpa Baman_Gyama Lardwk_Karv Taliha Tungon,yachok:15 yichok:1 ayachokku:1
+nvgwng,nvgngv>nvgwng_v,1,16,reviewed,Lardwk_Karv Take_Lusi Tungon,nvgwng:16 nvgngv:1
+dibisi,dibisia>dibisi,1,16,most used,Taliha,dibisi:16 dibisia:1
+minjwk,minjwkkv>minjwk_v umminjwk>minjwk,2,15,reviewed,Lardwk_Karv Taliha Tungon,minjwk:15 minjwkkv:1 umminjwk:1
+dumpu,dumpo>dumpu tumpu>dumpu,10,6,reviewed,Ayo_Sarpa Lardwk_Karv Taliha Tungon,dumpu:6 dumpo:7 tumpu:3
+svbin,svben>svbin svbina>svbin svbun>svbin,9,7,reviewed,Baman_Gyama Lardwk_Karv Take_Lusi Taliha Tungon,svbin:7 svben:6 svbina:2 svbun:1
+kooching,koching>kooching,4,12,reviewed,Baman_Gyama Lardwk_Karv Taliha Tungon,kooching:12 koching:4
+sinsas,sinias>sinsas sinsasv>sinsas_v sinss>sinsas,3,13,most used,Taliha,sinsas:13 sinias:1 sinsasv:1 sinss:1
+dupitgv,dvpitgv>dupitgv dopitgv>dupitgv dupitvka>dupitgv_ka,7,9,most used,Taliha,dupitgv:9 dvpitgv:4 dopitgv:2 dupitvka:1
+pvlage,pvlvge>pvlage aplage>pvlage plage>pvlage pvlagev>pvlage_v apvlage>pvlage palage>pvlage,9,6,most used,Lardwk_Karv Take_Lusi Taliha,pvlage:6 pvlvge:3 aplage:2 plage:1 pvlagev:1 apvlage:1 palage:1
+manam,mamnam>manam mananam>manam,3,12,reviewed,Baman_Gyama Lardwk_Karv Tagin_Proverbs_Female Take_Lusi Taliha Tungon,manam:12 mamnam:2 mananam:1
+minggv,minggi>minggv minggu>minggv,2,13,reviewed,Baman_Gyama Lardwk_Karv Riabu_Bate Taliha Tungon,minggv:13 minggi:1 minggu:1
+yilwk,uyivlwk>yilwk,1,14,reviewed,Baman_Gyama Lardwk_Karv Tungon,yilwk:14 uyivlwk:1
+hvbv ribolo,vbribol>hvbv_ribolo vbribolo>hvbv_ribolo vbvrvbolo>hvbv_ribolo obribolo>hvbv_ribolo vbrwbolo>hvbv_ribolo vbribolu>hvbv_ribolo vbvripvbolo>hvbv_ribolo vbvribollv>hvbv_ribolo_v vbvrabol>hvbv_ribolo,12,3,most used,Lardwk_Karv Take_Lusi Taliha,vbvribolo:3 vbribol:2 vbribolo:2 vbvrvbolo:2 obribolo:1 vbrwbolo:1 vbribolu:1 vbvripvbolo:1 vbvribollv:1 vbvrabol:1
+poonam,ponam>poonam,8,7,reviewed,Lardwk_Karv Taliha,poonam:7 ponam:8
+apngachi,abngachi>apngachi apwngachi>apngachi abwngachi>apngachi,4,11,most used,Taliha,apngachi:11 abngachi:2 apwngachi:1 abwngachi:1
+maabolo,mabolo>maabolo imabolo>maabolo mabol>maabolo,13,1,reviewed,Ayo_Sarpa Lardwk_Karv Taliha,maabolo:1 mabolo:11 imabolo:1 mabol:1
+mvgap,mwgap>mvgap,1,13,most used,Lardwk_Karv Take_Lusi,mvgap:13 mwgap:1
+dobolo,dobolu>dobolo dodvbolo>dobolo dobol>dobolo,3,11,reviewed,Lardwk_Karv Take_Lusi Taliha,dobolo:11 dobolu:1 dodvbolo:1 dobol:1
+iskul,iskulo>iskul vskul>iskul sikul>iskul uskul>iskul,4,10,reviewed,Lardwk_Karv Take_Lusi Tungon,iskul:10 iskulo:1 vskul:1 sikul:1 uskul:1
+tvrwng,trwng>tvrwng trwnga>tvrwng,2,12,reviewed,Lardwk_Karv Riabu_Bate Tungon,tvrwng:12 trwng:1 trwnga:1
+naakum,naakam>naakum,1,13,reviewed,Taliha Tungon,naakum:13 naakam:1
+bormv,borom>bormv bormw>bormv bvrmv>bormv,3,11,reviewed,Lardwk_Karv Riabu_Bate Taliha Tungon,bormv:11 borom:1 bormw:1 bvrmv:1
+kaunting,aikaunting>kaunting,1,13,most used,Lardwk_Karv Take_Lusi,kaunting:13 aikaunting:1
+milak,milake>milak milke>milak,2,11,reviewed,Baman_Gyama Lardwk_Karv Taliha,milak:11 milake:1 milke:1
+pakmi,pakma>pakmi pakum>pakmi,3,10,reviewed,Ayo_Sarpa Lardwk_Karv Taliha Tungon,pakmi:10 pakma:2 pakum:1
+tuenti,tunti>tuenti,8,5,reviewed,Lardwk_Karv Take_Lusi Tungon,tuenti:5 tunti:8
+soomin,somin>soomin,2,11,reviewed,Lardwk_Karv Tungon,soomin:11 somin:2
+nayam,nayamv>nayam_v honayam>nayam nayama>nayam,4,9,most used,Ayo_Sarpa Lardwk_Karv,nayam:9 nayamv:2 honayam:1 nayama:1
+mvngdunv,mvngdin>mvngdunv mingvdunv>mvngdunv,3,10,most used,Baman_Gyama Taliha,mvngdunv:10 mvngdin:2 mingvdunv:1
+dablu,daplu>dablu dabul>dablu,8,5,most used,Lardwk_Karv Take_Lusi,dablu:5 daplu:5 dabul:3
+hvkv lvga,vklvga>hvkv_lvga,6,7,most used,Lardwk_Karv Tagin_Proverbs_Female Taliha,vkvlvga:7 vklvga:6
+taujen,taujan>taujen taujin>taujen taojen>taujen,6,7,most used,Lardwk_Karv Take_Lusi,taujen:7 taujan:4 taujin:1 taojen:1
+oguaribv,ogaribv>oguaribv guaribv>oguaribv hoguaribv>oguaribv aoguariba>oguaribv ogarib>oguaribv,7,6,most used,Lardwk_Karv Take_Lusi,oguaribv:6 ogaribv:2 guaribv:2 hoguaribv:1 aoguariba:1 ogarib:1
+lwknam,lwknamo>lwknam holwknam>lwknam holwknamv>lwknam_v lwknama>lwknam lvknam>lwknam,5,8,reviewed,Lardwk_Karv Take_Lusi Taliha Tungon,lwknam:8 lwknamo:1 holwknam:1 holwknamv:1 lwknama:1 lvknam:1
+mvtlap,mvdlap>mvtlap matlap>mvtlap mvtlab>mvtlap mvtalapo>mvtlap,7,6,most used,Lardwk_Karv Taliha,mvtlap:6 mvdlap:3 matlap:2 mvtlab:1 mvtalapo:1
+riakbu,riakbuv>riakbu_v riakup>riakbu,6,6,most used,Ayo_Sarpa Taliha,riakbu:6 riakbuv:4 riakup:2
+ngonuka,ngonuaka>ngonuka ngonukua>ngonuka ngonuokua>ngonuka,3,9,most used,Lardwk_Karv Take_Lusi Taliha,ngonuka:9 ngonuaka:1 ngonukua:1 ngonuokua:1
+kvrega,kiakvrega>kvrega kvriga>kvrega kvregv>kvrega_v,4,8,most used,Ayo_Sarpa Taliha,kvrega:8 kiakvrega:2 kvriga:1 kvregv:1
+klugv,kilugv>klugv kwlugv>klugv klwkugv>klugv kluga>klugv kolugv>klugv kulug>klugv klogv>klugv,9,3,reviewed,Baman_Gyama Giogam_Gumja Lardwk_Karv Riabu_Bate Taliha,klugv:3 kilugv:3 kwlugv:1 klwkugv:1 kluga:1 kolugv:1 kulug:1 klogv:1
+miotum,miotuma>miotum,1,11,reviewed,Lardwk_Karv Tungon,miotum:11 miotuma:1
+laklwk,vollaklwk>laklwk laglwk>laklwk loklwk>laklwk,3,9,reviewed,Baman_Gyama Take_Lusi Taliha Tungon,laklwk:9 vollaklwk:1 laglwk:1 loklwk:1
+pvtak,pitak>pvtak pvtag>pvtak pvtatki>pvtak pvtatak>pvtak,11,1,reviewed,Lardwk_Karv Taliha,pvtak:1 pitak:8 pvtag:1 pvtatki:1 pvtatak:1
+dvnvkv,dunvkv>dvnvkv donvkv>dvnvkv dvnvvkv>dvnvkv dnvkv>dvnvkv,8,4,reviewed,Giogam_Gumja Lardwk_Karv Riabu_Bate Taliha,dvnvkv:4 dunvkv:4 donvkv:2 dvnvvkv:1 dnvkv:1
+lwkbolo,lvkubolo>lwkbolo alwkubolo>lwkbolo lwkbolu>lwkbolo,4,8,most used,Lardwk_Karv Take_Lusi,lwkbolo:8 lvkubolo:2 alwkubolo:1 lwkbolu:1
+kisar,kasar>kisar kisarre>kisar_re,2,10,most used,Lardwk_Karv Take_Lusi,kisar:10 kasar:1 kisarre:1
+vdwbonyi,vdibonyi>vdwbonyi,1,11,most used,Taliha,vdwbonyi:11 vdibonyi:1
+nyalakv,anyalakv>nyalakv nyalak>nyalakv nyalakw>nyalakv,5,7,most used,Taliha,nyalakv:7 anyalakv:3 nyalak:1 nyalakw:1
+nyangvdw,nyangvdv>nyangvdw_v nyangadwv>nyangvdw_v nyaangvdwa>nyangvdw nyangdvdv>nyangvdw_v nyangadwa>nyangvdw nyangvdwa>nyangvdw nyaangvdwv>nyangvdw_v,9,3,most used,Taliha,nyangvdw:3 nyangvdv:2 nyangadwv:2 nyaangvdwa:1 nyangdvdv:1 nyangadwa:1 nyangvdwa:1 nyaangvdwv:1
+chakkin,chakin>chakkin chakina>chakkin,9,2,reviewed,Ayo_Sarpa Lardwk_Karv Take_Lusi Taliha Tungon,chakkin:2 chakin:8 chakina:1
+mvbolo,mibolo>mvbo_lo imbolo>mvbo_lo mbolo>mvbo_lo mvabolo>mvbo_lo,4,7,reviewed,Ayo_Sarpa Lardwk_Karv Take_Lusi Taliha Tungon,mvbolo:7 mibolo:1 imbolo:1 mbolo:1 mvabolo:1
+dvnam,oodvnam>dvnam,2,9,reviewed,Baman_Gyama Lardwk_Karv Taliha Tungon,dvnam:9 oodvnam:2
+chimpv,chimpu>chimpv chimbv>chimpv chimapv>chimpv,4,7,reviewed,Lardwk_Karv Take_Lusi Taliha Tungon,chimpv:7 chimpu:2 chimbv:1 chimapv:1
+lwkpvpv,lwkpv>lwkpvpv,7,4,reviewed,Lardwk_Karv Take_Lusi Tungon,lwkpvpv:4 lwkpv:7
+pimili,pimli>pimili pimilv>pimili_v pimile>pimili pimiliv>pimili_v pimilia>pimili,6,5,most used,Baman_Gyama Taliha,pimili:5 pimli:2 pimilv:1 pimile:1 pimiliv:1 pimilia:1
+lwkri,lwkre>lwkri,6,5,reviewed,Lardwk_Karv Take_Lusi,lwkri:5 lwkre:6
+nyormin,nyarmin>nyormin,1,10,reviewed,Baman_Gyama Lardwk_Karv Tungon,nyormin:10 nyarmin:1
+atu boongv,atubonga>atu_boongv atubung>atu_boongv atubvngv>atu_boongv,5,6,most used,Baman_Gyama Take_Lusi Taliha,atubongv:6 atubonga:3 atubung:1 atubvngv:1
+tarung,tarungnga>tarung_nga atarung>tarung,3,8,most used,Riabu_Bate,tarung:8 tarungnga:2 atarung:1
+yuniti,yunit>yuniti,2,9,most used,Lardwk_Karv Taliha,yuniti:9 yunit:2
+kaatalaka,kaatalakv>kaatalaka_v hokaatvlaka>kaatalaka kaatulaka>kaatalaka kaatalwka>kaatalaka kaatvlaka>kaatalaka kaadutvlaka>kaatalaka,6,5,most used,Lardwk_Karv Take_Lusi,kaatalaka:5 kaatalakv:1 hokaatvlaka:1 kaatulaka:1 kaatalwka:1 kaatvlaka:1 kaadutvlaka:1
+lwkdu,lwkdo>lwkdu lwkdudw>lwkdu,7,4,reviewed,Lardwk_Karv Take_Lusi Taliha Tungon,lwkdu:4 lwkdo:6 lwkdudw:1
+vkvnvnga,vkvnnga>vkvnvnga vkvnngv>vkvnvnga_v okvnvnga>vkvnvnga,4,7,most used,Take_Lusi Taliha,vkvnvnga:7 vkvnnga:2 vkvnngv:1 okvnvnga:1
+tvngto,tvngtv>tvngto_v tngto>tvngto,3,8,reviewed,Take_Lusi Taliha Tungon,tvngto:8 tvngtv:2 tngto:1
+mindunvla,mindanvla>mindunvla mindunlaai>mindunvla mindunla>mindunvla mindunvlv>mindunvla_v,4,7,most used,Lardwk_Karv Take_Lusi Taliha,mindunvla:7 mindanvla:1 mindunlaai:1 mindunla:1 mindunvlv:1
+siriam,sirim>siriam siram>siriam,5,6,most used,Taliha,siriam:6 sirim:3 siram:2
+kiunki,kinki>kiunki kunki>kiunki,6,5,most used,Taliha,kiunki:5 kinki:3 kunki:3
+svlumeru,svlumero>svlumeru svlvmeru>svlumeru svlmeru>svlumeru svlmero>svlumeru solumeru>svlumeru svlmer>svlumeru,9,2,reviewed,Lardwk_Karv Take_Lusi,svlumeru:2 svlumero:2 svlvmeru:2 svlmeru:2 svlmero:1 solumeru:1 svlmer:1
+abwngboru,abungboru>abwngboru abwngboro>abwngboru abungboruv>abwngboru_v,4,7,reviewed,Lardwk_Karv Taliha,abwngboru:7 abungboru:2 abwngboro:1 abungboruv:1
+chamkv,chaamkv>chamkv,3,8,reviewed,Lardwk_Karv Take_Lusi,chamkv:8 chaamkv:3
+nvngtv,nvngvtv>nvngtv nwngtv>nvngtv nvngta>nvngtv,10,1,reviewed,Riabu_Bate Tungon,nvngtv:1 nvngvtv:8 nwngtv:1 nvngta:1
+abwngvdw,abwngadwv>abwngvdw_v abngvdw>abwngvdw abwngvdwai>abwngvdw abwngngvdw>abwngvdw abwngadwa>abwngvdw abwngvdwv>abwngvdw_v,7,4,most used,Taliha,abwngvdw:4 abwngadwv:2 abngvdw:1 abwngvdwai:1 abwngngvdw:1 abwngadwa:1 abwngvdwv:1
+sikitri,svkitri>sikitri sikitiri>sikitri skitri>sikitri,5,6,reviewed,Riabu_Bate Take_Lusi Taliha Tungon,sikitri:6 svkitri:3 sikitiri:1 skitri:1
+mwnwngmvnwngnga,mvnwngmvnwngngv>mwnwngmvnwngnga_v mvnwngmvnwngv>mwnwngmvnwngnga_v,3,8,most used,Take_Lusi Taliha,mvnwngmvnwngnga:8 mvnwngmvnwngngv:2 mvnwngmvnwngv:1
+boruburmv,borubarmv>boruburmv borubormv>boruburmv,2,9,most used,Taliha,boruburmv:9 borubarmv:1 borubormv:1
+sunam,sonam>sunam saunam>sunam,3,7,reviewed,Baman_Gyama Lardwk_Karv Take_Lusi Tungon,sunam:7 sonam:2 saunam:1
+malikv,malik>malikv malika>malikv maalik>malikv,5,5,most used,Ayo_Sarpa Lardwk_Karv Taliha,malikv:5 malik:3 malika:1 maalik:1
+karla,karlo>karla kvrla>karla kekarla>karla karli>karla kuarla>karla karlia>karla,8,2,most used,Ayo_Sarpa Riabu_Bate Take_Lusi Taliha,karla:2 karlo:2 kvrla:2 kekarla:1 karli:1 kuarla:1 karlia:1
+jinam,junam>jinam,1,9,reviewed,Baman_Gyama Lardwk_Karv Taliha Tungon,jinam:9 junam:1
+dooring,doring>dooring,2,8,reviewed,Lardwk_Karv Riabu_Bate Tungon,dooring:8 doring:2
+mwngto,mwngdo>mwngto mvngto>mwngto,2,8,reviewed,Lardwk_Karv Taliha Tungon,mwngto:8 mwngdo:1 mvngto:1
+ajinvdwv,ajinvdv>ajinvdwv ajinvdwa>ajinvdwv ajinvdw>ajinvdwv ajenvdwv>ajinvdwv ajindv>ajinvdwv,6,4,most used,Baman_Gyama Taliha,ajinvdwv:4 ajinvdv:2 ajinvdwa:1 ajinvdw:1 ajenvdwv:1 ajindv:1
+yabin,yapbin>yabin yabinni>yabin yubin>yabin,4,6,reviewed,Baman_Gyama Lardwk_Karv Riabu_Bate Taliha Tungon,yabin:6 yapbin:2 yabinni:1 yubin:1
+mvlam,mvlim>mvlam mvlum>mvlam,8,2,reviewed,Lardwk_Karv Take_Lusi,mvlam:2 mvlim:7 mvlum:1
+alpabet,alpabvta>alpabet alpabeta>alpabet alpabit>alpabet alpabita>alpabet,4,6,most used,Lardwk_Karv Take_Lusi,alpabet:6 alpabvta:1 alpabeta:1 alpabit:1 alpabita:1
+skrip,skripv>skrip_v skripa>skrip,3,7,most used,Lardwk_Karv Take_Lusi,skrip:7 skripv:2 skripa:1
+raamwng,raaming>raamwng,1,9,most used,Lardwk_Karv Taliha,raamwng:9 raaming:1
+lvbwng,labwng>lvbwng,1,9,reviewed,Lardwk_Karv Tungon,lvbwng:9 labwng:1
+nyerung,nyirung>nyerung nyarung>nyerung,9,1,reviewed,Lardwk_Karv Take_Lusi Taliha Tungon,nyerung:1 nyirung:7 nyarung:2
+taging,taaging>taging taginga>taging,2,8,most used,Lardwk_Karv Take_Lusi,taging:8 taaging:1 taginga:1
+sibvlwkto,sibvlwkdo>sibvlwkto siblwkto>sibvlwkto svblwkto>sibvlwkto siplwkto>sibvlwkto siblwkdo>sibvlwkto,6,4,most used,Lardwk_Karv Take_Lusi,sibvlwkto:4 sibvlwkdo:2 siblwkto:1 svblwkto:1 siplwkto:1 siblwkdo:1
+program,programa>program programv>program_v,4,6,most used,Taliha,program:6 programa:2 programv:2
+populasion,populason>populasion populisin>populasion populasinv>populasion_v,5,5,most used,Taliha,populasion:5 populason:3 populisin:1 populasinv:1
+abwngngvdwbonyi,abwngngadwbonyi>abwngngvdwbonyi abngvdwbonyi>abwngngvdwbonyi abwngvdibonyi>abwngngvdwbonyi,4,6,most used,Taliha,abwngngvdwbonyi:6 abwngngadwbonyi:2 abngvdwbonyi:1 abwngvdibonyi:1
+riaknya,riaknyia>riaknya,1,8,most used,Ayo_Sarpa,riaknya:8 riaknyia:1
+pyokla,pyoklaila>pyokla_la,1,8,most used,Ayo_Sarpa Baman_Gyama Lardwk_Karv,pyokla:8 pyoklaila:1
+minla,minlula>min_la,1,8,reviewed,Ayo_Sarpa Take_Lusi Taliha Tungon,minla:8 minlula:1
+lakchi,lakachi>lakchi,1,8,reviewed,Ayo_Sarpa Lardwk_Karv Riabu_Bate Taliha Tungon,lakchi:8 lakachi:1
+taktv,taktw>taktv takvt>taktv daktv>taktv,5,4,reviewed,Ayo_Sarpa Lardwk_Karv,taktv:4 taktw:3 takvt:1 daktv:1
+minchi,mincho>minchi,1,8,reviewed,Lardwk_Karv Tagin_Proverbs_Female Taliha Tungon,minchi:8 mincho:1
+achar go,achiargo>achar_go chargo>achar_go,5,4,reviewed,Lardwk_Karv Taliha,achargo:4 achiargo:4 chargo:1
+dvvpar,dvvpwr>dvvpar dvvpr>dvvpar,3,6,most used,Lardwk_Karv,dvvpar:6 dvvpwr:2 dvvpr:1
+hvbv rito la,vbvrtvla>hvbv_rito_la vbritola>hvbv_rito_la vbritolv>hvbv_rito_la_v vbvrvtola>hvbv_rito_la bvriatla>hvbv_rito_la vbartola>hvbv_rito_la,6,3,most used,Baman_Gyama Lardwk_Karv Take_Lusi Taliha,vbvritola:3 vbvrtvla:1 vbritola:1 vbritolv:1 vbvrvtola:1 bvriatla:1 vbartola:1
+svkam,sikam>svkam svkama>svkam,2,7,reviewed,Lardwk_Karv Taliha Tungon,svkam:7 sikam:1 svkama:1
+toobvrinamv,tovbvrinamv>toobvrinamv tvvbvrinamv>toobvrinamv tobvrinamv>toobvrinamv,6,3,most used,Baman_Gyama Lardwk_Karv,toobvrinamv:3 tovbvrinamv:3 tvvbvrinamv:2 tobvrinamv:1
+karta,karte>karta kvrta>karta kartv>karta_v,5,4,most used,Lardwk_Karv Riabu_Bate Taliha,karta:4 karte:2 kvrta:2 kartv:1
+lvkuda,lvkuta>lvkuda lvkoda>lvkuda,5,4,reviewed,Lardwk_Karv Take_Lusi Taliha Tungon,lvkuda:4 lvkuta:3 lvkoda:2
+gorbwng,garbwng>gorbwng,1,8,reviewed,Lardwk_Karv Riabu_Bate,gorbwng:8 garbwng:1
+mindar,mintar>mindar mindatur>mindar mindor>mindar minditare>mindar,6,3,reviewed,Lardwk_Karv Take_Lusi Tungon,mindar:3 mintar:3 mindatur:1 mindor:1 minditare:1
+sentens,sentensa>sentens santensv>sentens_v santens>sentens,3,6,most used,Lardwk_Karv Take_Lusi,sentens:6 sentensa:1 santensv:1 santens:1
+nyanganv,nyianganv>nyanganv,1,8,most used,Taliha,nyanganv:8 nyianganv:1
+singnwng,svngnwng>singnwng singnvngv>singnwng_v,2,7,reviewed,Lardwk_Karv Taliha,singnwng:7 svngnwng:1 singnvngv:1
+chungnv,chongnv>chungnv chungno>chungnv,2,7,reviewed,Riabu_Bate Taliha Tungon,chungnv:7 chongnv:1 chungno:1
+jipisi,jipsi>jipisi,1,8,most used,Taliha,jipisi:8 jipsi:1
+abwngachiv,abwngngachiv>abwngachiv abwngngachi>abwngachiv abngngachi>abwngachiv,6,3,most used,Taliha,abwngachiv:3 abwngngachiv:3 abwngngachi:2 abngngachi:1
+rogap,rigap>rogap,1,7,reviewed,Lardwk_Karv,rogap:7 rigap:1
+riagum,riagom>riagum riogum>riagum,3,5,most used,Ayo_Sarpa Take_Lusi,riagum:5 riagom:2 riogum:1
+subolo,sibolo>subolo sabolo>subolo subola>subolo svbolo>subolo,5,3,reviewed,Ayo_Sarpa Lardwk_Karv Riabu_Bate Take_Lusi Taliha,subolo:3 sibolo:2 sabolo:1 subola:1 svbolo:1
+aplak,pulak>aplak pilak>aplak aplok>aplak apluk>aplak polak>aplak,5,3,reviewed,Lardwk_Karv Taliha Tungon,aplak:3 pulak:1 pilak:1 aplok:1 apluk:1 polak:1
+golti,golat>golti gulti>golti gwlti>golti,3,5,most used,Lardwk_Karv Taliha,golti:5 golat:1 gulti:1 gwlti:1
+mvlakula,molakula>mvlakula mvlaaikula>mvlakula mvlaikula>mvlakula mvlakala>mvlakula,4,4,most used,Ayo_Sarpa Baman_Gyama Lardwk_Karv Take_Lusi Taliha,mvlakula:4 molakula:1 mvlaaikula:1 mvlaikula:1 mvlakala:1
+mvlak,mvlaku>mvlak omvlakw>mvlak,2,6,reviewed,Ayo_Sarpa Lardwk_Karv Take_Lusi Taliha,mvlak:6 mvlaku:1 omvlakw:1
+tvnam,tovnamv>tvnam_v tanam>tvnam,5,3,reviewed,Lardwk_Karv Taliha Tungon,tvnam:3 tovnamv:4 tanam:1
+chimpa,chimpai>chimpa chimpabo>chimpa,3,5,reviewed,Lardwk_Karv Take_Lusi Taliha,chimpa:5 chimpai:2 chimpabo:1
+nwwrinv,nwwrin>nwwrinv nwwrina>nwwrinv,4,4,most used,Ayo_Sarpa,nwwrinv:4 nwwrin:3 nwwrina:1
+tarap,tvrap>tarap tarup>tarap tarba>tarap,3,5,reviewed,Ayo_Sarpa Lardwk_Karv Take_Lusi Taliha Tungon,tarap:5 tvrap:1 tarup:1 tarba:1
+porabv,pruabv>porabv prabv>porabv,3,5,most used,Lardwk_Karv Taliha,porabv:5 pruabv:2 prabv:1
+tvlakai,atvlaka>tvlakai tolakai>tvlakai tvlaika>tvlakai atalakai>tvlakai talakai>tvlakai,6,2,most used,Lardwk_Karv Take_Lusi,tvlakai:2 atvlaka:2 tolakai:1 tvlaika:1 atalakai:1 talakai:1
+aakubolo,okubolo>aakubolo akubolo>aakubolo akbolo>aakubolo,4,4,most used,Baman_Gyama Lardwk_Karv Take_Lusi Taliha,aakubolo:4 okubolo:2 akubolo:1 akbolo:1
+chingku,chingkv>chingku_v,1,7,reviewed,Lardwk_Karv Taliha Tungon,chingku:7 chingkv:1
+sitwng,svtwng>sitwng sitwngngv>sitwng_ngv sitwngv>sitwng_v sietwng>sitwng,5,3,most used,Baman_Gyama Lardwk_Karv,sitwng:3 svtwng:2 sitwngngv:1 sitwngv:1 sietwng:1
+mingku,mingko>mingku,1,7,reviewed,Lardwk_Karv Taliha Tungon,mingku:7 mingko:1
+hvbv rinamv,vbvrnamv>hvbv_rinamv vbvbarnamv>hvbv_rinamv vbvrinama>hvbv_rinamv,4,4,most used,Baman_Gyama Riabu_Bate Tagin_Proverbs_Female Taliha,vbvrinamv:4 vbvrnamv:2 vbvbarnamv:1 vbvrinama:1
+chindu,chinduai>chin,1,7,reviewed,Lardwk_Karv Take_Lusi Tungon,chindu:7 chinduai:1
+pvtatake,pvtataki>pvtatake pvtatakia>pvtatake,4,4,most used,Taliha,pvtatake:4 pvtataki:2 pvtatakia:2
+poonung,ponunga>poonung,1,7,reviewed,Lardwk_Karv Tungon,poonung:7 ponunga:1
+mwnglak,mvnglak>mwnglak mvnglaka>mwnglak,7,1,reviewed,Baman_Gyama Taliha Tungon,mwnglak:1 mvnglak:5 mvnglaka:2
+ngonudv,ngonudu>ngonudv ngonadv>ngonudv ngonuadv>ngonudv,3,5,most used,Take_Lusi Taliha,ngonudv:5 ngonudu:1 ngonadv:1 ngonuadv:1
+jenral,jeneral>jenral janral>jenral jenrail>jenral jenrel>jenral,5,3,most used,Lardwk_Karv Take_Lusi Taliha,jenral:3 jeneral:2 janral:1 jenrail:1 jenrel:1
+nvngam,nangam>nvngam nvngami>nvngam nvngmu>nvngam,4,4,most used,Lardwk_Karv Taliha,nvngam:4 nangam:2 nvngami:1 nvngmu:1
+konsel,konsul>konsel konsal>konsel,4,4,most used,Taliha,konsel:4 konsul:2 konsal:2
+lintup,lintop>lintup,1,7,reviewed,Lardwk_Karv Take_Lusi,lintup:7 lintop:1
+bvlwng,bilwng>bvlwng bvlwngngo>bvlwng pvlwng>bvlwng,4,4,reviewed,Lardwk_Karv Take_Lusi Taliha Tungon,bvlwng:4 bilwng:2 bvlwngngo:1 pvlwng:1
+hindung,hinding>hindung hindwngo>hindung hindunga>hindung hindwng>hindung,4,4,most used,Lardwk_Karv Riabu_Bate Take_Lusi,hindung:4 hinding:1 hindwngo:1 hindunga:1 hindwng:1
+disisin,disison>disisin disisinv>disisin_v disisan>disisin,4,4,most used,Taliha,disisin:4 disison:2 disisinv:1 disisan:1
+minjitvbv,minjitabv>minjitvbv,2,6,most used,Lardwk_Karv,minjitvbv:6 minjitabv:2
+mvrlap,mvrlop>mvrlap marlap>mvrlap,3,5,most used,Lardwk_Karv,mvrlap:5 mvrlop:2 marlap:1
+rikur,rakur>rikur rkura>rikur,3,5,reviewed,Lardwk_Karv Taliha Tungon,rikur:5 rakur:2 rkura:1
+yunyit,yunyiti>yunyit,2,6,most used,Lardwk_Karv Taliha,yunyit:6 yunyiti:2
+sikitari,svkitari>sikitari sikitarv>sikitari_v sektari>sikitari sikitar>sikitari,5,3,reviewed,Riabu_Bate Taliha Tungon,sikitari:3 svkitari:2 sikitarv:1 sektari:1 sikitar:1
+minkur,minkor>minkur,2,6,most used,Take_Lusi,minkur:6 minkor:2
+siblwkpv,sibvlwkpa>siblwkpv sibvlwkpv>siblwkpv siblwkpo>siblwkpv siblwkpa>siblwkpv,5,3,most used,Take_Lusi,siblwkpv:3 sibvlwkpa:2 sibvlwkpv:1 siblwkpo:1 siblwkpa:1
+okochinbv,hokochinbv>okochinbv,1,7,most used,Take_Lusi,okochinbv:7 hokochinbv:1
+mvngru,mvngre>mvngru mwngru>mvngru,3,5,reviewed,Take_Lusi Taliha Tungon,mvngru:5 mvngre:2 mwngru:1
+yvnyika,yvvnyika>yvnyika ayvvnyika>yvnyika,4,4,most used,Taliha,yvnyika:4 yvvnyika:3 ayvvnyika:1
+alvnariam,valvnvaram>alvnariam alanariam>alvnariam,3,5,most used,Taliha,alvnariam:5 valvnvaram:2 alanariam:1
+bilej,bilaj>bilej,1,7,most used,Taliha,bilej:7 bilaj:1
+dakla,takla>dakla daklo>dakla daklu>dakla,5,2,reviewed,Ayo_Sarpa Baman_Gyama Riabu_Bate Tungon,dakla:2 takla:3 daklo:1 daklu:1
+gumsar,gumsarv>gumsar_v,2,5,most used,Ayo_Sarpa,gumsar:5 gumsarv:2
+komiti,kamiti>komiti kommiti>komiti,3,4,most used,Lardwk_Karv Taliha,komiti:4 kamiti:2 kommiti:1
+kampu,kompu>kampu kamap>kampu,2,5,reviewed,Lardwk_Karv Riabu_Bate,kampu:5 kompu:1 kamap:1
+gamla,gaamala>gamla agamala>gamla gaumla>gamla gamli>gamla,4,3,reviewed,Baman_Gyama Lardwk_Karv Taliha,gamla:3 gaamala:1 agamala:1 gaumla:1 gamli:1
+kumla,akumla>kumla kimla>kumla,2,5,reviewed,Taliha Tungon,kumla:5 akumla:1 kimla:1
+milvga,milgia>milvga milvgv>milvga_v milega>milvga miloga>milvga,4,3,most used,Taliha,milvga:3 milgia:1 milvgv:1 milega:1 miloga:1
+mwnam,mwwnam>mwnam,1,6,reviewed,Lardwk_Karv Tungon,mwnam:6 mwwnam:1
+alvkabwk,alvkaabwk>alvkabwk,2,5,most used,Lardwk_Karv,alvkabwk:5 alvkaabwk:2
+darnv,darna>darnv dornv>darnv drwnv>darnv,4,3,most used,Ayo_Sarpa Giogam_Gumja Taliha,darnv:3 darna:2 dornv:1 drwnv:1
+doonvdw,donvdw>doonvdw doonvdwa>doonvdw donvdvdw>doonvdw donvdwa>doonvdw doonvvdw>doonvdw,5,2,most used,Taliha,doonvdw:2 donvdw:1 doonvdwa:1 donvdvdw:1 donvdwa:1 doonvvdw:1
+kibor,kobor>kibor kubor>kibor,6,1,reviewed,Ayo_Sarpa Taliha Tungon,kibor:1 kobor:5 kubor:1
+majvka,majaka>majvka majwka>majvka,2,5,reviewed,Lardwk_Karv Take_Lusi Taliha,majvka:5 majaka:1 majwka:1
+kuring,koring>kuring,2,5,most used,Ayo_Sarpa Baman_Gyama Taliha,kuring:5 koring:2
+tvlwk,tvlak>tvlwk tvvlwk>tvlwk,5,2,reviewed,Baman_Gyama Lardwk_Karv Take_Lusi Taliha,tvlwk:2 tvlak:4 tvvlwk:1
+svnwng,sinwng>svnwng svvnwng>svnwng,2,5,most used,Baman_Gyama Take_Lusi Taliha,svnwng:5 sinwng:1 svvnwng:1
+mindin,mintin>mindin mindun>mindin,3,4,reviewed,Lardwk_Karv Take_Lusi Taliha Tungon,mindin:4 mintin:2 mindun:1
+svlung,solung>svlung sulung>svlung,3,4,most used,Baman_Gyama Take_Lusi,svlung:4 solung:2 sulung:1
+ganggo,ganggu>ganggo,1,6,most used,Lardwk_Karv Taliha,ganggo:6 ganggu:1
+tvchin,tachin>tvchin tochin>tvchin,2,5,reviewed,Baman_Gyama Lardwk_Karv Taliha Tungon,tvchin:5 tachin:1 tochin:1
+sapka,saapka>sapka sapwk>sapka,2,5,most used,Lardwk_Karv Taliha,sapka:5 saapka:1 sapwk:1
+jilakv,jilakw>jilakv jlakv>jilakv jilaku>jilakv,4,3,most used,Taliha,jilakv:3 jilakw:2 jlakv:1 jilaku:1
+tabwk,twbwk>tabwk tvbwk>tabwk,2,5,most used,Lardwk_Karv Take_Lusi,tabwk:5 twbwk:1 tvbwk:1
+svkvbolo,svkovbolo>svkvbolo svkabolo>svkvbolo svkvbolu>svkvbolo,3,4,most used,Baman_Gyama Lardwk_Karv,svkvbolo:4 svkovbolo:1 svkabolo:1 svkvbolu:1
+vkvlabv,vkvlvbv>vkvlabv vklabv>vkvlabv,3,4,most used,Lardwk_Karv Taliha,vkvlabv:4 vkvlvbv:2 vklabv:1
+karbo,korbo>karbo kurbo>karbo,5,2,reviewed,Lardwk_Karv Tungon,karbo:2 korbo:4 kurbo:1
+hugu mwnwng,ogumvnwngnga>hugu_mwnwng_nga ogumvnvnga>hugu_mwnwng gumvnngv>hugu_mwnwng_v ogumvnwngv>hugu_mwnwng_v,5,2,most used,Baman_Gyama Take_Lusi Taliha,ogumvnwng:2 ogumvnwngnga:2 ogumvnvnga:1 gumvnngv:1 ogumvnwngv:1
+lvkma,lwkma>lvkma lvkmu>lvkma,5,2,reviewed,Lardwk_Karv Taliha,lvkma:2 lwkma:4 lvkmu:1
+achiboru,achipor>achiboru achiboruv>achiboru_v,4,3,most used,Taliha,achiboru:3 achipor:3 achiboruv:1
+kaamanam,kaamanama>kaamanam,1,6,reviewed,Lardwk_Karv Take_Lusi Taliha,kaamanam:6 kaamanama:1
+rimwng,ramwng>rimwng riming>rimwng,5,2,reviewed,Lardwk_Karv Taliha Tungon,rimwng:2 ramwng:4 riming:1
+isirongongv,isirvngongv>isirongongv sirongongv>isirongongv isirongo>isirongongv isirwngongv>isirongongv,4,3,most used,Lardwk_Karv,isirongongv:3 isirvngongv:1 sirongongv:1 isirongo:1 isirwngongv:1
+gopwk,goopwk>gopwk gopok>gopwk gopwkgv>gopwk_gv,4,3,most used,Tagin_Proverbs_Female Taliha,gopwk:3 goopwk:2 gopok:1 gopwkgv:1
+adunvla,aadunvla>adunvla dunvlai>adunvla,3,4,most used,Take_Lusi Taliha,adunvla:4 aadunvla:2 dunvlai:1
+nabor,nabora>nabor,1,6,reviewed,Lardwk_Karv,nabor:6 nabora:1
+linsurnv,linsornv>linsurnv,3,4,most used,Lardwk_Karv Take_Lusi,linsurnv:4 linsornv:3
+rilin,rulin>rilin,2,5,reviewed,Lardwk_Karv Taliha Tungon,rilin:5 rulin:2
+mvtung,mvtong>mvtung matung>mvtung,3,4,reviewed,Lardwk_Karv Tungon,mvtung:4 mvtong:2 matung:1
+komputor,komputorv>komputor_v,1,6,most used,Lardwk_Karv Take_Lusi,komputor:6 komputorv:1
+bootung,vvbotung>bootung botung>bootung,2,5,reviewed,Lardwk_Karv,bootung:5 vvbotung:1 botung:1
+donvngv,donvnga>donvngv donwngv>donvngv,2,5,most used,Taliha,donvngv:5 donvnga:1 donwngv:1
+buring,boring>buring baring>buring,3,4,reviewed,Lardwk_Karv Taliha Tungon,buring:4 boring:2 baring:1
+kubungpvta,kobungpvta>kubungpvta kabungpvta>kubungpvta,4,3,most used,Lardwk_Karv Taliha,kubungpvta:3 kobungpvta:3 kabungpvta:1
+kaamor,kaamar>kaamor kaamri>kaamor,5,2,reviewed,Take_Lusi Taliha Tungon,kaamor:2 kaamar:4 kaamri:1
+ganggonv,ganggunv>ganggonv gangkonv>ganggonv,2,5,most used,Lardwk_Karv Taliha,ganggonv:5 ganggunv:1 gangkonv:1
+ochingbv,ochungbv>ochingbv,1,6,most used,Taliha,ochingbv:6 ochungbv:1
+namwng,namang>namwng naming>namwng wnamwng>namwng,3,4,reviewed,Tagin_Proverbs_Female Take_Lusi Tungon,namwng:4 namang:1 naming:1 wnamwng:1
+sibvlwk,sibvlwku>sibvlwk siblwk>sibvlwk siblwkko>sibvlwk sibulwk>sibvlwk,4,3,most used,Take_Lusi,sibvlwk:3 sibvlwku:1 siblwk:1 siblwkko:1 sibulwk:1
+sibvlwkriku,sibvlwkrku>sibvlwkriku svbvilwkriku>sibvlwkriku svblwkriku>sibvlwkriku sibwlwkriko>sibvlwkriku,4,3,most used,Take_Lusi,sibvlwkriku:3 sibvlwkrku:1 svbvilwkriku:1 svblwkriku:1 sibwlwkriko:1
+lvngpwnv,lwngpwnv>lvngpwnv,1,6,most used,Taliha,lvngpwnv:6 lwngpwnv:1
+lvkpwnvngv,lvkpunvnga>lvkpwnvngv lvkgpwnvngv>lvkpwnvngv,2,5,most used,Taliha,lvkpwnvngv:5 lvkpunvnga:1 lvkgpwnvngv:1
+jitnabi,jatnabi>jitnabi,1,6,most used,Taliha,jitnabi:6 jatnabi:1
+bvngtam,bvngtama>bvngtam bwngtam>bvngtam,2,5,most used,Taliha,bvngtam:5 bvngtama:1 bwngtam:1
+epoloji,epuloji>epoloji ipoloji>epoloji,3,4,most used,Taliha,epoloji:4 epuloji:2 ipoloji:1
+kamchi,gamchi>kamchi,1,5,reviewed,Take_Lusi Tungon,kamchi:5 gamchi:1
+gambv,vgaambv>gambv gamvbv>gambv,2,4,reviewed,Lardwk_Karv Taliha Tungon,gambv:4 vgaambv:1 gamvbv:1
+gomin,gomen>gomin,1,5,reviewed,Lardwk_Karv Taliha,gomin:5 gomen:1
+lwkla,lvkla>lwkla,1,5,reviewed,Ayo_Sarpa Lardwk_Karv Taliha Tungon,lwkla:5 lvkla:1
+mvlakv,molakv>mvlak_v,1,5,reviewed,Lardwk_Karv Taliha Tungon,mvlakv:5 molakv:1
+nokuri,nokri>nokuri nvokuri>nokuri,2,4,most used,Taliha,nokuri:4 nokri:1 nvokuri:1
+mobail,mobil>mobail,5,1,reviewed,Lardwk_Karv Taliha,mobail:1 mobil:5
+kilin,kilnv>kilin_v kilna>kilin,2,4,reviewed,Lardwk_Karv Take_Lusi Taliha,kilin:4 kilnv:1 kilna:1
+ngvbolo,hingbolo>ngvbolo vwngvvbolo>ngvbolo ngobolo>ngvbolo,3,3,reviewed,Ayo_Sarpa Lardwk_Karv Take_Lusi Taliha,ngvbolo:3 hingbolo:1 vwngvvbolo:1 ngobolo:1
+kakatvka,kaakatvka>kakatvka kakataka>kakatvka,2,4,most used,Lardwk_Karv Take_Lusi,kakatvka:4 kaakatvka:1 kakataka:1
+jargv,jarkv>jar_v,3,3,reviewed,Lardwk_Karv Take_Lusi Tungon,jargv:3 jarkv:3
+kabria,kapria>kabria,2,4,most used,Lardwk_Karv,kabria:4 kapria:2
+saman,samon>saman samun>saman samne>saman,3,3,most used,Ayo_Sarpa Taliha,saman:3 samon:1 samun:1 samne:1
+dojvka,doojvka>dojvka dvjvka>dojvka dojvkv>dojvka_v,3,3,most used,Ayo_Sarpa Lardwk_Karv Taliha,dojvka:3 doojvka:1 dvjvka:1 dojvkv:1
+darkik,daarik>darkik darik>darkik,5,1,reviewed,Ayo_Sarpa Lardwk_Karv Taliha Tungon,darkik:1 daarik:3 darik:2
+saamka,samkia>saamka svamka>saamka,2,4,most used,Lardwk_Karv,saamka:4 samkia:1 svamka:1
+namgo,nvamgo>namgo nonamgo>namgo namggo>namgo,3,3,reviewed,Baman_Gyama Taliha Tungon,namgo:3 nvamgo:1 nonamgo:1 namggo:1
+rinama,rinma>rina,1,5,reviewed,Baman_Gyama Lardwk_Karv Taliha,rinama:5 rinma:1
+dookum,dokum>dookum dokuma>dookum dokumv>dookum_v,5,1,reviewed,Baman_Gyama Take_Lusi Taliha Tungon,dookum:1 dokum:3 dokuma:1 dokumv:1
+madubvla,mvdubvla>madubvla mamdubvla>madubvla,3,3,most used,Baman_Gyama Taliha,madubvla:3 mvdubvla:2 mamdubvla:1
+ho lvga bv,holvgaba>ho_lvga_bv,1,5,most used,Take_Lusi,holvgabv:5 holvgaba:1
+tvvlak,tvvlaka>tvvlak tvtvlaka>tvvlak tvlakv>tvvlak_v,4,2,most used,Baman_Gyama Giogam_Gumja Lardwk_Karv Taliha,tvvlak:2 tvvlaka:2 tvtvlaka:1 tvlakv:1
+doopvdw,dopvdw>doopvdw,3,3,reviewed,Baman_Gyama Lardwk_Karv Taliha,doopvdw:3 dopvdw:3
+dopitv,dopito>dopitv topitv>dopitv dvpitv>dopitv,4,2,most used,Taliha,dopitv:2 dopito:2 topitv:1 dvpitv:1
+laknv,lakon>laknv lakinv>laknv liknv>laknv,3,3,reviewed,Baman_Gyama Lardwk_Karv Tagin_Proverbs_Female Taliha,laknv:3 lakon:1 lakinv:1 liknv:1
+minbv,mvinabv>min_bv,1,5,reviewed,Lardwk_Karv Taliha,minbv:5 mvinabv:1
+kumabolo,kumabola>kumabolo kumbvlo>kumabolo,2,4,most used,Baman_Gyama Lardwk_Karv Taliha,kumabolo:4 kumabola:1 kumbvlo:1
+borta,barta>borta,1,5,reviewed,Taliha Tungon,borta:5 barta:1
+partv,partiv>partv partw>partv,3,3,most used,Giogam_Gumja Taliha,partv:3 partiv:2 partw:1
+dupik,dopik>dupik dupiku>dupik dupikv>dupik_v,3,3,most used,Taliha,dupik:3 dopik:1 dupiku:1 dupikv:1
+jarjo,jarju>jarjo jvrjo>jarjo,3,3,reviewed,Baman_Gyama Lardwk_Karv,jarjo:3 jarju:2 jvrjo:1
+bvlin,bilin>bvlin,1,5,reviewed,Baman_Gyama Lardwk_Karv Tungon,bvlin:5 bilin:1
+tovbvrikunamv,tvbarikunamv>tovbvrikunamv tabvbvrikonamv>tovbvrikunamv tobarikunamv>tovbvrikunamv toobvrikunamv>tovbvrikunamv tobvrikunamv>tovbvrikunamv,5,1,most used,Baman_Gyama,tovbvrikunamv:1 tvbarikunamv:1 tabvbvrikonamv:1 tobarikunamv:1 toobvrikunamv:1 tobvrikunamv:1
+pvnvkv,pvnvk>pvnvkv ipvnvkv>pvnvkv apvnvkv>pvnvkv,3,3,most used,Giogam_Gumja Riabu_Bate Taliha,pvnvkv:3 pvnvk:1 ipvnvkv:1 apvnvkv:1
+bunoogv,bunogv>bunoogv bunuoogv>bunoogv bunuogv>bunoogv,3,3,most used,Taliha,bunoogv:3 bunogv:1 bunuoogv:1 bunuogv:1
+takchinv,takchin>takchinv takchina>takchinv,2,4,most used,Baman_Gyama Lardwk_Karv Tagin_Proverbs_Female,takchinv:4 takchin:1 takchina:1
+santi,saanti>santi,2,4,most used,Taliha,santi:4 saanti:2
+tvngkiu,tvingku>tvngkiu tvingkio>tvngkiu tvngku>tvngkiu,3,3,most used,Taliha,tvngkiu:3 tvingku:1 tvingkio:1 tvngku:1
+yiklo,yiglo>yiklo,1,5,most used,Riabu_Bate,yiklo:5 yiglo:1
+nvngkok,nwngkok>nvngkok,3,3,most used,Riabu_Bate,nvngkok:3 nwngkok:3
+lakmi,lakam>lakmi lakum>lakmi lwkmi>lakmi lokmi>lakmi,4,2,most used,Lardwk_Karv Take_Lusi Taliha,lakmi:2 lakam:1 lakum:1 lwkmi:1 lokmi:1
+rungkia,vringkia>rungkia aringkia>rungkia,2,4,most used,Lardwk_Karv Take_Lusi Taliha,rungkia:4 vringkia:1 aringkia:1
+prvsar,presar>prvsar,1,5,most used,Taliha,prvsar:5 presar:1
+kumnam,akumanam>kumnam,1,5,reviewed,Taliha Tungon,kumnam:5 akumanam:1
+koolum,kolumv>koolum_v kolum>koolum koolam>koolum,4,2,most used,Lardwk_Karv Riabu_Bate,koolum:2 kolumv:2 kolum:1 koolam:1
+silwkpv,silwkpa>silwkpv silwkpvai>silwkpv,2,4,most used,Lardwk_Karv Take_Lusi,silwkpv:4 silwkpa:1 silwkpvai:1
+kunvngv,knvngv>kunv_ngv kunwngv>kunv_ngv kunangv>kunv_ngv akunvngv>kunv_ngv,4,2,reviewed,Lardwk_Karv Taliha,kunvngv:2 knvngv:1 kunwngv:1 kunangv:1 akunvngv:1
+sikatvka,sukatvka>sikatvka sokatvka>sikatvka,2,4,most used,Lardwk_Karv Take_Lusi,sikatvka:4 sukatvka:1 sokatvka:1
+charngv,charing>char charngu>char_gu,4,2,reviewed,Lardwk_Karv Take_Lusi Tungon,charngv:2 charing:2 charngu:2
+mvlap,malap>mvlap milap>mvlap,2,4,most used,Lardwk_Karv Taliha,mvlap:4 malap:1 milap:1
+saktv,sakta>saktv,2,4,most used,Taliha,saktv:4 sakta:2
+sikadw,sikadv>sikadw_v sikatw>sikadw sokadw>sikadw sukadw>sikadw,4,2,most used,Lardwk_Karv Take_Lusi,sikadw:2 sikadv:1 sikatw:1 sokadw:1 sukadw:1
+ordar,ordvr>ordar,2,4,most used,Taliha,ordar:4 ordvr:2
+mimabvkv,memimabvkv>mimabvkv mvmabvkv>mimabvkv,2,4,reviewed,Lardwk_Karv Taliha,mimabvkv:4 memimabvkv:1 mvmabvkv:1
+lwkmur,lwkmor>lwkmur lwkmvr>lwkmur,3,3,most used,Lardwk_Karv,lwkmur:3 lwkmor:2 lwkmvr:1
+pwkngu,pwkngv>pwkngu_v pwknga>pwkngu,5,1,reviewed,Lardwk_Karv,pwkngu:1 pwkngv:3 pwknga:2
+bagan,bagana>bagan,1,5,most used,Lardwk_Karv,bagan:5 bagana:1
+mvrang,mvrwng>mvrang,5,1,reviewed,Lardwk_Karv Tungon,mvrang:1 mvrwng:5
+lindo,linda>lindo,2,4,reviewed,Lardwk_Karv Taliha Tungon,lindo:4 linda:2
+svlam,svlum>svlam silam>svlam islam>svlam,3,3,most used,Lardwk_Karv Riabu_Bate Taliha,svlam:3 svlum:1 silam:1 islam:1
+kanying,kaanying>kanying,4,2,reviewed,Lardwk_Karv Tungon,kanying:2 kaanying:4
+nyinggu,anyingg>nying nyingkua>nying nyingkuv>nying_v,3,3,reviewed,Taliha Tungon,nyinggu:3 anyingg:1 nyingkua:1 nyingkuv:1
+chamkia,chamkiak>chamkia,1,5,reviewed,Lardwk_Karv Take_Lusi,chamkia:5 chamkiak:1
+ramlo,raimlo>ram_lo,1,5,reviewed,Lardwk_Karv Riabu_Bate Tungon,ramlo:5 raimlo:1
+pestibel,pestibol>pestibel,1,5,reviewed,Lardwk_Karv Tungon,pestibel:5 pestibol:1
+kvlonyi,okwlonyi>kvlonyi,1,5,most used,Lardwk_Karv Taliha,kvlonyi:5 okwlonyi:1
+sebenti,sebinti>sebenti,3,3,reviewed,Take_Lusi Tungon,sebenti:3 sebinti:3
+nyitam,hinyitam>nyitam,1,5,reviewed,Taliha Tungon,nyitam:5 hinyitam:1
+piknik,peknik>piknik,1,5,most used,Taliha,piknik:5 peknik:1
+donyi-polo,donyipolo>donyi-polo doonyipola>donyi-polo,3,3,most used,Taliha,doonyipolo:3 donyipolo:2 doonyipola:1
+rioksv,rikosv>rioksv,1,5,reviewed,Taliha Tungon,rioksv:5 rikosv:1
+rikos,rikus>rikos,2,4,most used,Taliha,rikos:4 rikus:2
+anvlvngpwnvngv,anvlwngpwnvngv>anvlvngpwnvngv anvlvngpwnvnga>anvlvngpwnvngv,2,4,most used,Taliha,anvlvngpwnvngv:4 anvlwngpwnvngv:1 anvlvngpwnvnga:1
+mvnyalak,mvnyalakv>mvnyalak_v mvnyalaka>mvnyalak,3,3,most used,Taliha,mvnyalak:3 mvnyalakv:2 mvnyalaka:1
+hospitel,hospital>hospitel,1,5,reviewed,Taliha Tungon,hospitel:5 hospital:1
+pojitib,pojitab>pojitib,1,5,most used,Taliha,pojitib:5 pojitab:1
+komplen,kamplein>komplen,2,4,most used,Taliha,komplen:4 kamplein:2
+larwk,laarwk>larwk larka>larwk larwka>larwk,3,2,most used,Ayo_Sarpa Taliha,larwk:2 laarwk:1 larka:1 larwka:1
+bvvlwk,bvlwk>bvvlwk,3,2,reviewed,Take_Lusi Tungon,bvvlwk:2 bvlwk:3
+bolke,abolke>bolke bolki>bolke,2,3,most used,Taliha,bolke:3 abolke:1 bolki:1
+takin,taakin>takin takina>takin,2,3,reviewed,Baman_Gyama Lardwk_Karv Take_Lusi,takin:3 taakin:1 takina:1
+dorom,dormv>dorom_v dormu>dorom,2,3,reviewed,Tagin_Proverbs_Female Taliha Tungon,dorom:3 dormv:1 dormu:1
+kaaralai,kaarial>kaaralai,1,4,most used,Lardwk_Karv,kaaralai:4 kaarial:1
+daknam,taknam>daknam,2,3,reviewed,Ayo_Sarpa Baman_Gyama Riabu_Bate Tungon,daknam:3 taknam:2
+manama,mamnama>manama manamai>manama,3,2,reviewed,Baman_Gyama Lardwk_Karv Tagin_Proverbs_Female,manama:2 mamnama:2 manamai:1
+gaatwk,kaatwk>gaatwk,4,1,reviewed,Lardwk_Karv Take_Lusi,gaatwk:1 kaatwk:4
+kotak,kotwk>kotak kootak>kotak kodak>kotak,3,2,reviewed,Ayo_Sarpa Lardwk_Karv Taliha,kotak:2 kotwk:1 kootak:1 kodak:1
+parsi,pirsi>parsi,1,4,most used,Ayo_Sarpa Lardwk_Karv Taliha,parsi:4 pirsi:1
+darla,dorla>darla darlu>darla,2,3,most used,Ayo_Sarpa Giogam_Gumja Riabu_Bate,darla:3 dorla:1 darlu:1
+silwk,silek>silwk sialwk>silwk,2,3,most used,Lardwk_Karv Take_Lusi Taliha,silwk:3 silek:1 sialwk:1
+indian,hindin>indian,2,3,most used,Lardwk_Karv Take_Lusi,indian:3 hindin:2
+doomak,doomakv>doomak_v,1,4,most used,Ayo_Sarpa,doomak:4 doomakv:1
+tarwk,tarwka>tarwk tarik>tarwk,2,3,reviewed,Lardwk_Karv Taliha Tungon,tarwk:3 tarwka:1 tarik:1
+jitoku,jituku>jitoku,1,4,reviewed,Baman_Gyama Lardwk_Karv Tungon,jitoku:4 jituku:1
+doogum,doogam>doogum,1,4,reviewed,Lardwk_Karv Take_Lusi Tungon,doogum:4 doogam:1
+tagam,tagum>tagam tagamu>tagam,2,3,most used,Take_Lusi Taliha,tagam:3 tagum:1 tagamu:1
+dvbul,dvbal>dvbul,1,4,most used,Lardwk_Karv Taliha,dvbul:4 dvbal:1
+junglu,jungla>junglu jungli>junglu jwnglu>junglu,3,2,most used,Baman_Gyama Riabu_Bate,junglu:2 jungla:1 jungli:1 jwnglu:1
+dopvnv,dopanv>dopvnv doponv>dopvnv doopvnnv>dopvnv,3,2,most used,Lardwk_Karv Taliha,dopvnv:2 dopanv:1 doponv:1 doopvnnv:1
+lakor,lakore>lakor lvkor>lakor lakori>lakor lakra>lakor,4,1,reviewed,Baman_Gyama Lardwk_Karv Take_Lusi Taliha,lakor:1 lakore:1 lvkor:1 lakori:1 lakra:1
+mvdam,medam>mvdam,3,2,reviewed,Taliha Tungon,mvdam:2 medam:3
+lvngpo,lvngpw>lvngpo lungpo>lvngpo,3,2,reviewed,Baman_Gyama Lardwk_Karv Taliha,lvngpo:2 lvngpw:2 lungpo:1
+sookum,sokum>sookum,2,3,reviewed,Baman_Gyama Lardwk_Karv Taliha Tungon,sookum:3 sokum:2
+koochin,hokochin>koochin kochin>koochin okochin>koochin,4,1,reviewed,Take_Lusi Tungon,koochin:1 hokochin:2 kochin:1 okochin:1
+jilwk,jvlwk>jilwk,1,4,reviewed,Lardwk_Karv Taliha Tungon,jilwk:4 jvlwk:1
+jalok,vjaloko>jalok,1,4,reviewed,Lardwk_Karv Take_Lusi Tungon,jalok:4 vjaloko:1
+sulin,silin>sulin,1,4,reviewed,Lardwk_Karv Tagin_Proverbs_Female Tungon,sulin:4 silin:1
+atubogv,atuboga>atubogv atubogo>atubogv,2,3,most used,Baman_Gyama Taliha,atubogv:3 atuboga:1 atubogo:1
+kajung,kajwng>kajung kajong>kajung,2,3,most used,Lardwk_Karv Take_Lusi,kajung:3 kajwng:1 kajong:1
+sikubolo,sukubolo>sikubolo sikbolo>sikubolo sikibolo>sikubolo,4,1,reviewed,Lardwk_Karv Taliha,sikubolo:1 sukubolo:2 sikbolo:1 sikibolo:1
+tongko,twngko>tongko,4,1,reviewed,Lardwk_Karv Tungon,tongko:1 twngko:4
+tunggv,dunggv>tunggv tanggv>tunggv,3,2,most used,Taliha,tunggv:2 dunggv:2 tanggv:1
+nanggo,nawngg>nanggo nangko>nanggo ninanggo>nanggo,3,2,most used,Lardwk_Karv Riabu_Bate Take_Lusi,nanggo:2 nawngg:1 nangko:1 ninanggo:1
+ripvdw,ripadw>ripvdw ripdw>ripvdw,2,3,reviewed,Baman_Gyama Lardwk_Karv,ripvdw:3 ripadw:1 ripdw:1
+sekretri,svkretri>sekretri sekretari>sekretri svkretari>sekretri,3,2,most used,Lardwk_Karv Taliha,sekretri:2 svkretri:1 sekretari:1 svkretari:1
+malam,malim>malam,2,3,reviewed,Lardwk_Karv Taliha,malam:3 malim:2
+maadar,maadwr>maadar,1,4,most used,Lardwk_Karv Take_Lusi,maadar:4 maadwr:1
+lvnggo,lvnggv>lvnggo_v,1,4,reviewed,Lardwk_Karv,lvnggo:4 lvnggv:1
+lwnggu,lailwnggu>lwnggu lwnggv>lwnggu_v langgu>lwnggu,3,2,most used,Lardwk_Karv Riabu_Bate Taliha,lwnggu:2 lailwnggu:1 lwnggv:1 langgu:1
+lvngkv,lvngki>lvngkv lwngkv>lvngkv lvngkw>lvngkv,3,2,most used,Lardwk_Karv Taliha,lvngkv:2 lvngki:1 lwngkv:1 lvngkw:1
+klassiks,klasiksa>klassiks klasiks>klassiks kvlasiks>klassiks,3,2,most used,Lardwk_Karv,klassiks:2 klasiksa:1 klasiks:1 kvlasiks:1
+ejukason,ejukesion>ejukason ejukeson>ejukason ejukasion>ejukason,3,2,most used,Lardwk_Karv,ejukason:2 ejukesion:1 ejukeson:1 ejukasion:1
+trening,treningnga>trening_nga,1,4,most used,Lardwk_Karv Taliha,trening:4 treningnga:1
+domado,domvdo>domado domudo>domado,2,3,most used,Lardwk_Karv,domado:3 domvdo:1 domudo:1
+svngto,svngdo>svngto svngtv>svngto_v,2,3,reviewed,Lardwk_Karv Take_Lusi Tungon,svngto:3 svngdo:1 svngtv:1
+doktor,daktor>doktor,2,3,reviewed,Taliha Tungon,doktor:3 daktor:2
+biles,bilvs>biles bilis>biles,2,3,most used,Taliha,biles:3 bilvs:1 bilis:1
+morta,mortv>morta_v,4,1,reviewed,Riabu_Bate Tungon,morta:1 mortv:4
+donar,dvnar>donar doonar>donar dunar>donar,3,2,most used,Lardwk_Karv Riabu_Bate Take_Lusi Taliha,donar:2 dvnar:1 doonar:1 dunar:1
+sokaatwk,sokaatwka>sokaatwk sokatak>sokaatwk,3,2,most used,Lardwk_Karv Taliha,sokaatwk:2 sokaatwka:2 sokatak:1
+mvdunvla,mvtvtvdunvla>mvdunvla midunla>mvdunvla,2,3,most used,Take_Lusi Taliha,mvdunvla:3 mvtvtvdunvla:1 midunla:1
+hvjakpi,jakpi>hvjakpi,2,3,most used,Lardwk_Karv Take_Lusi,hvjakpi:3 jakpi:2
+vkdwnvla,vkdwnal>vkdwnvla okdwnvla>vkdwnvla vkdwnlv>vkdwnvla_v vkvdunvla>vkdwnvla,4,1,most used,Lardwk_Karv Taliha,vkdwnvla:1 vkdwnal:1 okdwnvla:1 vkdwnlv:1 vkvdunvla:1
+opisar,opisor>opisar,1,4,most used,Lardwk_Karv Taliha,opisar:4 opisor:1
+vbvrla,bvrala>vbvrla bvbvrila>vbvrla,2,3,most used,Take_Lusi Taliha,vbvrla:3 bvrala:1 bvbvrila:1
+dupitka,dvpitvka>dupitka,1,4,most used,Taliha,dupitka:4 dvpitvka:1
+bvvnam,bvnam>bvvnam bvnama>bvvnam,4,1,reviewed,Lardwk_Karv Taliha,bvvnam:1 bvnam:3 bvnama:1
+svkvnvngv,svkvnvnga>svkvnvngv sikvnvngv>svkvnvngv,3,2,most used,Lardwk_Karv Take_Lusi Taliha,svkvnvngv:2 svkvnvnga:2 sikvnvngv:1
+singgal,singgwl>singgal singgul>singgal singgola>singgal,3,2,most used,Lardwk_Karv Take_Lusi,singgal:2 singgwl:1 singgul:1 singgola:1
+sikakato,sikaatu>sikakato sikaakata>sikakato sikakatv>sikakato_v,3,2,most used,Lardwk_Karv Take_Lusi,sikakato:2 sikaatu:1 sikaakata:1 sikakatv:1
+saksonv,sakson>saksonv,1,4,most used,Lardwk_Karv,saksonv:4 sakson:1
+mabvkv,mabvkw>mabvkv amabvkv>mabvkv,3,2,reviewed,Taliha Tungon,mabvkv:2 mabvkw:2 amabvkv:1
+minyung,minyang>minyung,1,4,most used,Lardwk_Karv,minyung:4 minyang:1
+svrium,sirium>svrium svvrim>svrium,3,2,reviewed,Lardwk_Karv Taliha Tungon,svrium:2 sirium:2 svvrim:1
+ngonumanwngngv,ngonumvnwngngv>ngonumanwngngv ngonumvnwngv>ngonumanwngngv ngonumvnwng>ngonumanwngngv,3,2,most used,Lardwk_Karv Take_Lusi,ngonumanwngngv:2 ngonumvnwngngv:1 ngonumvnwngv:1 ngonumvnwng:1
+daaching,daching>daaching,2,3,reviewed,Lardwk_Karv,daaching:3 daching:2
+kopret,koprit>kopret,1,4,most used,Taliha,kopret:4 koprit:1
+roknv,rokinv>roknv,1,4,reviewed,Lardwk_Karv Tungon,roknv:4 rokinv:1
+rungtoku,rungtok>rungtoku,4,1,reviewed,Lardwk_Karv Tungon,rungtoku:1 rungtok:4
+tvnwng,dvnwng>tvnwng tvvnwng>tvnwng,4,1,reviewed,Lardwk_Karv Taliha,tvnwng:1 dvnwng:3 tvvnwng:1
+bojar,bvjar>bojar,1,4,reviewed,Taliha Tungon,bojar:4 bvjar:1
+mvching,maching>mvching,1,4,most used,Lardwk_Karv,mvching:4 maching:1
+jitna,jitnaiv>jitna_v,1,4,most used,Taliha,jitna:4 jitnaiv:1
+tamur,tvmur>tamur,4,1,reviewed,Take_Lusi Tungon,tamur:1 tvmur:4
+nyangku,nyiangka>nyangku nyaangkua>nyangku nyngku>nyangku,3,2,most used,Lardwk_Karv Taliha,nyangku:2 nyiangka:1 nyaangkua:1 nyngku:1
+chamkanw,chaamkanw>chamkanw chaamkanv>chamkanw_v chamkvnw>chamkanw chamkvkanw>chamkanw,4,1,reviewed,Lardwk_Karv,chamkanw:1 chaamkanw:1 chaamkanv:1 chamkvnw:1 chamkvkanw:1
+chapnyi,chaapinyi>chapnyi,2,3,reviewed,Lardwk_Karv Taliha,chapnyi:3 chaapinyi:2
+abwngngadw,abwngngadwv>abwngngadw_v vbwngngvdw>abwngngadw,2,3,most used,Taliha,abwngngadw:3 abwngngadwv:1 vbwngngvdw:1
+svketari,svgetari>svketari svkatri>svketari svketri>svketari,3,2,most used,Taliha,svketari:2 svgetari:1 svkatri:1 svketri:1
+medisin,medisen>medisin medisinv>medisin_v,2,3,most used,Take_Lusi,medisin:3 medisen:1 medisinv:1
+minpanv,minpannv>minpanv minpan>minpanv,2,3,most used,Take_Lusi Taliha,minpanv:3 minpannv:1 minpan:1
+tiktak,taktak>tiktak,2,3,most used,Take_Lusi Taliha,tiktak:3 taktak:2
+minsikama,minsvkaama>minsikama minsvkama>minsikama minsivkaama>minsikama,3,2,most used,Take_Lusi Taliha,minsikama:2 minsvkaama:1 minsvkama:1 minsivkaama:1
+paibtaujen,paiptaujen>paibtaujen paiptaujn>paibtaujen,3,2,most used,Take_Lusi Taliha,paibtaujen:2 paiptaujen:2 paiptaujn:1
+gudmoning,gutmoning>gudmoning kudmoning>gudmoning,2,3,most used,Taliha,gudmoning:3 gutmoning:1 kudmoning:1
+mvngmabvka,mvngmiamabvka>mvngmabvka,2,3,most used,Taliha,mvngmabvka:3 mvngmiamabvka:2
+lvngpunvga,lvngpwnvgv>lvngpunvga_v lvngpunvgv>lvngpunvga_v,3,2,most used,Taliha,lvngpunvga:2 lvngpwnvgv:2 lvngpunvgv:1
+yvvkarnv,yvkarni>yvvkarnv yvvkarnav>yvvkarnv yvkarna>yvvkarnv,3,2,most used,Taliha,yvvkarnv:2 yvkarni:1 yvvkarnav:1 yvkarna:1
+rakpor,rakpur>rakpor,1,4,most used,Taliha,rakpor:4 rakpur:1
+indibidual,indibiduael>indibidual,1,4,most used,Taliha,indibidual:4 indibiduael:1
+presiden,prsiden>presiden pvrsiden>presiden,3,2,most used,Taliha,presiden:2 prsiden:2 pvrsiden:1
+achiborodw,achiborodwv>achiborodw_v achiboruadw>achiborodw achiborudw>achiborodw,3,2,most used,Taliha,achiborodw:2 achiborodwv:1 achiboruadw:1 achiborudw:1
+twklv,twkla>twklv,1,3,most used,Riabu_Bate,twklv:3 twkla:1
+tokola,odvtokola>tokola togola>tokola,2,2,most used,Baman_Gyama Lardwk_Karv,tokola:2 odvtokola:1 togola:1
+nyidokolo,nyidaklo>nyidokolo,1,3,most used,Ayo_Sarpa Take_Lusi,nyidokolo:3 nyidaklo:1
+ringam,vringaum>ringam rvngam>ringam,2,2,reviewed,Ayo_Sarpa Lardwk_Karv Riabu_Bate Tungon,ringam:2 vringaum:1 rvngam:1
+akson,aksan>akson,1,3,most used,Taliha,akson:3 aksan:1
+gampv,gaamp>gampv,1,3,reviewed,Lardwk_Karv Tungon,gampv:3 gaamp:1
+kumaba,kumabo>kumaba kumabaua>kumaba kumab>kumaba,3,1,most used,Taliha,kumaba:1 kumabo:1 kumabaua:1 kumab:1
+bvrabor,bvrabar>bvrabor,1,3,most used,Ayo_Sarpa,bvrabor:3 bvrabar:1
+barbar,barvbar>barbar,1,3,most used,Taliha,barbar:3 barvbar:1
+gvlat,gvlvt>gvlat,1,3,most used,Riabu_Bate Taliha,gvlat:3 gvlvt:1
+sinama,svnama>sinama sinema>sinama,2,2,reviewed,Lardwk_Karv Taliha,sinama:2 svnama:1 sinema:1
+sinam,sianam>sinam sinaam>sinam,2,2,reviewed,Lardwk_Karv Tungon,sinam:2 sianam:1 sinaam:1
+alvbolo,lvbolo>alvbolo,1,3,reviewed,Ayo_Sarpa Lardwk_Karv,alvbolo:3 lvbolo:1
+lagvla,lagala>lagvla lagela>lagvla,2,2,most used,Lardwk_Karv Taliha,lagvla:2 lagala:1 lagela:1
+laakola,lakola>laakola laaklai>laakola ilakola>laakola,3,1,most used,Baman_Gyama Lardwk_Karv Taliha,laakola:1 lakola:1 laaklai:1 ilakola:1
+bagam,bagamv>bagam_v bagamam>bagam,2,2,most used,Lardwk_Karv,bagam:2 bagamv:1 bagamam:1
+riapla,riplai>riapla arapla>riapla,3,1,reviewed,Lardwk_Karv Taliha Tungon,riapla:1 riplai:2 arapla:1
+achanak,achianwk>achanak,2,2,most used,Ayo_Sarpa Taliha,achanak:2 achianwk:2
+borgu,borgo>bor,1,3,reviewed,Lardwk_Karv Taliha Tungon,borgu:3 borgo:1
+vbvrika,vbvriku>hvbv_riku,1,3,most used,Lardwk_Karv Taliha,vbvrika:3 vbvriku:1
+jinyikv,jinyik>jinyikv,2,2,most used,Ayo_Sarpa,jinyikv:2 jinyik:2
+taklwk,daklwk>taklwk,1,3,reviewed,Ayo_Sarpa Lardwk_Karv Riabu_Bate,taklwk:3 daklwk:1
+kibwng,kibang>kibwng,3,1,reviewed,Lardwk_Karv Taliha,kibwng:1 kibang:3
+kaabwng,kaabung>kaabwng kaapwng>kaabwng kabwng>kaabwng,3,1,reviewed,Taliha Tungon,kaabwng:1 kaabung:1 kaapwng:1 kabwng:1
+kabang,kvbang>kabang,1,3,most used,Taliha,kabang:3 kvbang:1
+mindw,mindidw>mindw,1,3,reviewed,Lardwk_Karv Taliha,mindw:3 mindidw:1
+mvtvla,amvtvla>mvtv_la mvtla>mvtv_la matvla>mvtv_la,3,1,reviewed,Take_Lusi Taliha Tungon,mvtvla:1 amvtvla:1 mvtla:1 matvla:1
+darnam,dornam>darnam darnamv>darnam_v,2,2,most used,Ayo_Sarpa Giogam_Gumja Riabu_Bate,darnam:2 dornam:1 darnamv:1
+torasa,turasa>torasa,1,3,most used,Take_Lusi Taliha,torasa:3 turasa:1
+makbu,makbo>makbu,1,3,most used,Ayo_Sarpa Taliha,makbu:3 makbo:1
+dulam,dulom>dulam,3,1,reviewed,Ayo_Sarpa Tungon,dulam:1 dulom:3
+mvlwng,mvling>mvlwng mvlong>mvlwng,3,1,reviewed,Lardwk_Karv,mvlwng:1 mvling:2 mvlong:1
+duchok,dwchok>duchok duchuk>duchok,2,2,most used,Taliha,duchok:2 dwchok:1 duchuk:1
+aplam,pulam>aplam,1,3,reviewed,Ayo_Sarpa Tungon,aplam:3 pulam:1
+ichimabv,aichimabv>ichimabv chamabv>ichimabv chamimabv>ichimabv,3,1,most used,Taliha,ichimabv:1 aichimabv:1 chamabv:1 chamimabv:1
+yvjvka,yijvka>yvjvka yvjvkv>yvjvka_v,2,2,most used,Lardwk_Karv Taliha,yvjvka:2 yijvka:1 yvjvkv:1
+kaatvla,kaadwtla>kaatvla kaatalai>kaatvla,2,2,most used,Take_Lusi,kaatvla:2 kaadwtla:1 kaatalai:1
+tarak,targa>tarak,1,3,reviewed,Lardwk_Karv Taliha Tungon,tarak:3 targa:1
+aplap,pilap>aplap,3,1,reviewed,Taliha Tungon,aplap:1 pilap:3
+sumaba,sumabai>sumaba,1,3,most used,Taliha,sumaba:3 sumabai:1
+yalin,yalwn>yalin yalun>yalin,2,2,reviewed,Take_Lusi Taliha Tungon,yalin:2 yalwn:1 yalun:1
+raanam,raanamv>raanam_v,1,3,most used,Take_Lusi Taliha,raanam:3 raanamv:1
+mamdunv,madnv>mamdunv,1,3,most used,Baman_Gyama Lardwk_Karv,mamdunv:3 madnv:1
+maadvnv,mimadvnv>maadvnv vmadvnv>maadvnv,2,2,most used,Lardwk_Karv Riabu_Bate,maadvnv:2 mimadvnv:1 vmadvnv:1
+ngonaam,ngonaama>ngonaam ngonuama>ngonaam,2,2,most used,Lardwk_Karv Taliha,ngonaam:2 ngonaama:1 ngonuama:1
+dvbolo,dvbol>dvbolo vdwvbolo>dvbolo,2,2,reviewed,Baman_Gyama Lardwk_Karv Taliha,dvbolo:2 dvbol:1 vdwvbolo:1
+kalko,kalgo>kalko,1,3,most used,Taliha,kalko:3 kalgo:1
+mijar,majar>mijar,1,3,most used,Lardwk_Karv,mijar:3 majar:1
+tvliagv,taliagv>tvliagv,1,3,most used,Taliha,tvliagv:3 taliagv:1
+kokubolo,kokbolo>kokubolo kvvkubolo>kokubolo,2,2,most used,Lardwk_Karv Take_Lusi Taliha,kokubolo:2 kokbolo:1 kvvkubolo:1
+chinggo,chvnggo>chinggo,3,1,reviewed,Lardwk_Karv,chinggo:1 chvnggo:3
+pakdo,pakdv>pakdo_v,1,3,reviewed,Lardwk_Karv Taliha Tungon,pakdo:3 pakdv:1
+migdv,amigdv>migdv mikdv>migdv,2,2,most used,Lardwk_Karv,migdv:2 amigdv:1 mikdv:1
+atu gv,ahtugvv>atu_gv_v,1,3,most used,Baman_Gyama Lardwk_Karv Taliha,ahtugv:3 ahtugvv:1
+gaalwng,galwng>gaalwng gialwng>gaalwng,2,2,reviewed,Taliha Tungon,gaalwng:2 galwng:1 gialwng:1
+nyigamvga,nyigaamvga>nyigamvga,2,2,most used,Baman_Gyama Take_Lusi Taliha,nyigamvga:2 nyigaamvga:2
+raklo,rakulo>raklo raklu>raklo,3,1,reviewed,Baman_Gyama Taliha Tungon,raklo:1 rakulo:2 raklu:1
+lwknv,lwknw>lwknv,1,3,reviewed,Lardwk_Karv Tungon,lwknv:3 lwknw:1
+silong,silung>silong,3,1,reviewed,Baman_Gyama Lardwk_Karv Taliha,silong:1 silung:3
+patala,paatala>patala pwtala>patala,2,2,most used,Baman_Gyama Lardwk_Karv,patala:2 paatala:1 pwtala:1
+svbvng,svbwng>svbvng sibvng>svbvng,2,2,most used,Baman_Gyama Riabu_Bate,svbvng:2 svbwng:1 sibvng:1
+singoogv,singookv>singoogv,1,3,most used,Taliha,singoogv:3 singookv:1
+egampl,egampal>egampl,1,3,most used,Lardwk_Karv Take_Lusi,egampl:3 egampal:1
+svbik,svbiko>svbik svbivka>svbik,3,1,reviewed,Lardwk_Karv Taliha Tungon,svbik:1 svbiko:2 svbivka:1
+sopok,svpok>sopok sopko>sopok sopkv>sopok_v,3,1,reviewed,Tagin_Proverbs_Female Taliha Tungon,sopok:1 svpok:1 sopko:1 sopkv:1
+dupitola,dupitlo>dupitola dupittolo>dupitola,2,2,most used,Taliha,dupitola:2 dupitlo:1 dupittolo:1
+kutum,kutam>kutum,1,3,most used,Taliha,kutum:3 kutam:1
+kitam,kidam>kitam kwtam>kitam,2,2,most used,Lardwk_Karv Riabu_Bate,kitam:2 kidam:1 kwtam:1
+vkdam,ekdam>vkdam akdam>vkdam ikdam>vkdam,3,1,most used,Taliha,vkdam:1 ekdam:1 akdam:1 ikdam:1
+bvrdu,vbvridu>hvbv_ridu bvrtvdu>bvrdu,2,2,most used,Baman_Gyama Lardwk_Karv,bvrdu:2 vbvridu:1 bvrtvdu:1
+doopvk,dopvkv>doopvk_v doopwk>doopvk,3,1,reviewed,Lardwk_Karv Taliha Tungon,doopvk:1 dopvkv:2 doopwk:1
+chinto,chinta>chin,2,2,reviewed,Baman_Gyama Taliha Tungon,chinto:2 chinta:2
+soorap,sorap>soorap,3,1,reviewed,Baman_Gyama Tungon,soorap:1 sorap:3
+rijik,rijwk>rijik rijikva>rijik,2,2,reviewed,Taliha Tungon,rijik:2 rijwk:1 rijikva:1
+poodam,poodum>poodam,2,2,reviewed,Lardwk_Karv Tungon,poodam:2 poodum:2
+sandv,sande>sandv,2,2,most used,Take_Lusi Taliha,sandv:2 sande:2
+rirapkunamv,rapkunamv>rirapkunamv,2,2,most used,Baman_Gyama Take_Lusi,rirapkunamv:2 rapkunamv:2
+dvvbam,dvbam>dvvbam,3,1,reviewed,Lardwk_Karv Taliha Tungon,dvvbam:1 dvbam:3
+pajok,pajak>pajok,2,2,reviewed,Lardwk_Karv Tungon,pajok:2 pajak:2
+baijago,baijagu>baijago,1,3,most used,Taliha,baijago:3 baijagu:1
+doolung,dolung>doolung dolungv>doolung_v dooling>doolung,3,1,most used,Lardwk_Karv Taliha,doolung:1 dolung:1 dolungv:1 dooling:1
+pvnvlai,punvlai>pvnvlai,1,3,most used,Lardwk_Karv Take_Lusi Taliha,pvnvlai:3 punvlai:1
+painal,painla>painal,1,3,most used,Taliha,painal:3 painla:1
+baundari,baundri>baundari baundiri>baundari,2,2,most used,Taliha,baundari:2 baundri:1 baundiri:1
+nampu,nampv>nampu_v nampo>nampu,2,2,reviewed,Lardwk_Karv Take_Lusi Tungon,nampu:2 nampv:1 nampo:1
+kuryum,karyum>kuryum,1,3,reviewed,Giogam_Gumja Tungon,kuryum:3 karyum:1
+ngonutu,ngonut>ngonutu ngonuto>ngonutu,2,2,most used,Taliha,ngonutu:2 ngonut:1 ngonuto:1
+jvkam,jvgam>jvkam,1,3,reviewed,Taliha Tungon,jvkam:3 jvgam:1
+mvtokla,mvtvkvla>mvtokla mvtokula>mvtokla,2,2,most used,Taliha,mvtokla:2 mvtvkvla:1 mvtokula:1
+lenggoj,linggojv>lenggoj_v lvnggoj>lenggoj,2,2,most used,Lardwk_Karv Take_Lusi,lenggoj:2 linggojv:1 lvnggoj:1
+minku,minkw>minku,1,3,reviewed,Lardwk_Karv Take_Lusi Taliha Tungon,minku:3 minkw:1
+telebijon,telibijon>telebijon,1,3,most used,Lardwk_Karv,telebijon:3 telibijon:1
+chans,chainis>chans chvns>chans,2,2,most used,Lardwk_Karv Taliha,chans:2 chainis:1 chvns:1
+lwngkin,lvngkin>lwngkin lwngkanv>lwngkin_v,3,1,reviewed,Lardwk_Karv,lwngkin:1 lvngkin:2 lwngkanv:1
+polis,pulis>polis polisv>polis_v,2,2,most used,Take_Lusi Taliha,polis:2 pulis:1 polisv:1
+lakta,laktw>lakta,1,3,most used,Lardwk_Karv Taliha,lakta:3 laktw:1
+alvkadw,alvkadu>alvkadw lvkadw>alvkadw alvvkaadw>alvkadw,3,1,most used,Take_Lusi,alvkadw:1 alvkadu:1 lvkadw:1 alvvkaadw:1
+aryum,rvyum>aryum ruyum>aryum,2,2,reviewed,Lardwk_Karv Tungon,aryum:2 rvyum:1 ruyum:1
+mindok,minduk>mindok,1,3,reviewed,Lardwk_Karv Taliha Tungon,mindok:3 minduk:1
+jarwng,jarngu>jarwng,1,3,most used,Lardwk_Karv Take_Lusi,jarwng:3 jarngu:1
+aarunyika,arunyika>aarunyika aronyika>aarunyika aaronyika>aarunyika,3,1,most used,Lardwk_Karv Taliha,aarunyika:1 arunyika:1 aronyika:1 aaronyika:1
+sibri,sibar>sibri sibvri>sibri,2,2,most used,Lardwk_Karv Take_Lusi,sibri:2 sibar:1 sibvri:1
+beenam,beennam>beenam,1,3,reviewed,Lardwk_Karv Taliha,beenam:3 beennam:1
+svkalaka,svkvlaka>svkalaka sokailaka>svkalaka sikaalaka>svkalaka,3,1,most used,Lardwk_Karv Take_Lusi,svkalaka:1 svkvlaka:1 sokailaka:1 sikaalaka:1
+pvching,poching>pvching,1,3,reviewed,Lardwk_Karv Taliha,pvching:3 poching:1
+ritar,eriutar>ritar raitar>ritar,2,2,most used,Take_Lusi Taliha,ritar:2 eriutar:1 raitar:1
+ngonuvnga,ngonnga>ngonuvnga nganvnga>ngonuvnga ngonungv>ngonuvnga_v,3,1,most used,Lardwk_Karv Taliha,ngonuvnga:1 ngonnga:1 nganvnga:1 ngonungv:1
+mabuk,mabka>mabuk mabak>mabuk,3,1,reviewed,Lardwk_Karv Take_Lusi Taliha Tungon,mabuk:1 mabka:2 mabak:1
+mvbwk,mvabwk>mvbwk,1,3,reviewed,Lardwk_Karv,mvbwk:3 mvabwk:1
+hvbvrijvka,vbvrjvka>hvbvrijvka vbvrijvkv>hvbvrijvka_v,3,1,reviewed,Lardwk_Karv Take_Lusi Taliha,hvbvrijvka:1 vbvrjvka:2 vbvrijvkv:1
+bokla,boklv>bok_v,1,3,reviewed,Riabu_Bate Tungon,bokla:3 boklv:1
+piokla,pokvla>piokla,1,3,reviewed,Lardwk_Karv Taliha,piokla:3 pokvla:1
+siyila,siyilai>siyila siyilo>siyila,2,2,most used,Lardwk_Karv Riabu_Bate,siyila:2 siyilai:1 siyilo:1
+sikar,svkar>sikar,2,2,reviewed,Take_Lusi Taliha Tungon,sikar:2 svkar:2
+svkare,svkarv>svkare_v svkari>svkare,2,2,most used,Lardwk_Karv Take_Lusi Taliha,svkare:2 svkarv:1 svkari:1
+lvngtv,lungtv>lvngtv langtv>lvngtv,2,2,most used,Lardwk_Karv Riabu_Bate Taliha,lvngtv:2 lungtv:1 langtv:1
+pwtabolo,ptabolo>pwtabolo pvtabolo>pwtabolo,2,2,most used,Lardwk_Karv Take_Lusi,pwtabolo:2 ptabolo:1 pvtabolo:1
+magvla,makvla>magvla,1,3,most used,Taliha,magvla:3 makvla:1
+nyimin,nyumin>nyimin,2,2,reviewed,Lardwk_Karv Tungon,nyimin:2 nyumin:2
+kutung,aktung>kutung,1,3,reviewed,Taliha Tungon,kutung:3 aktung:1
+handred,andrd>handred,1,3,most used,Lardwk_Karv Taliha,handred:3 andrd:1
+ngonuapi,ngonuapiv>ngonuapi_v ngonuapivbv>ngonuapi_bv,2,2,most used,Taliha,ngonuapi:2 ngonuapiv:1 ngonuapivbv:1
+vjaklok,vjaklokv>vjaklok_v vjakloko>vjaklok vjakloka>vjaklok,3,1,most used,Lardwk_Karv Take_Lusi,vjaklok:1 vjaklokv:1 vjakloko:1 vjakloka:1
+svngnv gv,singnvgo>svngnv_go singnvgu>svngnv_gu,2,2,most used,Lardwk_Karv,singnvgv:2 singnvgo:1 singnvgu:1
+jakir,jakro>jakir,1,3,most used,Take_Lusi Taliha,jakir:3 jakro:1
+dvnamtvnama,dvnamtvvnam>dvnamtvnama dvnamtvnam>dvnamtvnama,2,2,most used,Lardwk_Karv Take_Lusi Taliha,dvnamtvnama:2 dvnamtvvnam:1 dvnamtvnam:1
+mvngtula,mvngtvla>mvngtula,1,3,most used,Lardwk_Karv Taliha,mvngtula:3 mvngtvla:1
+kamra,kemra>kamra kamria>kamra,2,2,reviewed,Lardwk_Karv Riabu_Bate Tungon,kamra:2 kemra:1 kamria:1
+mvmaapwlage,maaplage>mvmaapwlage amapwlage>mvmaapwlage mapwlage>mvmaapwlage,3,1,most used,Take_Lusi,mvmaapwlage:1 maaplage:1 amapwlage:1 mapwlage:1
+mapalvge,mapalage>mapalvge mapalvgv>mapalvge_v mapwlvge>mapalvge,3,1,most used,Taliha,mapalvge:1 mapalage:1 mapalvgv:1 mapwlvge:1
+tunggon,tvnggonu>tunggon,1,3,reviewed,Lardwk_Karv Tungon,tunggon:3 tvnggonu:1
+pudumvja,pudumja>pudumvja,1,3,most used,Lardwk_Karv,pudumvja:3 pudumja:1
+mirun,merun>mirun miruna>mirun,2,2,most used,Take_Lusi,mirun:2 merun:1 miruna:1
+twngla,tvngla>twngla,3,1,reviewed,Riabu_Bate Taliha Tungon,twngla:1 tvngla:3
+bongpi,bongpu>bongpi,1,3,reviewed,Taliha Tungon,bongpi:3 bongpu:1
+trwngpuma,tvrwngpuma>trwngpuma tvrwngpumv>trwngpuma_v,2,2,most used,Riabu_Bate,trwngpuma:2 tvrwngpuma:1 tvrwngpumv:1
+bvngnv,bvngnu>bvngnv,2,2,reviewed,Riabu_Bate Taliha Tungon,bvngnv:2 bvngnu:2
+potor,potvr>potor potro>potor,3,1,reviewed,Riabu_Bate Taliha Tungon,potor:1 potvr:2 potro:1
+kilari,kiliar>kilari kulari>kilari,2,2,most used,Taliha,kilari:2 kiliar:1 kulari:1
+jinwng,jinung>jinwng,3,1,reviewed,Taliha Tungon,jinwng:1 jinung:3
+svkatalaka,sokaatalaka>svkatalaka svkaatalaka>svkatalaka sikaatalaka>svkatalaka,3,1,most used,Take_Lusi,svkatalaka:1 sokaatalaka:1 svkaatalaka:1 sikaatalaka:1
+komplet,komplit>komplet kumplet>komplet,2,2,most used,Take_Lusi Taliha,komplet:2 komplit:1 kumplet:1
+pamku,pamki>pamku,1,3,reviewed,Take_Lusi Tungon,pamku:3 pamki:1
+misila,misula>misila misla>misila,2,2,most used,Take_Lusi Taliha,misila:2 misula:1 misla:1
+pakunvkv,ipvkunvkv>pakunvkv,1,3,most used,Take_Lusi Taliha,pakunvkv:3 ipvkunvkv:1
+opisial,opisili>opisial opisali>opisial,2,2,most used,Taliha,opisial:2 opisili:1 opisali:1
+dupitmv,dupitima>dupitmv dupitvvmv>dupitmv,2,2,most used,Taliha,dupitmv:2 dupitima:1 dupitvvmv:1
+gvramsiba,gvramsvba>gvramsiba,1,3,most used,Taliha,gvramsiba:3 gvramsvba:1
+mimpasv,mimpasu>mimpasv,2,2,most used,Taliha,mimpasv:2 mimpasu:2
+spesial,spesal>spesial espesal>spesial spesiali>spesial,3,1,most used,Taliha,spesial:1 spesal:1 espesal:1 spesiali:1
+itanokr,itanogor>itanokr itanvgor>itanokr itanokur>itanokr,3,1,most used,Taliha,itanokr:1 itanogor:1 itanvgor:1 itanokur:1
+pitaktim,pitaktimv>pitaktim_v pitaktima>pitaktim,2,2,most used,Taliha,pitaktim:2 pitaktimv:1 pitaktima:1
+diskasin,diskason>diskasin,2,2,most used,Taliha,diskasin:2 diskason:2
+lvngpwnvnga,lvngpwnvngv>lvngpwnvnga_v,2,2,most used,Taliha,lvngpwnvnga:2 lvngpwnvngv:2
+dupitkambv,topitkambv>dupitkambv dvpitkambv>dupitkambv dvpitkamba>dupitkambv,3,1,most used,Taliha,dupitkambv:1 topitkambv:1 dvpitkambv:1 dvpitkamba:1
+pinchi,panchi>pinchi,1,3,reviewed,Taliha Tungon,pinchi:3 panchi:1
+achirudum,achiridum>achirudum,1,3,most used,Taliha,achirudum:3 achiridum:1
+mirikial,merikal>mirikial mirakial>mirikial merikil>mirikial,3,1,most used,Taliha,mirikial:1 merikal:1 mirakial:1 merikil:1
+dvplomin,dvblominv>dvplomin_v vdvblomin>dvplomin dvblomina>dvplomin,3,1,most used,Taliha,dvplomin:1 dvblominv:1 vdvblomin:1 dvblomina:1
+nyidayalung,nyidayalang>nyidayalung nyidayalongv>nyidayalung_v,2,2,most used,Taliha,nyidayalung:2 nyidayalang:1 nyidayalongv:1
+kaaskarke,kaskarke>kaaskarke kaaskarki>kaaskarke,2,2,most used,Taliha,kaaskarke:2 kaskarke:1 kaaskarki:1
+nonuparti,nonupartiv>nonuparti_v,1,3,most used,Taliha,nonuparti:3 nonupartiv:1
+membarsipi,mmbarsipa>membarsipi membarsippia>membarsipi membarsip>membarsipi,3,1,most used,Taliha,membarsipi:1 mmbarsipa:1 membarsippia:1 membarsip:1
+borugopok,borugoopok>borugopok,1,3,most used,Taliha,borugopok:3 borugoopok:1
+svngtam,singtam>svngtam,1,3,reviewed,Taliha Tungon,svngtam:3 singtam:1
+singbolv,singbolo>singbolv,1,3,most used,Taliha,singbolv:3 singbolo:1
+dakulo,dwkulo>dakulo,1,2,most used,Baman_Gyama Lardwk_Karv Taliha,dakulo:2 dwkulo:1
+rwkbu,rvkbu>rwkbu,1,2,most used,Baman_Gyama Lardwk_Karv,rwkbu:2 rvkbu:1
+ragam,rigam>ragam,1,2,reviewed,Taliha Tungon,ragam:2 rigam:1
+gamdv,gamdu>gamdv,1,2,reviewed,Baman_Gyama Tungon,gamdv:2 gamdu:1
+supla,hosupla>supla sapla>supla,2,1,most used,Lardwk_Karv Taliha,supla:1 hosupla:1 sapla:1
+jaamin,jajmin>jaamin jamin>jaamin,2,1,most used,Ayo_Sarpa Taliha,jaamin:1 jajmin:1 jamin:1
+sopse,sopsv>sopse_v,1,2,most used,Ayo_Sarpa Taliha,sopse:2 sopsv:1
+sapsv,isaps>sapsv,1,2,most used,Taliha,sapsv:2 isaps:1
+kiambv,kimbv>kiambv kimabv>kiambv,2,1,reviewed,Giogam_Gumja Take_Lusi Tungon,kiambv:1 kimbv:1 kimabv:1
+hakumabv,okumabv>hakumabv kaakumabv>hakumabv,2,1,most used,Ayo_Sarpa Taliha,hakumabv:1 okumabv:1 kaakumabv:1
+pvribarv,pvribar>pvribarv pvribarw>pvribarv,2,1,most used,Taliha,pvribarv:1 pvribar:1 pvribarw:1
+kimin,kiimin>kimin kamin>kimin,2,1,reviewed,Baman_Gyama Lardwk_Karv,kimin:1 kiimin:1 kamin:1
+kaakumanv,kaaman>kaakumanv kaamanwv>kaakumanv,2,1,most used,Ayo_Sarpa Taliha,kaakumanv:1 kaaman:1 kaamanwv:1
+ambin,ambina>ambin,1,2,reviewed,Baman_Gyama Tungon,ambin:2 ambina:1
+beemar,beemor>beemar,1,2,most used,Ayo_Sarpa Taliha,beemar:2 beemor:1
+soonam,saonam>soonam,1,2,most used,Ayo_Sarpa Lardwk_Karv Take_Lusi,soonam:2 saonam:1
+toojup,doojup>toojup tojup>toojup,2,1,reviewed,Ayo_Sarpa Lardwk_Karv Tungon,toojup:1 doojup:1 tojup:1
+yorlo,yurlo>yorlo,2,1,reviewed,Lardwk_Karv,yorlo:1 yurlo:2
+molako,molaku>molako,1,2,most used,Ayo_Sarpa,molako:2 molaku:1
+amloko,amloka>amloko amlokko>amloko,2,1,most used,Taliha,amloko:1 amloka:1 amlokko:1
+tumpv,tumbv>tumpv,1,2,reviewed,Riabu_Bate Tungon,tumpv:2 tumbv:1
+damba,dambv>damba_v,1,2,most used,Taliha,damba:2 dambv:1
+ritun,ritno>ritun ritvn>ritun,2,1,most used,Baman_Gyama Take_Lusi,ritun:1 ritno:1 ritvn:1
+gvrak,gvrke>gvrak gvrko>gvrak,2,1,reviewed,Taliha Tungon,gvrak:1 gvrke:1 gvrko:1
+kriga,karga>kriga,1,2,most used,Riabu_Bate Taliha,kriga:2 karga:1
+gvriku,gvriko>gvriku goriku>gvriku,2,1,most used,Ayo_Sarpa Taliha,gvriku:1 gvriko:1 goriku:1
+paknam,poknam>paknam,1,2,reviewed,Ayo_Sarpa Lardwk_Karv Tungon,paknam:2 poknam:1
+baklwk,biaklwk>baklwk,1,2,reviewed,Lardwk_Karv Taliha,baklwk:2 biaklwk:1
+rinvpv,ririnvpv>rinvpv,1,2,most used,Lardwk_Karv Taliha,rinvpv:2 ririnvpv:1
+borkv,borke>borkv,1,2,reviewed,Lardwk_Karv Taliha,borkv:2 borke:1
+gvnam,ganam>gvnam,1,2,reviewed,Lardwk_Karv Tungon,gvnam:2 ganam:1
+okvnam,vkvnam>okvnam gokvnama>okvnam,2,1,most used,Lardwk_Karv Take_Lusi,okvnam:1 vkvnam:1 gokvnama:1
+goolin,goolnv>goolin_v goklin>goolin,2,1,reviewed,Ayo_Sarpa Taliha Tungon,goolin:1 goolnv:1 goklin:1
+gaabwng,gabwng>gaabwng,2,1,reviewed,Lardwk_Karv Taliha Tungon,gaabwng:1 gabwng:2
+piokri,pokuri>piokri,1,2,most used,Ayo_Sarpa Taliha,piokri:2 pokuri:1
+pakar,paakar>pakar,1,2,most used,Taliha,pakar:2 paakar:1
+mindutoi,mindutoai>mindutoi,1,2,most used,Take_Lusi,mindutoi:2 mindutoai:1
+jarum,jarom>jarum,1,2,most used,Lardwk_Karv Take_Lusi,jarum:2 jarom:1
+takbolo,takubolo>takbolo,1,2,most used,Ayo_Sarpa Take_Lusi,takbolo:2 takubolo:1
+dokubv,dodaikubv>dokubv,1,2,most used,Baman_Gyama Lardwk_Karv Taliha,dokubv:2 dodaikubv:1
+kapur,kapura>kapur,1,2,most used,Lardwk_Karv,kapur:2 kapura:1
+svlug,svluk>svlug svluga>svlug,2,1,most used,Take_Lusi Taliha,svlug:1 svluk:1 svluga:1
+samvna,samona>samvna samuna>samvna,2,1,most used,Taliha,samvna:1 samona:1 samuna:1
+nvpvkv,invpvkv>nvpvkv,1,2,most used,Ayo_Sarpa Taliha,nvpvkv:2 invpvkv:1
+mirwk,mwrwk>mirwk,1,2,reviewed,Lardwk_Karv Tungon,mirwk:2 mwrwk:1
+milan,milanai>milan,1,2,most used,Take_Lusi Taliha,milan:2 milanai:1
+tokuri,tokur>tokuri,1,2,most used,Lardwk_Karv Take_Lusi Taliha,tokuri:2 tokur:1
+rikunamv,rikunam>rikunamv rirokunam>rikunamv,2,1,most used,Baman_Gyama Taliha,rikunamv:1 rikunam:1 rirokunam:1
+jampu,jambu>jampu,1,2,reviewed,Riabu_Bate Tungon,jampu:2 jambu:1
+kvvtvla,vgvtvla>kvvtvla,1,2,most used,Taliha,kvvtvla:2 vgvtvla:1
+bilebv,vbvbilebv>bilebv,1,2,most used,Take_Lusi,bilebv:2 vbvbilebv:1
+jitwke,jitwkv>jitwke_v jitwk>jitwke,2,1,reviewed,Riabu_Bate Taliha Tungon,jitwke:1 jitwkv:1 jitwk:1
+simbu,simab>simbu,1,2,most used,Lardwk_Karv Taliha,simbu:2 simab:1
+svvmabv,smabv>svvmabv vvsimabv>svvmabv,2,1,most used,Ayo_Sarpa Taliha,svvmabv:1 smabv:1 vvsimabv:1
+dorpi,torpi>dorpi,2,1,reviewed,Take_Lusi Taliha Tungon,dorpi:1 torpi:2
+kvlas,klasi>kvlas kalas>kvlas,2,1,most used,Ayo_Sarpa Lardwk_Karv,kvlas:1 klasi:1 kalas:1
+obarbv,barbv>obarbv baribv>obarbv,2,1,most used,Ayo_Sarpa Lardwk_Karv Taliha,obarbv:1 barbv:1 baribv:1
+istail,istala>istail istalv>istail_v,2,1,most used,Take_Lusi,istail:1 istala:1 istalv:1
+doobar,dobar>doobar,2,1,reviewed,Baman_Gyama Taliha Tungon,doobar:1 dobar:2
+bolodv,boloadwv>bolodv,1,2,most used,Ayo_Sarpa Take_Lusi Taliha,bolodv:2 boloadwv:1
+baman,baaman>baman,2,1,reviewed,Baman_Gyama Tungon,baman:1 baaman:2
+mvtvdvnv,mvtvdun>mvtvdvnv,1,2,most used,Taliha,mvtvdvnv:2 mvtvdun:1
+kaunti,kauntit>kaunti,1,2,most used,Take_Lusi,kaunti:2 kauntit:1
+soodwgv,soodwga>soodwgv,1,2,most used,Baman_Gyama,soodwgv:2 soodwga:1
+skobi,iskobi>skobi,1,2,most used,Taliha,skobi:2 iskobi:1
+tvbolo,tvvpabolo>tvbolo,1,2,reviewed,Lardwk_Karv Taliha,tvbolo:2 tvvpabolo:1
+lwkpw,lwkbw>lwkpw,1,2,reviewed,Lardwk_Karv Take_Lusi,lwkpw:2 lwkbw:1
+lwkpw,lvkbv>lwkpw,1,2,most used,Lardwk_Karv Taliha,lvkpv:2 lvkbv:1
+kaalwk,kaalak>kaalwk,2,1,reviewed,Take_Lusi Tungon,kaalwk:1 kaalak:2
+kilak,aklak>kilak,1,2,reviewed,Lardwk_Karv Tungon,kilak:2 aklak:1
+kvlogv,kvloga>kvlogv,1,2,most used,Lardwk_Karv Taliha,kvlogv:2 kvloga:1
+aklvga,haklvga>aklvga,1,2,most used,Lardwk_Karv Taliha,aklvga:2 haklvga:1
+aikialogo,akilogo>aikialogo aikilogo>aikialogo,2,1,most used,Taliha,aikialogo:1 akilogo:1 aikilogo:1
+mvchor,mchor>mvchor michor>mvchor,2,1,most used,Taliha,mvchor:1 mchor:1 michor:1
+ogupolu,agupolu>ogupolu,1,2,most used,Take_Lusi,ogupolu:2 agupolu:1
+changga,changgu>changga,1,2,most used,Riabu_Bate Taliha,changga:2 changgu:1
+yapar,yapur>yapar,1,2,reviewed,Baman_Gyama Tungon,yapar:2 yapur:1
+pvvmvla,pmvla>pvvmvla vbvmvla>pvvmvla,2,1,most used,Lardwk_Karv Riabu_Bate,pvvmvla:1 pmvla:1 vbvmvla:1
+taipin,tappin>taipin,1,2,most used,Baman_Gyama Taliha,taipin:2 tappin:1
+dobit,dvbit>dobit,1,2,most used,Taliha,dobit:2 dvbit:1
+mintan,mintain>mintan,1,2,most used,Lardwk_Karv Taliha,mintan:2 mintain:1
+riakla,rigala>riakla rikala>riakla,2,1,reviewed,Lardwk_Karv Taliha Tungon,riakla:1 rigala:1 rikala:1
+kitadubv,kitadvbv>kitadubv,1,2,most used,Riabu_Bate,kitadubv:2 kitadvbv:1
+kaiyachoknv,kayachoknv>kaiyachoknv,1,2,most used,Baman_Gyama,kaiyachoknv:2 kayachoknv:1
+svlungrakrenyi,silungrakrinyi>svlungrakrenyi,1,2,most used,Baman_Gyama,svlungrakrenyi:2 silungrakrinyi:1
+botol,botlw>botol botlv>botol_v,2,1,most used,Take_Lusi Taliha,botol:1 botlw:1 botlv:1
+daring,diring>daring vdring>daring,2,1,reviewed,Baman_Gyama Take_Lusi Tungon,daring:1 diring:1 vdring:1
+svnggia,svngg>svnggia,1,2,reviewed,Lardwk_Karv Tungon,svnggia:2 svngg:1
+svangka,sangka>svangka,1,2,most used,Lardwk_Karv,svangka:2 sangka:1
+svbok,svbvoko>svbok svboka>svbok,2,1,reviewed,Taliha Tungon,svbok:1 svbvoko:1 svboka:1
+svbv go,svbvga>svbv_go,1,2,most used,Baman_Gyama Taliha,svbvgo:2 svbvga:1
+taraktasaka,taraktasako>taraktasaka otaraktasak>taraktasaka,2,1,most used,Baman_Gyama,taraktasaka:1 taraktasako:1 otaraktasak:1
+riyvla,riyala>riyvla riyuvla>riyvla,2,1,most used,Baman_Gyama Take_Lusi Taliha,riyvla:1 riyala:1 riyuvla:1
+svngya,songya>svngya sungya>svngya,2,1,reviewed,Taliha Tungon,svngya:1 songya:1 sungya:1
+bardo,bvrdo>bardo,1,2,reviewed,Lardwk_Karv Tungon,bardo:2 bvrdo:1
+borod,brodw>borod,1,2,most used,Lardwk_Karv Take_Lusi Taliha,borod:2 brodw:1
+modwpai,moodwpai>modwpai modwpaibv>modwpai_bv,2,1,most used,Lardwk_Karv Take_Lusi,modwpai:1 moodwpai:1 modwpaibv:1
+tapok,tapwk>tapok,2,1,reviewed,Taliha Tungon,tapok:1 tapwk:2
+bimpa,bampa>bimpa,1,2,most used,Baman_Gyama Taliha,bimpa:2 bampa:1
+bvnaki,bvnakv>bvnaki_v,1,2,most used,Taliha,bvnaki:2 bvnakv:1
+sapot,sapotv>sapot_v,1,2,most used,Taliha,sapot:2 sapotv:1
+sopvdw,asopvdw>sopvdw supvdw>sopvdw,2,1,most used,Baman_Gyama Lardwk_Karv Take_Lusi,sopvdw:1 asopvdw:1 supvdw:1
+karma,karmw>karma,1,2,reviewed,Baman_Gyama Tungon,karma:2 karmw:1
+kuram,kiram>kuram,1,2,reviewed,Take_Lusi Taliha Tungon,kuram:2 kiram:1
+rijvka,rvjvka>rijvka,1,2,most used,Baman_Gyama Taliha,rijvka:2 rvjvka:1
+kardia,kardwa>kardia,1,2,most used,Taliha,kardia:2 kardwa:1
+napum,nvpum>napum,1,2,most used,Baman_Gyama Taliha,napum:2 nvpum:1
+baadmi,baadmv>baadmi_v,1,2,most used,Taliha,baadmi:2 baadmv:1
+sonvto,sonato>sonvto,1,2,most used,Baman_Gyama Taliha,sonvto:2 sonato:1
+rioktung,roktung>rioktung,1,2,reviewed,Baman_Gyama Tungon,rioktung:2 roktung:1
+hvbv rikunam v,vbvrikunam>hvbv_rikunam_v,1,2,most used,Baman_Gyama,vbvrikunamv:2 vbvrikunam:1
+karpo,karap>karpo karpi>karpo,2,1,reviewed,Taliha Tungon,karpo:1 karap:1 karpi:1
+sorchaun,sorchaonv>sorchaun_v,1,2,most used,Lardwk_Karv,sorchaun:2 sorchaonv:1
+isnvka,isneka>isnvka isnvk>isnvka,2,1,most used,Take_Lusi,isnvka:1 isneka:1 isnvk:1
+mvnvdubv,minvdubv>mvnvdubv,1,2,most used,Taliha,mvnvdubv:2 minvdubv:1
+studen,studwn>studen,1,2,most used,Lardwk_Karv,studen:2 studwn:1
+minpasv,minpasu>minpasv,1,2,most used,Baman_Gyama Take_Lusi Taliha,minpasv:2 minpasu:1
+nyipolo,anyibolo>nyipolo,1,2,most used,Take_Lusi Taliha,nyipolo:2 anyibolo:1
+rvngoogv,rvngokv>rvngoogv,1,2,most used,Lardwk_Karv,rvngoogv:2 rvngokv:1
+ringokua,riingku>ringokua ringvka>ringokua,2,1,most used,Riabu_Bate Taliha,ringokua:1 riingku:1 ringvka:1
+donvgv,ednvgv>donvgv,1,2,most used,Taliha,donvgv:2 ednvgv:1
+bonpi,bonpv>bonpi_v,2,1,reviewed,Taliha Tungon,bonpi:1 bonpv:2
+ajpar,jopar>ajpar,1,2,most used,Giogam_Gumja Take_Lusi Taliha,ajpar:2 jopar:1
+jvbvri,jibvri>jvbvri,1,2,most used,Taliha,jvbvri:2 jibvri:1
+achijvpur,achijpur>achijvpur achijapur>achijvpur,2,1,most used,Taliha,achijvpur:1 achijpur:1 achijapur:1
+dvblopmen,dablopmen>dvblopmen dvblopmin>dvblopmen,2,1,most used,Lardwk_Karv Take_Lusi Taliha,dvblopmen:1 dablopmen:1 dvblopmin:1
+minkum,minkam>minkum,1,2,most used,Lardwk_Karv Take_Lusi,minkum:2 minkam:1
+rimin,rvmin>rimin,1,2,reviewed,Lardwk_Karv Taliha,rimin:2 rvmin:1
+lingku,lingkw>lingku,1,2,reviewed,Lardwk_Karv,lingku:2 lingkw:1
+siklas,siokalasa>siklas,1,2,most used,Lardwk_Karv Take_Lusi,siklas:2 siokalasa:1
+ornuasol,ornuasal>ornuasol,1,2,most used,Lardwk_Karv,ornuasol:2 ornuasal:1
+tuntiuan,tuntin>tuntiuan,1,2,most used,Lardwk_Karv Take_Lusi,tuntiuan:2 tuntin:1
+daklin,taklin>daklin,1,2,reviewed,Lardwk_Karv Take_Lusi Taliha,daklin:2 taklin:1
+kaunsil,kaunsul>kaunsil kaunsel>kaunsil,2,1,most used,Lardwk_Karv Taliha,kaunsil:1 kaunsul:1 kaunsel:1
+boolung,bolung>boolung boloungv>boolung_v,2,1,reviewed,Lardwk_Karv Riabu_Bate Taliha,boolung:1 bolung:1 boloungv:1
+sungtv,sungtu>sungtv sungdv>sungtv,2,1,reviewed,Taliha Tungon,sungtv:1 sungtu:1 sungdv:1
+chinsu,chinsv>chinsu_v,1,2,reviewed,Lardwk_Karv Take_Lusi Tungon,chinsu:2 chinsv:1
+lvkugunyi,lvkugnyi>lvkugunyi lvkuny>lvkugunyi,2,1,most used,Lardwk_Karv,lvkugunyi:1 lvkugnyi:1 lvkuny:1
+okvjak,okvvjak>okvjak kavjak>okvjak,2,1,most used,Lardwk_Karv,okvjak:1 okvvjak:1 kavjak:1
+bvrana,barana>bvrana bvranv>bvrana_v,2,1,most used,Taliha,bvrana:1 barana:1 bvranv:1
+ngonunggv,ngonungoogv>ngonunggv,1,2,most used,Lardwk_Karv Taliha,ngonunggv:2 ngonungoogv:1
+purirulaka,purrulaka>purirulaka purilaka>purirulaka,2,1,most used,Lardwk_Karv,purirulaka:1 purrulaka:1 purilaka:1
+konsoni,konsonen>konsoni konsonan>konsoni,2,1,most used,Lardwk_Karv Take_Lusi,konsoni:1 konsonen:1 konsonan:1
+jipon,jibon>jipon jipna>jipon,2,1,most used,Taliha,jipon:1 jibon:1 jipna:1
+speling,spelingnga>speling_nga,1,2,most used,Lardwk_Karv Take_Lusi,speling:2 spelingnga:1
+jupvla,ujupvla>jupvla,1,2,most used,Taliha,jupvla:2 ujupvla:1
+kaapak,kapak>kaapak,1,2,reviewed,Lardwk_Karv Taliha,kaapak:2 kapak:1
+lvtok,lvtokv>lvtok_v,1,2,most used,Lardwk_Karv,lvtok:2 lvtokv:1
+svokaabwk,sakaabwk>svokaabwk svkavbwk>svokaabwk,2,1,most used,Lardwk_Karv,svokaabwk:1 sakaabwk:1 svkavbwk:1
+dwnla,vdwnvla>dwnla dwnlai>dwnla,2,1,most used,Lardwk_Karv Take_Lusi Taliha,dwnla:1 vdwnvla:1 dwnlai:1
+kinung,kinwng>kinung,1,2,most used,Lardwk_Karv Take_Lusi,kinung:2 kinwng:1
+mintwk,mintwkga>mintwk,1,2,reviewed,Lardwk_Karv,mintwk:2 mintwkga:1
+mintuka,mintika>mintuka,1,2,most used,Lardwk_Karv Taliha,mintuka:2 mintika:1
+panvsa,panvso>panvsa paansvsa>panvsa,2,1,most used,Lardwk_Karv Taliha,panvsa:1 panvso:1 paansvsa:1
+gaamg,gaamgo>gaam_go gamgw>gaamg,2,1,most used,Lardwk_Karv Taliha,gaamg:1 gaamgo:1 gamgw:1
+svmdv,svomdv>svmdv sumdv>svmdv,2,1,most used,Lardwk_Karv Taliha,svmdv:1 svomdv:1 sumdv:1
+toktam,toktum>toktam,2,1,reviewed,Lardwk_Karv,toktam:1 toktum:2
+minbar,minbur>minbar minbor>minbar,2,1,most used,Taliha,minbar:1 minbur:1 minbor:1
+vjakngo,vjakvngv>vjakngo_v,1,2,most used,Lardwk_Karv Take_Lusi,vjakngo:2 vjakvngv:1
+borubabla,borubapla>borubabla,1,2,most used,Taliha,borubabla:2 borubapla:1
+abrla,barla>abrla,1,2,most used,Lardwk_Karv Riabu_Bate,abrla:2 barla:1
+april,aprel>april,1,2,most used,Take_Lusi Taliha,april:2 aprel:1
+panam,paanam>panam,1,2,reviewed,Taliha Tungon,panam:2 paanam:1
+binam,binma>binam,1,2,reviewed,Lardwk_Karv Taliha,binam:2 binma:1
+sikulugv,siklugv>sikulugv,1,2,most used,Lardwk_Karv Taliha,sikulugv:2 siklugv:1
+singvl,singl>singvl singlv>singvl_v,2,1,most used,Lardwk_Karv Take_Lusi Taliha,singvl:1 singl:1 singlv:1
+lvknama,lvknamv>lvknama_v,1,2,most used,Lardwk_Karv Take_Lusi Taliha,lvknama:2 lvknamv:1
+ordura,ordvra>ordura,1,2,most used,Taliha,ordura:2 ordvra:1
+tuntipor,tontipor>tuntipor,1,2,most used,Lardwk_Karv Take_Lusi,tuntipor:2 tontipor:1
+charnyigo,charnyik>charnyigo,1,2,most used,Lardwk_Karv Take_Lusi,charnyigo:2 charnyik:1
+vbridvnvla,vbridinla>vbridvnvla vbvridinvlai>vbridvnvla,2,1,most used,Lardwk_Karv Tagin_Proverbs_Female,vbridvnvla:1 vbridinla:1 vbvridinvlai:1
+mimbwk,himbwk>mimbwk,2,1,reviewed,Lardwk_Karv Tungon,mimbwk:1 himbwk:2
+portin,portinanv>portin_nv oporetin>portin,2,1,most used,Take_Lusi Taliha,portin:1 portinanv:1 oporetin:1
+uarlwkre,uorlwkre>uarlwkre,1,2,most used,Lardwk_Karv,uarlwkre:2 uorlwkre:1
+pikula,apikula>piku_la,1,2,reviewed,Take_Lusi Taliha Tungon,pikula:2 apikula:1
+kompijon,kompujon>kompijon,1,2,most used,Lardwk_Karv Take_Lusi,kompijon:2 kompujon:1
+tvrya,tvriya>tvrya torya>tvrya,2,1,reviewed,Lardwk_Karv Taliha,tvrya:1 tvriya:1 torya:1
+mimpiam,mimpami>mimpiam,1,2,reviewed,Taliha Tungon,mimpiam:2 mimpami:1
+kvnwk,kanwk>kvnwk kvnki>kvnwk,2,1,reviewed,Take_Lusi Taliha Tungon,kvnwk:1 kanwk:1 kvnki:1
+gonugv,gunugv>gonugv gonuga>gonugv,2,1,most used,Lardwk_Karv,gonugv:1 gunugv:1 gonuga:1
+tolobolo,otolobolo>tolobolo,1,2,most used,Taliha,tolobolo:2 otolobolo:1
+vngkin,wngkin>vngkin,1,2,most used,Take_Lusi,vngkin:2 wngkin:1
+taching,tiching>taching tachung>taching,2,1,reviewed,Lardwk_Karv Taliha Tungon,taching:1 tiching:1 tachung:1
+minchin,minchinvn>minchin,1,2,reviewed,Lardwk_Karv,minchin:2 minchinvn:1
+sisingnv,singnuv>sisingnv,1,2,most used,Lardwk_Karv,sisingnv:2 singnuv:1
+pvtwng,pvtang>pvtwng,1,2,most used,Lardwk_Karv Taliha,pvtwng:2 pvtang:1
+sakaatam,sikatam>sakaatam saktam>sakaatam,2,1,most used,Lardwk_Karv Take_Lusi Taliha,sakaatam:1 sikatam:1 saktam:1
+daapos,daaposi>daapos,1,2,most used,Taliha,daapos:2 daaposi:1
+namlwk,namluk>namlwk,1,2,most used,Tagin_Proverbs_Female Take_Lusi Taliha,namlwk:2 namluk:1
+alvbvkv,alvbvkw>alvbvkv alvpvkv>alvbvkv,2,1,most used,Taliha,alvbvkv:1 alvbvkw:1 alvpvkv:1
+kusum,kasum>kusum,1,2,most used,Lardwk_Karv Taliha,kusum:2 kasum:1
+plear,pliar>plear,1,2,most used,Taliha,plear:2 pliar:1
+japnam,japnama>japnam,1,2,reviewed,Lardwk_Karv Taliha Tungon,japnam:2 japnama:1
+lindu,lindudw>lindu,1,2,reviewed,Lardwk_Karv Take_Lusi,lindu:2 lindudw:1
+itvnyoma,vtvnyoma>itvnyoma,1,2,most used,Taliha,itvnyoma:2 vtvnyoma:1
+rwkdar,rwktar>rwkdar,2,1,reviewed,Lardwk_Karv Tungon,rwkdar:1 rwktar:2
+svkur,svkor>svkur,1,2,most used,Lardwk_Karv Taliha,svkur:2 svkor:1
+vchiaalvbv,ichialvbv>vchiaalvbv vchialvba>vchiaalvbv,2,1,most used,Lardwk_Karv,vchiaalvbv:1 ichialvbv:1 vchialvba:1
+mirala,miralv>mirala_v,1,2,most used,Take_Lusi Taliha,mirala:2 miralv:1
+aapayama,paayama>aapayama,1,2,most used,Taliha,aapayama:2 paayama:1
+makar,mikar>makar,2,1,reviewed,Riabu_Bate Tungon,makar:1 mikar:2
+lajukv,lajuku>lajukv,1,2,most used,Lardwk_Karv Take_Lusi Taliha,lajukv:2 lajuku:1
+sukumabv,sukumbv>sukumabv,1,2,most used,Taliha,sukumabv:2 sukumbv:1
+svngkor,singkor>svngkor,2,1,reviewed,Lardwk_Karv Tungon,svngkor:1 singkor:2
+tvvnying,tvnying>tvvnying,2,1,reviewed,Lardwk_Karv,tvvnying:1 tvnying:2
+tanying,tiunying>tanying,1,2,reviewed,Lardwk_Karv Take_Lusi Tungon,tanying:2 tiunying:1
+dujinvngv,dujinvnga>dujinvngv dwjinvngv>dujinvngv,2,1,most used,Lardwk_Karv Taliha,dujinvngv:1 dujinvnga:1 dwjinvngv:1
+maapvdw,amapvdw>maapvdw,1,2,most used,Lardwk_Karv Taliha,maapvdw:2 amapvdw:1
+chaapvku,chaapwk>chaapvku,1,2,most used,Taliha,chaapvku:2 chaapwk:1
+nyalwk,anyalwk>nyalwk,1,2,most used,Taliha,nyalwk:2 anyalwk:1
+richar,richir>richar,1,2,most used,Lardwk_Karv Take_Lusi,richar:2 richir:1
+nyordan,nyordwn>nyordan,1,2,most used,Lardwk_Karv,nyordan:2 nyordwn:1
+barngv,parngv>barngv,1,2,reviewed,Taliha Tungon,barngv:2 parngv:1
+hwnkin,hvnkin>hwnkin,1,2,most used,Take_Lusi,hwnkin:2 hvnkin:1
+ngonusa,ngonuso>ngonusa ngonusi>ngonusa,2,1,most used,Lardwk_Karv Take_Lusi Taliha,ngonusa:1 ngonuso:1 ngonusi:1
+chamkin,chaomakin>chamkin,1,2,reviewed,Lardwk_Karv Tungon,chamkin:2 chaomakin:1
+kidung,kidwng>kidung kadung>kidung,2,1,most used,Lardwk_Karv Taliha,kidung:1 kidwng:1 kadung:1
+achibonyi,achibabinyi>achibonyi achibonyu>achibonyi,2,1,most used,Taliha,achibonyi:1 achibabinyi:1 achibonyu:1
+akinvnyi,akinanyi>akinvnyi akinanyia>akinvnyi,2,1,most used,Lardwk_Karv Taliha,akinvnyi:1 akinanyi:1 akinanyia:1
+metvmetiks,metametiks>metvmetiks,1,2,most used,Lardwk_Karv,metvmetiks:2 metametiks:1
+svngnam,svngnvam>svngnam,1,2,reviewed,Lardwk_Karv,svngnam:2 svngnvam:1
+singmv,svngmv>singmv,1,2,most used,Lardwk_Karv,singmv:2 svngmv:1
+svkariko,svkarkv>svkariko_v svkarke>svkariko,2,1,most used,Lardwk_Karv Taliha,svkariko:1 svkarkv:1 svkarke:1
+sikochi,sikvkochi>sikochi sikachi>sikochi,2,1,most used,Lardwk_Karv Take_Lusi,sikochi:1 sikvkochi:1 sikachi:1
+kumare,kumarv>kuma_v,1,2,reviewed,Lardwk_Karv Take_Lusi Tungon,kumare:2 kumarv:1
+lvktola,lwktola>lvktola,1,2,most used,Taliha,lvktola:2 lwktola:1
+aksasaija,aksasaja>aksasaija aksaij>aksasaija,2,1,most used,Lardwk_Karv,aksasaija:1 aksasaja:1 aksaij:1
+maaplakv,maaplalkv>maaplakv,1,2,most used,Taliha,maaplakv:2 maaplalkv:1
+kirkit,kvrkit>kirkit krkita>kirkit,2,1,most used,Taliha,kirkit:1 kvrkit:1 krkita:1
+pokpi,pakpi>pokpi,1,2,most used,Lardwk_Karv,pokpi:2 pakpi:1
+marin,marnv>marin_v imarnin>marin,2,1,most used,Taliha,marin:1 marnv:1 imarnin:1
+chinchi,chinch>chinchi,1,2,reviewed,Lardwk_Karv Tungon,chinchi:2 chinch:1
+sidonya,sidonyi>si-donyi,1,2,most used,Riabu_Bate,sidonya:2 sidonyi:1
+charlu,charli>charlu,1,2,reviewed,Take_Lusi Tungon,charlu:2 charli:1
+haptar,aptar>haptar,1,2,reviewed,Taliha Tungon,haptar:2 aptar:1
+hingching,aingachinga>hingching,1,2,most used,Riabu_Bate Take_Lusi Taliha,hingching:2 aingachinga:1
+yamlo,yamal>yam yamlv>yam_v,2,1,reviewed,Tagin_Proverbs_Female Taliha Tungon,yamlo:1 yamal:1 yamlv:1
+yargan,yarganv>yargan_v,1,2,most used,Taliha,yargan:2 yarganv:1
+gaptvlak,gaptolak>gaptvlak gaptvlaka>gaptvlak,2,1,most used,Take_Lusi,gaptvlak:1 gaptolak:1 gaptvlaka:1
+mvnyikni,mvnyiknin>mvnyikni,1,2,most used,Take_Lusi,mvnyikni:2 mvnyiknin:1
+oktubor,oktubar>oktubor,1,2,most used,Take_Lusi,oktubor:2 oktubar:1
+agamvnyi,gamvnya>agamvnyi gamnyi>agamvnyi,2,1,most used,Take_Lusi Taliha,agamvnyi:1 gamvnya:1 gamnyi:1
+yamri,yamar>yamri,2,1,reviewed,Take_Lusi Tungon,yamri:1 yamar:2
+chalakula,aachilakula>chalakula chalkula>chalakula,2,1,most used,Take_Lusi,chalakula:1 aachilakula:1 chalkula:1
+duibaji,duibaje>duibaji,1,2,most used,Take_Lusi,duibaji:2 duibaje:1
+yupdw,yubdw>yupdw,1,2,most used,Take_Lusi,yupdw:2 yubdw:1
+ratapambi,ratvpambi>ratapambi,1,2,most used,Take_Lusi,ratapambi:2 ratvpambi:1
+kiska,kisik>kiska,1,2,most used,Take_Lusi Taliha,kiska:2 kisik:1
+kusku,okusku>kusku,1,2,most used,Taliha,kusku:2 okusku:1
+beslo,besla>beslo,1,2,most used,Take_Lusi Taliha,beslo:2 besla:1
+pasla,pasal>pasla,1,2,most used,Taliha,pasla:2 pasal:1
+dunggvla,tunggvla>dunggvla,1,2,most used,Taliha,dunggvla:2 tunggvla:1
+lvngpwlwngria,lvngpwlwngrwa>lvngpwlwngria lvngpwlwngrw>lvngpwlwngria,2,1,most used,Taliha,lvngpwlwngria:1 lvngpwlwngrwa:1 lvngpwlwngrw:1
+jasebi,jsebi>jasebi,1,2,most used,Taliha,jasebi:2 jsebi:1
+bestoblak,bestoplak>bestoblak,1,2,most used,Taliha,bestoblak:2 bestoplak:1
+tauntolo,tuntilo>tauntolo,1,2,most used,Taliha,tauntolo:2 tuntilo:1
+mvngdunvkv,mvngdunkv>mvngdunvkv mvngdunvkw>mvngdunvkv,2,1,most used,Taliha,mvngdunvkv:1 mvngdunkv:1 mvngdunvkw:1
+andarmv,andarmi>andarmv andarme>andarmv,2,1,most used,Taliha,andarmv:1 andarmi:1 andarme:1
+alvsumabv,alvsvmabv>alvsumabv alwsmabv>alvsumabv,2,1,most used,Taliha,alvsumabv:1 alvsvmabv:1 alwsmabv:1
+jvvlvngpwnvngv,jvlvngpwnvngv>jvvlvngpwnvngv,1,2,most used,Taliha,jvvlvngpwnvngv:2 jvlvngpwnvngv:1
+anvlvkgpwnvngv,anwlvgpwnngv>anvlvkgpwnvngv anvlvkpwnvngv>anvlvkgpwnvngv,2,1,most used,Taliha,anvlvkgpwnvngv:1 anwlvgpwnngv:1 anvlvkpwnvngv:1
+minsvdvkaayama,minsvdvkayama>minsvdvkaayama,1,2,most used,Taliha,minsvdvkaayama:2 minsvdvkayama:1
+kontribuson,kontribusion>kontribuson,1,2,most used,Taliha,kontribuson:2 kontribusion:1
+paktung,poktung>paktung,1,2,reviewed,Taliha Tungon,paktung:2 poktung:1
+tuntitrigv,tuntitriga>tuntitrigv,1,2,most used,Taliha,tuntitrigv:2 tuntitriga:1
+sinsasvka,sinsaska>sinsasvka,1,2,most used,Taliha,sinsasvka:2 sinsaska:1
+minpadvnv,minpadunv>minpadvnv,1,2,most used,Taliha,minpadvnv:2 minpadunv:1
+binipisri,binipisiri>binipisri,1,2,most used,Taliha,binipisri:2 binipisiri:1
+borujvpur,borujepur>borujvpur,1,2,most used,Taliha,borujvpur:2 borujepur:1
+rijan,rijin>rijan,1,2,most used,Taliha,rijan:2 rijin:1
+abwngaadam,abwngadam>abwngaadam,1,2,most used,Taliha,abwngaadam:2 abwngadam:1
+dopvkula,doopikula>dopvkula,1,2,most used,Taliha,dopvkula:2 doopikula:1
+arunnyi,runinyi>arunnyi,1,2,most used,Taliha,arunnyi:2 runinyi:1
+rijoluson,rijolison>rijoluson rijoleson>rijoluson,2,1,most used,Taliha,rijoluson:1 rijolison:1 rijoleson:1
+bijalaka,bijajilaka>bijalaka bijalakw>bijalaka,2,1,most used,Taliha,bijalaka:1 bijajilaka:1 bijalakw:1
+dungbua,dungbuv>dungbua_v,1,2,most used,Taliha,dungbua:2 dungbuv:1
+sajisin,sajison>sajisin,1,2,most used,Taliha,sajisin:2 sajison:1
+taklip,taklipo>taklip,1,2,most used,Taliha,taklip:2 taklipo:1
+jitnasake,jitnasakega>jitnasake,1,2,most used,Taliha,jitnasake:2 jitnasakega:1
+skabad,oskabad>skabad uskabad>skabad,2,1,most used,Taliha,skabad:1 oskabad:1 uskabad:1
+kaagaspotro,kaagospatro>kaagaspotro kaagosputro>kaagaspotro,2,1,most used,Taliha,kaagaspotro:1 kaagospatro:1 kaagosputro:1
+akchon,akcin>akchon,1,2,most used,Taliha,akcon:2 akcin:1
+strong,strung>strong,1,2,most used,Taliha,strong:2 strung:1
+koprison,koprisonv>koprison_v,1,2,most used,Taliha,koprison:2 koprisonv:1
+binbolo,boonbolo>binbolo,1,2,most used,Taliha,binbolo:2 boonbolo:1
+borunampur,vvborunampur>borunampur,1,2,most used,Taliha,borunampur:2 vvborunampur:1
+svnwngsvbin,svnwngsvbinv>svnwngsvbin_v,1,2,most used,Taliha,svnwngsvbin:2 svnwngsvbinv:1
+regulasion,rigulason>regulasion,1,2,most used,Taliha,regulasion:2 rigulason:1
+rimanvnga,rimanwng>rimanvnga rimanvngv>rimanvnga_v,2,1,most used,Taliha,rimanvnga:1 rimanwng:1 rimanvngv:1
+kaayanamv,kaayanam>kaayanamv kayanama>kaayanamv,2,1,most used,Taliha,kaayanamv:1 kaayanam:1 kayanama:1
+abwngadwgv,abwngngvdwgv>abwngadwgv abwngvdwgv>abwngadwgv,2,1,most used,Taliha,abwngadwgv:1 abwngngvdwgv:1 abwngvdwgv:1
+punying,bunying>punying ibunying>punying,2,1,reviewed,Taliha Tungon,punying:1 bunying:1 ibunying:1
+lwngpik,lwngpwk>lwngpik,2,1,reviewed,Taliha Tungon,lwngpik:1 lwngpwk:2

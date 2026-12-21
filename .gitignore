@@ -2,4 +2,4 @@
 *.fdb_latexmk
 *.fls
 *.log
-*.spl
+*.spl__pycache__/

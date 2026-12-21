@@ -1,0 +1,282 @@
+[
+ {
+  "from": "bv bv",
+  "to": "bvbv",
+  "rule": "R71: bvbv 'down there, numerous' is one word"
+ },
+ {
+  "from": "akam tarv",
+  "to": "akam-tarv",
+  "rule": "R75: a hyphenated compound is hyphenated everywhere"
+ },
+ {
+  "from": "abak abak",
+  "to": "abak-abak",
+  "rule": "R75: a hyphenated compound is hyphenated everywhere"
+ },
+ {
+  "from": "nyumchi nyumtv",
+  "to": "nyumchi-nyumtv",
+  "rule": "R75: a hyphenated compound is hyphenated everywhere"
+ },
+ {
+  "from": "abu apa",
+  "to": "abu-apa",
+  "rule": "R75: a hyphenated compound is hyphenated everywhere"
+ },
+ {
+  "from": "seelin reelin",
+  "to": "seelin-reelin",
+  "rule": "R75: a hyphenated compound is hyphenated everywhere"
+ },
+ {
+  "from": "abo tanyi",
+  "to": "abo-tanyi",
+  "rule": "R75: a hyphenated compound is hyphenated everywhere"
+ },
+ {
+  "from": "haalung haalung",
+  "to": "haalung-haalung",
+  "rule": "R75: a hyphenated compound is hyphenated everywhere"
+ },
+ {
+  "from": "nampam nampam",
+  "to": "nampam-nampam",
+  "rule": "R75: a hyphenated compound is hyphenated everywhere"
+ },
+ {
+  "from": "gwwnv harnv",
+  "to": "gwwnv-harnv",
+  "rule": "R75: a hyphenated compound is hyphenated everywhere"
+ },
+ {
+  "from": "taakw yaji",
+  "to": "taakw-yaji",
+  "rule": "R75: a hyphenated compound is hyphenated everywhere"
+ },
+ {
+  "from": "mwra keeki",
+  "to": "mwra-keeki",
+  "rule": "R75: a hyphenated compound is hyphenated everywhere"
+ },
+ {
+  "from": "dvri dvgu",
+  "to": "dvri-dvgu",
+  "rule": "R75: a hyphenated compound is hyphenated everywhere"
+ },
+ {
+  "from": "nyeya nyeya",
+  "to": "nyeya-nyeya",
+  "rule": "R75: a hyphenated compound is hyphenated everywhere"
+ },
+ {
+  "from": "atu topo",
+  "to": "atu-topo",
+  "rule": "R75: a hyphenated compound is hyphenated everywhere"
+ },
+ {
+  "from": "vtwng taaki",
+  "to": "vtwng-taaki",
+  "rule": "R75: a hyphenated compound is hyphenated everywhere"
+ },
+ {
+  "from": "kunyi bokar",
+  "to": "kunyi-bokar",
+  "rule": "R75: a hyphenated compound is hyphenated everywhere"
+ },
+ {
+  "from": "chvngo doogo",
+  "to": "chvngo-doogo",
+  "rule": "R75: a hyphenated compound is hyphenated everywhere"
+ },
+ {
+  "from": "svching panv",
+  "to": "svching-panv",
+  "rule": "R75: a hyphenated compound is hyphenated everywhere"
+ },
+ {
+  "from": "siti pota",
+  "to": "siti-pota",
+  "rule": "R75: a hyphenated compound is hyphenated everywhere"
+ },
+ {
+  "from": "gungri gungga",
+  "to": "gungri-gungga",
+  "rule": "R75: a hyphenated compound is hyphenated everywhere"
+ },
+ {
+  "from": "kurium kulu",
+  "to": "kurium-kulu",
+  "rule": "R75: a hyphenated compound is hyphenated everywhere"
+ },
+ {
+  "from": "dukup dulik",
+  "to": "dukup-dulik",
+  "rule": "R75: a hyphenated compound is hyphenated everywhere"
+ },
+ {
+  "from": "rwga gaama",
+  "to": "rwga-gaama",
+  "rule": "R75: a hyphenated compound is hyphenated everywhere"
+ },
+ {
+  "from": "dvnam tvngnam",
+  "to": "dvnam-tvngnam",
+  "rule": "R75: a hyphenated compound is hyphenated everywhere"
+ },
+ {
+  "from": "svlu meeru",
+  "to": "svlu-meeru",
+  "rule": "R75: a hyphenated compound is hyphenated everywhere"
+ },
+ {
+  "from": "rajo poolu",
+  "to": "rajo-poolu",
+  "rule": "R75: a hyphenated compound is hyphenated everywhere"
+ },
+ {
+  "from": "kilin haglin",
+  "to": "kilin-haglin",
+  "rule": "R75: a hyphenated compound is hyphenated everywhere"
+ },
+ {
+  "from": "nyido gwngdung",
+  "to": "nyido-gwngdung",
+  "rule": "R75: a hyphenated compound is hyphenated everywhere"
+ },
+ {
+  "from": "nyiram donyi",
+  "to": "nyiram-donyi",
+  "rule": "R75: a hyphenated compound is hyphenated everywhere"
+ },
+ {
+  "from": "anv abu",
+  "to": "anv-abu",
+  "rule": "R75: a hyphenated compound is hyphenated everywhere"
+ },
+ {
+  "from": "dooli yalam",
+  "to": "dooli-yalam",
+  "rule": "R75: a hyphenated compound is hyphenated everywhere"
+ },
+ {
+  "from": "jvtv kootung",
+  "to": "jvtv-kootung",
+  "rule": "R75: a hyphenated compound is hyphenated everywhere"
+ },
+ {
+  "from": "alv bv",
+  "to": "alvbv",
+  "rule": "maintainer (19 Oct 2026): alvbv 'well' is one word (R42)"
+ },
+ {
+  "from": "hvla nv ai",
+  "to": "hvla na ai",
+  "rule": "maintainer (20 Oct 2026): vlanai -> hvla na ai; this na is not R68's relative particle"
+ },
+ {
+  "from": "hvbo lo",
+  "to": "hvbolo",
+  "rule": "maintainer (29 Oct 2026): hvbolo is one word (R42), not hvbo lo"
+ },
+ {
+  "from": "minbo lo",
+  "to": "minbolo",
+  "rule": "maintainer (29 Oct 2026): minbolo is one word"
+ },
+ {
+  "from": "mimbo lo",
+  "to": "mimbolo",
+  "rule": "maintainer (1 Nov 2026): mimbolo is one word, like minbolo (root min-; m or n as the speaker says)"
+ },
+ {
+  "from": "lwkbo lo",
+  "to": "lwkbolo",
+  "rule": "maintainer (4 Nov 2026): lwkbolo is one word, like hvbolo, minbolo"
+ },
+ {
+  "from": "arium aru",
+  "to": "arium-aru",
+  "rule": "R75 (maintainer, 31 Oct 2026): already hyphenated in earlier saves or in Tungon_Speech"
+ },
+ {
+  "from": "hvbv hvbv",
+  "to": "hvbv-hvbv",
+  "rule": "R75 (maintainer, 31 Oct 2026): already hyphenated in earlier saves or in Tungon_Speech"
+ },
+ {
+  "from": "tvru kaya",
+  "to": "tvru-kaya",
+  "rule": "R75 (maintainer, 31 Oct 2026): already hyphenated in earlier saves or in Tungon_Speech"
+ },
+ {
+  "from": "sinyik svlv",
+  "to": "sinyik-svlv",
+  "rule": "R75 (maintainer, 31 Oct 2026): already hyphenated in earlier saves or in Tungon_Speech"
+ },
+ {
+  "from": "nyemv nyipak",
+  "to": "nyemv-nyipak",
+  "rule": "R75 (maintainer, 31 Oct 2026): already hyphenated in earlier saves or in Tungon_Speech"
+ },
+ {
+  "from": "milak vvlak",
+  "to": "milak-vvlak",
+  "rule": "R75 (maintainer, 31 Oct 2026): already hyphenated in earlier saves or in Tungon_Speech"
+ },
+ {
+  "from": "svkor rikor",
+  "to": "svkor-rikor",
+  "rule": "R75 (maintainer, 31 Oct 2026): already hyphenated in earlier saves or in Tungon_Speech"
+ },
+ {
+  "from": "bormv boru",
+  "to": "bormv-boru",
+  "rule": "R75 (maintainer, 31 Oct 2026): already hyphenated in earlier saves or in Tungon_Speech"
+ },
+ {
+  "from": "regv doogv",
+  "to": "regv-doogv",
+  "rule": "R75 (maintainer, 31 Oct 2026): already hyphenated in earlier saves or in Tungon_Speech"
+ },
+ {
+  "from": "hugu hugu",
+  "to": "hugu-hugu",
+  "rule": "R75 (maintainer, 31 Oct 2026): already hyphenated in earlier saves or in Tungon_Speech"
+ },
+ {
+  "from": "pingko pingko",
+  "to": "pingko-pingko",
+  "rule": "R75 (maintainer, 31 Oct 2026): already hyphenated in earlier saves or in Tungon_Speech"
+ },
+ {
+  "from": "tvrwng tvrwng",
+  "to": "tvrwng-tvrwng",
+  "rule": "R75 (maintainer, 31 Oct 2026): already hyphenated in earlier saves or in Tungon_Speech"
+ },
+ {
+  "from": "soomin nyormin",
+  "to": "soomin-nyormin",
+  "rule": "R75 (maintainer, 31 Oct 2026): already hyphenated in earlier saves or in Tungon_Speech"
+ },
+ {
+  "from": "pvta pvga",
+  "to": "pvta-pvga",
+  "rule": "R75 (maintainer, 31 Oct 2026): already hyphenated in earlier saves or in Tungon_Speech"
+ },
+ {
+  "from": "naasu naam",
+  "to": "naasu-naam",
+  "rule": "R75 (maintainer, 31 Oct 2026): already hyphenated in earlier saves or in Tungon_Speech"
+ },
+ {
+  "from": "chvnggo doogo",
+  "to": "chvnggo-doogo",
+  "rule": "R75 (maintainer, 31 Oct 2026): already hyphenated in earlier saves or in Tungon_Speech"
+ },
+ {
+  "from": "akin akin",
+  "to": "akin-akin",
+  "rule": "R75 (maintainer, 31 Oct 2026): already hyphenated in earlier saves or in Tungon_Speech"
+ }
+]
