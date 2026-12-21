@@ -24,7 +24,7 @@ Edition 6.0 writes the object marker and the noun "person, people" with **one sp
 
 It also settles three spellings (ruling R56): **`ikki`** "dog", not `iki`; **`minjik`** "right, correctly said", not `minjwk`; and **`debid`** for the name David, not `devid` or `dabid`.
 
-Rulings R57–R65 come from a native speaker's correction of recorded speech:
+Rulings R57–R66 come from a native speaker's correction of recorded speech:
 
 - **`nunu v`**, not `nonua`. `nonu` is a spoken variant; the standard spelling is `nunu`.
 - **`vm`** is the only spelling of the object marker, not `am` (`tagin vm`, `vm bv`).
@@ -32,10 +32,11 @@ Rulings R57–R65 come from a native speaker's correction of recorded speech:
 - **Kept whole:** `minbolo`, `mimbolo`, `mvbolo`, `ribolo`, `baarto`, `pakto`, `yito`, `kumare`, `minre`, `riare`.
 - **Two words:** `amsik v`, `ayak v`, `porok v`, `bvlwk to`, `mvri nyi`, `tvbv nyi`.
 - **`pudu`** and **`pvdu`** are different words.
+- **`ugu`** and **`agu`** "hot, warm" are different words from **`hugu`** "what, where", and are never changed to it (R66). Only `ogu` is written `hugu`.
 - **`donyi`**, not `doonyi`, with a hyphen in its compounds (`nyiram-donyi`, `ayu-donyi`).
 - **`lazu`** is written with `z`.
 - **`atu gv`** and **`bunu v`** are two words, not `atugv` or `bunua`.
-- **`adin`** "meat" (not `adwn`), **`hugu`** (not `ogu`), **`atu`** (not `ahtu`), **`metiu`** Matthew (not `meitu`) and **`yilwk to`** (not `yilwkto`; `yelwk to` and `yvlwk to` are variants).
+- **`adin`** "meat" (not `adwn`), **`hugu`** (not `ogu`, a spoken variant that is always written `hugu`), **`atu`** (not `ahtu`), **`metiu`** Matthew (not `meitu`) and **`yilwk to`** (not `yilwkto`; `yelwk to` and `yvlwk to` are variants).
 
 ## What's new in Edition 5.2
 
