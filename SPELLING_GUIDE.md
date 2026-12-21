@@ -21,7 +21,7 @@ Both the Tagin Bible and GinLish are in this standard spelling (*The Tagin Annot
 |---|---|---|---|
 | `a` | [a] | `abu` father | `aanam` to come |
 | `e` | [e] | `kedv` land, `re` (future) | `bee` chant, `seenv` tree |
-| `i` | [i] | `jinam` to give | `jiinam` to plant crops, `nyii` person |
+| `i` | [i] | `jinam` to give | `jiinam` to plant crops |
 | `o` | [o] | `oppo` alcohol | `oo` vegetable |
 | `u` | [u] | `usum` urine | `uum` hole |
 | `v` | [ə] (schwa) | `vlw` stone, `gv` of | `vvro` go away |
@@ -32,7 +32,7 @@ Both the Tagin Bible and GinLish are in this standard spelling (*The Tagin Annot
 | Letter | Sound | Example | Note |
 |---|---|---|---|
 | `ng` | [ŋ] | `ngo` I | |
-| `ny` | [ɲ] | `nyii` person | never ends a word |
+| `ny` | [ɲ] | `nyi` person | never ends a word |
 | `ch` | [tɕ] | `achin` food | never ends a word |
 | `j` | [dʑ] | `jinam` to give | never ends a word |
 | `y` | [j] | `yalu` | never ends a word |
@@ -41,12 +41,12 @@ Both the Tagin Bible and GinLish are in this standard spelling (*The Tagin Annot
 | `b p m t d k g s l n` | as in English | | no [v]: English *v* → `b`; English *f* → `p` |
 
 **Other conventions**
-- **Loanwords:** `f`, `z` and a bare `c` appear only in loanwords and names (`ferrari`, `mozambik`, `cd`).
+- **Loanwords:** `f`, `z` and a bare `c` appear only in loanwords and names (`ferrari`, `mozambik`, `cd`), and `z` also in `lazu`.
 - **Case:** everything is lowercase, names included.
 - **Hyphens:** a hyphen joins the two parts of one compound (`si-donyi`).
 - **Punctuation:** in the corpus, punctuation stands apart from words (`vm , ngo chindo .`).
 - **`mwnwng` and `mvnwng`:** both are correct, but write `mwnwng`.
-- **Preferred spellings:** `piinw` 8 (not `pinw`), `doogum bv` "stormy" (not `dogum bv`), `charkin` (not `carkin`; `charking` is a variant).
+- **Preferred spellings:** `piinw` 8 (not `pinw`), `doogum bv` "stormy" (not `dogum bv`), `charkin` (not `carkin`; `charking` is a variant), `nunu v` (not `nonua`), `vm` for the object marker (not `am`), `sengv` (not `seengv`), `lai` (not `layi`), `kaama` (not `kama`).
 
 ---
 
