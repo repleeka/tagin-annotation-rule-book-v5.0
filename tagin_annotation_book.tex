@@ -829,6 +829,9 @@ Only merge a pair if the normalization table (§\secref{6.1}) lists it.
 \tg{nam} / \tg{nom} & \tg{nam} is the verbal-noun ending or “you”; \tg{nom} is only “you” (object form) \\
 \tg{jinam} / \tg{jiinam} & “give” vs “plant crops” \\
 \tg{jidv}, \tg{jidw} / \tg{jiidv}, \tg{jiidw} & two different words for “give, giving” vs one word, a season or cultural word, with two standard spellings (R68) \\
+\tg{twbw} / \tg{tvbw} & “snake” vs a word related to hearing (R69) \\
+\tg{nyeetv}, \tg{ngeetv} / \tg{nyetv}, \tg{nyitv} & “diminish, disappear” vs “rich”; each side has two standard spellings (R69) \\
+\tg{jaarii}, \tg{jaaring} / \tg{jari} & “open ground, field” vs the numeral 10,000 (R69) \\
 \tg{go} / \tg{gu} & two different determiners \\
 \tg{alo} / \tg{alu} & “bone; there” vs “day” \\
 \tg{doodo} / \tg{doopa} & two different tense forms \\
@@ -844,6 +847,14 @@ Only merge a pair if the normalization table (§\secref{6.1}) lists it.
 \tg{polo} in compounds / \tg{poolo} & see §\secref{4.3} \\
 \tg{um} (hold in the mouth, forget) / \tg{vm} & see §\secref{6.1} \\
 \end{longtable}
+
+\paragraph{Three pairs settled from recorded speech (R69).} The words in each pair below differ only in their vowels: \tg{w} (ɨ) against \tg{v} (ə), or a short vowel against a long one. Side by side they look like one word written two ways, but they are not. Each is a word of its own, and the annotator never changes one into the other to make the text look uniform. Decide by meaning, and write what the speaker says.
+\begin{itemize}
+\item \tg{twbw} means “snake”. Its first vowel is \tg{w} (ɨ). \tg{tvbw} is a different word, related to hearing; its first vowel is \tg{v} (ə). A sentence about animals or the forest points to \tg{twbw}; one about listening or sound points to \tg{tvbw}. Neither is a variant of the other.
+\item \tg{nyeetv}, with a long \tg{ee}, means “diminish, become less, disappear”, as in \tg{agam v nyeetv tvdu} (TKLS0111). \tg{ngeetv} is a second standard spelling of the same word, and each is written as the speaker says it. \tg{nyetv}, with a short \tg{e}, means “rich”, and \tg{nyitv} is its second standard spelling. The vowel length is what tells the two words apart, so \tg{nyeetv} is never shortened to \tg{nyetv}, and \tg{nyetv} is never lengthened. Inside each word the two spellings are not merged either.
+\item \tg{jaarii}, with long \tg{aa} and \tg{ii}, means “open ground, field”, as in \tg{nvvko jaarii bolo} (TKLS0393). \tg{jaaring} is a second standard spelling of the same word, and both are kept as said. \tg{jari}, with short vowels, is the numeral 10,000 (§\secref{3.6}; \tg{jari jari} is 100,000). A field is never written \tg{jari}, and the number is never written \tg{jaarii}.
+\end{itemize}
+All three pairs are in the corpus file \texttt{spelling\_keep\_apart.tsv}, so the normalizer never merges them. Native speaker, 23 December 2026.
 
 \clearpage
 \part{Segmentation}
@@ -2486,6 +2497,7 @@ R65 & What are the standard spellings of “meat”, “what, where”, the name
 R66 & Are \tg{ugu} and \tg{agu} variants of \tg{hugu}? & No. \tg{ugu} and \tg{agu} mean “hot, warm”, and \tg{hugu} means “what, where”. They are different words and are never merged; neither is ever changed to \tg{hugu}. Only \tg{ogu} is a variant of \tg{hugu} (R65). Native speaker, 22 December 2026. & §\secref{6.3} \\
 R67 & How are numbers borrowed from English or Hindi written? & A \textbf{compound} loan number takes a hyphen between its parts, as one token: \tg{tuenti-siks} (26), \tg{tuenti-por} (24), \tg{tarti-uan} (31), \tg{nainti-leks} (90 lakh), \tg{tu-taujvn} (2,000), \tg{ten-taujvn} (10,000); not \tg{tuentisiks}, \tg{tutaujvn}. A loan number of \textbf{one part} takes none: the tens \tg{ten}, \tg{tuenti}, \tg{tarti} … \tg{nainti}, and \tg{handred} (100), \tg{taujvn} (1,000). Five is \tg{paib} (\tg{paib-taujvn}, not \tg{paiptaujvn}). Written apart or joined, a compound takes the hyphen (\tg{tu taujvn} → \tg{tu-taujvn}); in a year only the compound part (\tg{naintin sebenti-por}); “to” stays apart (\tg{naintin tu tuenti-uan}, 19 to 21). A phrase is written as words: \tg{tens op taujvn} “tens of thousands”, not \tg{ten-sop-taujvn}. Native speaker, 23 December 2026. & §\secref{4.3} \\
 R68 & Are \tg{jidv}, \tg{jidw}, \tg{jiidv} and \tg{jiidw} one word? & No. \tg{jidv} and \tg{jidw} are two different standard words related to “give, giving”. \tg{jiidv} and \tg{jiidw} are two standard spellings of one word, a season or cultural word, and each is kept as the speaker says it. The short and the long forms are never merged. Native speaker, 23 December 2026. & §\secref{6.3} \\
+R69 & Are \tg{twbw} and \tg{tvbw}, \tg{nyeetv} and \tg{nyetv}, \tg{jaarii} and \tg{jari} variants of one word? & No. Each pair is two different words and is never merged. \tg{twbw} is “snake”; \tg{tvbw} is related to hearing. \tg{nyeetv} (also \tg{ngeetv}) is “diminish, disappear”; \tg{nyetv} (also \tg{nyitv}) is “rich”. \tg{jaarii} (also \tg{jaaring}) is “open ground, field”; \tg{jari} is the numeral 10,000. The two spellings within \tg{nyeetv}/\tg{ngeetv}, \tg{nyetv}/\tg{nyitv} and \tg{jaarii}/\tg{jaaring} are both standard and are written as said. Native speaker, 23 December 2026. & §\secref{6.3} \\
 \end{longtable}
 
 \section{Quick reference card}\label{sec:H}
