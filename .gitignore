@@ -4,3 +4,4 @@
 *.log
 *.spl
 __pycache__/
+*.synctex.gz
