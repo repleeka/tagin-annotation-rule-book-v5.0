@@ -24,7 +24,7 @@ Edition 6.0 writes the object marker and the noun "person, people" with **one sp
 
 It also settles three spellings (ruling R56): **`ikki`** "dog", not `iki`; **`minjik`** "right, correctly said", not `minjwk`; and **`debid`** for the name David, not `devid` or `dabid`.
 
-Rulings R57–R69 come from a native speaker's correction of recorded speech:
+Rulings R57–R70 come from a native speaker's correction of recorded speech:
 
 - **`nunu v`**, not `nonua`. `nonu` is a spoken variant; the standard spelling is `nunu`.
 - **`vm`** is the only spelling of the object marker, not `am` (`tagin vm`, `vm bv`).
@@ -40,6 +40,7 @@ Rulings R57–R69 come from a native speaker's correction of recorded speech:
 - **Compound loan numbers take a hyphen** (R67): `tuenti-siks` (26), `tuenti-por`, `tarti-uan`, `nainti-leks`, `tu-taujvn` (2000); not `tuentisiks` or `tutaujvn`. A one-part loan number takes none: the tens `ten`, `tuenti`, `tarti` … `nainti`, and `handred` (100), `taujvn` (1000). Five is `paib` (`paib-taujvn`); `tens op taujvn` "tens of thousands" is three words. Years: `naintin sebenti-por` (1974); "to" stays apart: `naintin tu tuenti-uan` (19 to 21). All the hyphen rules are now in one section, §4.3.
 - **`jidv`** and **`jidw`** (give, giving) are two different words; **`jiidv`** and **`jiidw`** are two spellings of one word, a season or cultural word. Short and long forms are never merged (R68).
 - **`twbw`** (snake) / **`tvbw`** (hearing), **`nyeetv`**, also `ngeetv` (diminish, disappear) / **`nyetv`**, also `nyitv` (rich), and **`jaarii`**, also `jaaring` (open ground, field) / **`jari`** (10,000) are different words and are never merged (R69).
+- A root's **`p`** or **`k`** stays in writing before a consonant, though it sounds like b or g: **`laklwk`** (said laglwk), **`lwknam`**, **`yupnam`**, **`yupri`**. The sleep roots **`yup`** and **`nyup`** are both standard (R70).
 
 ## What's new in Edition 5.2
 

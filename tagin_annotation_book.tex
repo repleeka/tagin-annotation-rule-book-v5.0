@@ -608,6 +608,40 @@ A compound once written with a hyphen is written with it in every sentence, neve
 
 Ordinary phrases \must{MUST NOT} be hyphenated, and an established two-part hyphenated compound \must{MUST NOT} be split.
 
+\subsection{A root's \tg{p} or \tg{k} before a consonant}\label{sec:4.4}
+
+\begin{rulebox}{Write the root, not the voiced sound (R70)}
+When a root ends in \tg{p} or \tg{k} and the next sound is a consonant, the stop is often \textbf{voiced in speech}: it sounds like \tg{b} or \tg{g}. In writing the root \must{MUST} keep its \tg{p} or \tg{k}. Write \tg{laklwk}, though it is said [laglɨk]; write \tg{yupri}, though it is said [jubri].
+
+The annotator writes the word as the speaker means it, by its root, and not letter by letter from the sound.
+\end{rulebox}
+
+\begin{longtable}{P{0.25}P{0.25}P{0.5}}
+\toprule
+\thead{Write} & \thead{Not (as it sounds)} & \thead{Root and meaning} \\
+\midrule
+\endhead
+\bottomrule
+\endfoot
+\tg{laklwk} & \tg{laglwk} & \tg{lak} “hand” + \tg{lwk} “inside”: a long-sleeved cloth \\
+\tg{lwknam} & \tg{lwgnam} & \tg{lwk} + the verbal-noun ending \tg{nam} \\
+\tg{yupnam} & \tg{yubnam} & \tg{yup} “sleep” + \tg{nam} \\
+\tg{yuprv}, \tg{nyuprv} & \tg{yubrv}, \tg{nyubrv} & \tg{yup}, \tg{nyup} “sleep” \\
+\tg{yupdw}, \tg{nyupdw} & \tg{yubdw}, \tg{nyubdw} & \tg{yup}, \tg{nyup} “sleep” \\
+\tg{yupri} & \tg{yubri} & \tg{yup} “sleep” \\
+\tg{yupnyi} & \tg{yubnyi} & \tg{yup} “sleep” \\
+\tg{yupla} & \tg{yubla} & \tg{yup} “sleep” \\
+\tg{yupmi}, \tg{nyupmi} & \tg{yubmi}, \tg{nyubmi} & \tg{yup}, \tg{nyup} “sleep”: sleepy \\
+\tg{nyuptap} & \tg{nyubtap} & \tg{nyup} “sleep” \\
+\tg{nyuprii} & \tg{nyubrii} & \tg{nyup} “sleep” \\
+\end{longtable}
+
+\textbf{yup and nyup.} The two roots for “sleep” are used interchangeably by different speakers. Both are standard, and each is written as the speaker says it: \tg{yuprv} and \tg{nyuprv} are both correct, and neither is changed into the other. Only the \tg{b} is corrected to \tg{p}.
+
+\textbf{What the rule does not touch.} It is only about a root's final \tg{p} or \tg{k} before another consonant. A \tg{b} or \tg{g} that belongs to the word itself stays. Loan words keep their own standard spelling, which may end in \tg{b} (\tg{paib} five, \tg{tuelb} twelve; R67).
+
+All the pairs in the table are in the corpus file \texttt{spelling\_variants.tsv}, so the normalizer writes \tg{p} or \tg{k} wherever the voiced spelling turns up. Native speaker, 28 December 2026.
+
 \section{Converting other spelling systems to the standard}\label{sec:5}
 
 Tagin has been written in at least four Roman-based systems. This chapter gives the rules for converting each one into MRST. Every example pair below is attested: the source form occurs in the source spelling and the standard form occurs in standard-spelled text.
@@ -2498,6 +2532,7 @@ R66 & Are \tg{ugu} and \tg{agu} variants of \tg{hugu}? & No. \tg{ugu} and \tg{ag
 R67 & How are numbers borrowed from English or Hindi written? & A \textbf{compound} loan number takes a hyphen between its parts, as one token: \tg{tuenti-siks} (26), \tg{tuenti-por} (24), \tg{tarti-uan} (31), \tg{nainti-leks} (90 lakh), \tg{tu-taujvn} (2,000), \tg{ten-taujvn} (10,000); not \tg{tuentisiks}, \tg{tutaujvn}. A loan number of \textbf{one part} takes none: the tens \tg{ten}, \tg{tuenti}, \tg{tarti} … \tg{nainti}, and \tg{handred} (100), \tg{taujvn} (1,000). Five is \tg{paib} (\tg{paib-taujvn}, not \tg{paiptaujvn}). Written apart or joined, a compound takes the hyphen (\tg{tu taujvn} → \tg{tu-taujvn}); in a year only the compound part (\tg{naintin sebenti-por}); “to” stays apart (\tg{naintin tu tuenti-uan}, 19 to 21). A phrase is written as words: \tg{tens op taujvn} “tens of thousands”, not \tg{ten-sop-taujvn}. Native speaker, 23 December 2026. & §\secref{4.3} \\
 R68 & Are \tg{jidv}, \tg{jidw}, \tg{jiidv} and \tg{jiidw} one word? & No. \tg{jidv} and \tg{jidw} are two different standard words related to “give, giving”. \tg{jiidv} and \tg{jiidw} are two standard spellings of one word, a season or cultural word, and each is kept as the speaker says it. The short and the long forms are never merged. Native speaker, 23 December 2026. & §\secref{6.3} \\
 R69 & Are \tg{twbw} and \tg{tvbw}, \tg{nyeetv} and \tg{nyetv}, \tg{jaarii} and \tg{jari} variants of one word? & No. Each pair is two different words and is never merged. \tg{twbw} is “snake”; \tg{tvbw} is related to hearing. \tg{nyeetv} (also \tg{ngeetv}) is “diminish, disappear”; \tg{nyetv} (also \tg{nyitv}) is “rich”. \tg{jaarii} (also \tg{jaaring}) is “open ground, field”; \tg{jari} is the numeral 10,000. The two spellings within \tg{nyeetv}/\tg{ngeetv}, \tg{nyetv}/\tg{nyitv} and \tg{jaarii}/\tg{jaaring} are both standard and are written as said. Native speaker, 23 December 2026. & §\secref{6.3} \\
+R70 & A root ends in \tg{p} or \tg{k}, but before a consonant it sounds like \tg{b} or \tg{g}. Which is written? & The root's \tg{p} or \tg{k}: \tg{laklwk} (said laglwk), \tg{lwknam} (lwgnam), \tg{yupnam} (yubnam), \tg{yupri} (yubri). The words for “sleep” take the roots \tg{yup} and \tg{nyup}, used interchangeably by different speakers and both standard: \tg{yuprv}, \tg{nyuprv}, \tg{yupdw}, \tg{nyupdw}, \tg{yupnyi}, \tg{yupla}, \tg{yupmi}, \tg{nyupmi}, \tg{nyuptap}, \tg{nyuprii}. Native speaker, 28 December 2026. & §\secref{4.4} \\
 \end{longtable}
 
 \section{Quick reference card}\label{sec:H}
