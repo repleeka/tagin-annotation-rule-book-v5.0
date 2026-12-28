@@ -1,0 +1,20 @@
+{
+  "latex-workshop.latex.recipes": [
+    {
+      "name": "xelatex x3 (Tagin Rule Book)",
+      "tools": ["xelatex", "xelatex", "xelatex"]
+    }
+  ],
+  "latex-workshop.latex.tools": [
+    {
+      "name": "xelatex",
+      "command": "xelatex",
+      "args": ["-synctex=1", "-interaction=nonstopmode", "-file-line-error", "%DOC%"],
+      "env": {}
+    }
+  ],
+  "latex-workshop.latex.recipe.default": "first",
+  "latex-workshop.latex.autoBuild.run": "onSave",
+  "latex-workshop.latex.autoClean.run": "onBuilt",
+  "latex-workshop.latex.clean.fileTypes": ["*.aux", "*.out", "*.toc", "*.fls", "*.fdb_latexmk", "*.spl"]
+}
