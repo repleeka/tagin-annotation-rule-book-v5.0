@@ -375,7 +375,7 @@ Plural & \tg{vdw} (also \tg{vdwv}, \tg{vdwa}, \tg{gwdw}, \tg{wdw}) & edv & \tg{k
 \begin{itemize}
 \item \textbf{Question words:} \tg{hvye} / \tg{hvyv} (who), \tg{hugu} (what, where), \tg{hvkam} (how), \tg{hwdw} (when), \tg{akw} / \tg{hwdw gu} (how many).
 
-\item \textbf{Indefinites:} \tg{aku} (one, someone; tagged ADJ), \tg{kvbi} (other), \tg{mwnww} / \tg{mwlww} / \tg{mvnww} (everyone), \tg{gwdww} (anyone), \tg{mvygu} (many).
+\item \textbf{Indefinites:} \tg{aku} (one, someone; tagged ADJ), \tg{kvvbi} (other), \tg{mwnww} / \tg{mwlww} / \tg{mvnww} (everyone), \tg{gwdww} (anyone), \tg{mvygu} (many).
 
 \item \textbf{Reflexive and emphatic:} \tg{atu boongv} (oneself), \tg{-su} (self).
 
@@ -457,7 +457,7 @@ Wish & \tg{laka} & \tg{ngunu vm regv nv si sinso laka} & “May our leader live 
 \item “and”: \tg{la} (between nouns), \tg{okv} (between clauses)
 
 \item “but / also”: \tg{jeka}
-\item “but”: \tg{rijeka}
+\item “but”: \tg{rije ka}
 
 \item “otherwise”: \tg{ho malo} / \tg{hvbv malo}
 
@@ -468,7 +468,7 @@ Wish & \tg{laka} & \tg{ngunu vm regv nv si sinso laka} & “May our leader live 
 
 \item \textbf{Passive:} the verb is followed by \tg{boongv} / \tg{bu v} / \tg{angv} / \tg{nv}, and the object takes \tg{vm} / \tg{nga} / \tg{ngam}: dictionary \textit{Kobu angam meki bonge Roji} “The rat was killed by Roji.”
 
-\item \textbf{Exclamations:} \tg{aiya} (pain, fear), \tg{anyuu} / \tg{anyung} (wow), \tg{umbo} (agreement), \tg{umbonyi} / \tg{umbonika} (thank you), \tg{albe} (be well), \tg{humm} (curse), \tg{alle} (oh no), \tg{heloo} (hello).
+\item \textbf{Exclamations:} \tg{aiya} (pain, fear), \tg{anyuu} / \tg{anyung} (wow), \tg{umbo} (agreement), \tg{umbonyi} / \tg{umbonyi ka} (thank you), \tg{albe} (be well), \tg{humm} (curse), \tg{alle} (oh no), \tg{heloo} (hello).
 
 \end{itemize}
 
@@ -1046,7 +1046,7 @@ The part-of-speech tagset is the \textbf{Universal POS tagset} (UPOS) of the Uni
 \textbf{ADV} & adverbs & \tg{hookv}, \tg{hvkam}, \tg{sije} \\
 \textbf{CCONJ} & conjunctions & \tg{okv}, \tg{hvbv}, \tg{jeka}, \tg{la} \\
 \textbf{NUM} & numerals, classifier-numerals, ordinals, digits, scripture references & \tg{akin}, \tg{dorkin}, \tg{2024}, \tg{3:16} \\
-\textbf{INTJ} & interjections, and \tg{vm} “yes” & \tg{alle}, \tg{heloo}, \tg{umbonika} \\
+\textbf{INTJ} & interjections, and \tg{vm} “yes” & \tg{alle}, \tg{heloo}, \tg{umbonyi ka} \\
 \textbf{PUNCT} & punctuation & \tg{. , ?} \\
 \textbf{X} & foreign or abbreviated tokens that are not Tagin words & \tg{of}, \tg{st.}, \tg{\$5} \\
 \end{longtable}
@@ -1216,13 +1216,13 @@ A PROPN token with entity label O is allowed only for a language name or the nam
 \subsection{CCONJ, NUM, INTJ}\label{sec:10.6}
 
 \begin{itemize}
-\item \textbf{CCONJ:} always \tg{okv}, \tg{hvbv}, \tg{hvka}, \tg{jeka} (“but / also”), \tg{nyila}, \tg{namv}, \tg{gvla}, \tg{gola}, \tg{ola}, \tg{jebv}, \tg{gvbv}, \tg{nvpvla}; \tg{kam} when it links two clauses (“if”). After a verb, \tg{kam} is VERB.
+\item \textbf{CCONJ:} always \tg{okv}, \tg{hvbv}, \tg{hvka}, \tg{jeka} (“but / also”), \tg{nyila}, \tg{namv}, \tg{gvla}, \tg{gola}, \tg{ola}, \tg{jebv}, \tg{gvbv}, \tg{nvpv la}; \tg{kam} when it links two clauses (“if”). After a verb, \tg{kam} is VERB.
 
 \item \textbf{\tg{la}} \textbf{between two nouns, names or pronouns} → \textbf{CCONJ} (\tg{tara la tapa}), but not after a question word. Otherwise \tg{la} → PART.
 
 \item \textbf{NUM:} numerals, classifier-numerals, ordinals, digits, scripture references; \tg{acham} when it means “ten”.
 
-\item \textbf{INTJ:} \tg{vm} “yes” (clause-initial and followed by a comma), \tg{heloo}, \tg{alle}, \tg{anyung}, \tg{umbonika}, \tg{haalung-haalung}. INTJ always has NER O.
+\item \textbf{INTJ:} \tg{vm} “yes” (clause-initial and followed by a comma), \tg{heloo}, \tg{alle}, \tg{anyung}, \tg{umbonyi ka}, \tg{haalung-haalung}. INTJ always has NER O.
 
 \end{itemize}
 
@@ -1264,7 +1264,7 @@ Apply these tests in order; they decide the tag in almost every case before the 
 
 \item \textbf{After} \tg{ho}, \tg{so}, \tg{si}, \tg{hvkv}, \tg{hoka} or \tg{kvvbi} “other” it is the noun, “that / this / such / other person”.
 
-\item \textbf{After a word ending in} \textbf{\tg{-nv}} (“one who…”) \textbf{or after a possessive} (\tg{X gv}, \tg{ngoogv}, \tg{ninyigv}, \tg{soogv}) it is the noun: \tg{alv manv nyi nga} “the wicked man”, \tg{hvkvnv nyi} “such a person”, \tg{ngoogv nyi} “my people”. The marker never follows a possessive (R48).
+\item \textbf{After a word ending in} \textbf{\tg{-nv}} (“one who…”) \textbf{or after a possessive} (\tg{X gv}, \tg{ngoogv}, \tg{ninyi gv}, \tg{soogv}) it is the noun: \tg{alv manv nyi nga} “the wicked man”, \tg{hvkvnv nyi} “such a person”, \tg{ngoogv nyi} “my people”. The marker never follows a possessive (R48).
 
 \item Otherwise decide by meaning, using the table above.
 
@@ -1952,7 +1952,7 @@ All forms are in the standard spelling. These lists are the closed classes of Ta
 \tg{lokv}, \tg{lookv} & “with, by means of, from” \\
 \tg{kv} & possessive; “then, okay” \\
 \tg{bvlo}, \tg{tvlo}, \tg{vlo} & direction + location: down / up / level \\
-\tg{vdw}, \tg{vdwv}, \tg{vdwa}, \tg{gwdw}, \tg{wdw} & plural \\
+\tg{vdw}, \tg{vdwa}, \tg{gwdw}, \tg{wdw} & plural; with the subject marker two tokens, \tg{vdw v} \\
 \tg{ka} & “also, too, even”; request \\
 \tg{lvga}, followed by \tg{bv}: \tg{lvga bv} & “because, for” (two tokens, R41) \\
 \tg{nam} & verbal-noun ending (after a verb; “you” is PRON, §\secref{3.3}) \\
@@ -1986,19 +1986,19 @@ All forms are in the standard spelling. These lists are the closed classes of Ta
 
 \subsection{Pronouns (PRON)}\label{sec:A.3}
 
-\tg{ngo}, \tg{no}, \tg{nam} (you, object), \tg{bww}, \tg{mw}, \tg{nw}, \tg{ngunu}, \tg{ngulu}, \tg{ngun}, \tg{ngul}, \tg{nunu}, \tg{nulu}, \tg{bulu}, \tg{bunu}, \tg{ngunyi}, \tg{nunyi}, \tg{ninyia}, \tg{bunyi}, \tg{ngom}, \tg{ngam}, \tg{nga} (me, my), \tg{nom}, \tg{ngvm}, \tg{ngokv}, \tg{nokv}, \tg{noogv}, \tg{ninyigv}, \tg{hugu}, \tg{hvyv}, \tg{hvye}, \tg{hwdw}, \tg{akw}, \tg{kvbi}, \tg{mwnww}, \tg{mwlww}, \tg{mwlw}, \tg{mvnww}, \tg{gwdww}, \tg{mvygu}, \tg{alakv}, \tg{naakum}
+\tg{ngo}, \tg{no}, \tg{nam} (you, object), \tg{bw}, \tg{mw}, \tg{nw}, \tg{ngunu}, \tg{ngulu}, \tg{ngun}, \tg{ngul}, \tg{nunu}, \tg{nulu}, \tg{bulu}, \tg{bunu}, \tg{ngunyi}, \tg{nunyi}, \tg{ninyia}, \tg{bunyi}, \tg{ngom}, \tg{ngam}, \tg{nga} (me, my), \tg{nom}, \tg{ngvm}, \tg{ngokv}, \tg{nokv}, \tg{noogv}, \tg{ninyi gv} (two tokens), \tg{hugu} (its variant \tg{hogu} is written \tg{hugu}), \tg{hvyv}, \tg{hvye}, \tg{hwdw}, \tg{akw}, \tg{kvvbi}, \tg{mwnww}, \tg{mwlww}, \tg{mwlw}, \tg{mvnww}, \tg{gwdww}, \tg{mvygu}, \tg{alakv}, \tg{naakum}
 
 \subsection{Determiners (DET)}\label{sec:A.4}
 
-\tg{ngv}, \tg{nga} (pointing), \tg{so}, \tg{si}, \tg{ho}, \tg{gu}, \tg{go}, \tg{mwnwng} (also \tg{mvnwng}), \tg{hokv}, \tg{olo}, \tg{tolo}, \tg{bolo} (also “if” after a verb), \tg{boolo}, \tg{golo}, \tg{hvjak}, \tg{hvkv}, \tg{hoka}, \tg{hogu}, \tg{hvgu}, \tg{hvmi}, \tg{hookv}, \tg{nyepak}, \tg{sokv}, \tg{hvv}, \tg{nvngv} (“that”, after a noun)
+\tg{ngv}, \tg{nga} (pointing), \tg{so}, \tg{si}, \tg{ho}, \tg{gu}, \tg{go}, \tg{mwnwng}, \tg{hokv}, \tg{olo}, \tg{tolo}, \tg{bolo} (also “if” after a verb), \tg{boolo}, \tg{golo}, \tg{hvjak}, \tg{hvkv}, \tg{hoka}, \tg{hvgu}, \tg{hvmi}, \tg{hookv}, \tg{nyepak}, \tg{sokv}, \tg{hvv}, \tg{nvngv} (“that”, after a noun)
 
 \subsection{Conjunctions (CCONJ)}\label{sec:A.5}
 
-\tg{okv}, \tg{hvbv}, \tg{la} (between nouns, names or pronouns), \tg{namv}, \tg{gvla}, \tg{jeka}, \tg{rijeka}, \tg{hvka}, \tg{ola}, \tg{jebv}, \tg{gvbv}, \tg{gola}, \tg{nyila}, \tg{nvpvla}, \tg{kam} (linking two clauses)
+\tg{okv}, \tg{hvbv}, \tg{la} (between nouns, names or pronouns), \tg{namv}, \tg{gvla}, \tg{jeka}, \tg{rije ka} (two tokens), \tg{hvka}, \tg{ola}, \tg{jebv}, \tg{gvbv}, \tg{gola}, \tg{nyila}, \tg{nvpv la} (two tokens), \tg{kam} (linking two clauses)
 
 \subsection{Interjections (INTJ)}\label{sec:A.6}
 
-\tg{vm} (yes), \tg{heloo}, \tg{alle}, \tg{anyung}, \tg{anyuu}, \tg{umbonika}, \tg{umbonyi}, \tg{umbo}, \tg{haalung-haalung}, \tg{aiya}, \tg{albe}, \tg{humm}
+\tg{vm} (yes), \tg{heloo}, \tg{alle}, \tg{anyung}, \tg{anyuu}, \tg{umbonyi ka}, \tg{umbonyi}, \tg{umbo}, \tg{haalung-haalung}, \tg{aiya}, \tg{albe}, \tg{humm}
 
 \section{Numerals and classifiers}\label{sec:B}
 
@@ -2512,7 +2512,7 @@ R42 & Which forms that look like a word and a particle stay whole? & The words l
 R43 & Are paired compounds from scripture hyphenated? & Yes, like other paired compounds, with one hyphen: \tg{ajin-anying}, \tg{rinam-daknam}, \tg{ridung-singdung}, \tg{mvdur-ridur}, \tg{dvnam-tvngnam}, \tg{loonyi-loum}. & §\secref{4.3} \\
 R44 & How are units of measure and English notes in translated text written? & Units are spelled as Tagin speakers say them: \tg{kilomitar}, \tg{mitar}, \tg{pit} (feet), \tg{mails}; numbers are written in Tagin (\tg{hejar gola angyi kilomitar}). English notes left in a Tagin text are removed or rewritten in Tagin. & §\secref{5.4} \\
 R45 & Is \tg{nyi} at the start of a clause the marker or “people”? & “People”, NOUN. A clause starts at the beginning of a sentence or after a comma, colon, semicolon, quotation mark, \tg{!} or \tg{?}. A review of 84 such occurrences in the Tagin–English parallel corpus found the noun in every one. & §\secref{11.1} \\
-R46 & Is \tg{nyi} before a quantifier, plural or pointing word the noun? & Yes (\tg{nyi mwnwng}, \tg{nyi hvdwa}, \tg{nyi kvbi}, \tg{nyi aku}, \tg{nyi ako}, \tg{nyi angv}), unless it directly follows a person’s name, a pronoun or a kinship term; then it is the marker. & §\secref{11.1} \\
+R46 & Is \tg{nyi} before a quantifier, plural or pointing word the noun? & Yes (\tg{nyi mwnwng}, \tg{nyi hvdwa}, \tg{nyi kvvbi}, \tg{nyi aku}, \tg{nyi ako}, \tg{nyi angv}), unless it directly follows a person’s name, a pronoun or a kinship term; then it is the marker. & §\secref{11.1} \\
 R47 & Is \tg{nyi} before a case or topic particle, a determiner or a number the noun? & Yes: before \tg{v}, \tg{hv}, \tg{gv}, \tg{nga}, \tg{vm}, at the end of a sentence, and before \tg{go}, \tg{gunv}, \tg{ngv}, \tg{akin}, \tg{anyi}, \tg{mego}, \tg{dvdv} it stands where a noun is, so it is NOUN (\tg{nyi v}, \tg{nyi gv lvga bv}). The name-and-pronoun test still comes first. A review found the noun in all 101 such cases. & §\secref{11.1} \\
 R48 & Is \tg{nyi} after a \tg{-nv} word or a possessive the noun? & Yes. After a word ending in \tg{-nv} (“one who…”) it is “a person who…” (\tg{alv manv nyi}, \tg{hvkvnv nyi}), and after a possessive (\tg{X gv}, \tg{ngoogv}, \tg{ninyigv}) it is the noun, since the marker never follows a possessive. \tg{kvvbi nyi} is “other people”. & §\secref{11.1} \\
 R49 & Is “all” \tg{mwnwng} or \tg{mvnwng}? & Both are correct. The standard uses \tg{mwnwng}. & §\secref{6.1} \\
@@ -2728,6 +2728,7 @@ Classification, codes, speaker numbers and status: Census of India 2011; Glottol
 \endhead
 \bottomrule
 \endfoot
+\edition{} & 2026-12-29 & \textbf{Appendix A updated to the finished transcriptions.} The forms are written as the five finished speakers of the Tagin speech corpus write them: the pronoun \tg{bw} (not \tg{bww}), \tg{kvvbi} (not \tg{kvbi}), \tg{ninyi gv}, \tg{rije ka} “but”, \tg{nvpv la} and \tg{umbonyi ka} as two tokens, and the plural with the subject marker as \tg{vdw v}. \tg{hogu} is a variant of \tg{hugu} and is written \tg{hugu}; it is removed from the determiners, as is the variant \tg{mvnwng} (the standard is \tg{mwnwng}). The same forms are changed elsewhere in the book. \\
 \edition{} & 2026-12-21 & \textbf{One spelling for \tg{nyi}.} The object marker and the noun “person, people” are both written \tg{nyi}; \tg{nyii} is no longer standard. The tag tells them apart (PART / NOUN), and the position tests of §\secref{11.1} now decide the tag. The pair is removed from the list of words never to merge, and the normalization table, examples, validation checks and quick reference are updated. “Dog” is \tg{ikki}, “right, correctly said” is \tg{minjik}, and the name David is \tg{debid}, no longer \tg{devid}. \textbf{Spellings settled from recorded speech:} \tg{nonua} is \tg{nunu v}; the object marker is always \tg{vm}, no longer also \tg{am}; standard forms for eleven words such as \tg{sengv}, \tg{lai} and \tg{kaama}; ten more words kept whole and more joined forms to split; \tg{pudu} and \tg{pvdu} listed as different words; compounds with \tg{donyi} hyphenated; \tg{lazu} keeps \tg{z}; \tg{atu gv} and \tg{bunu v} are two words; \tg{adin}, \tg{metiu}, \tg{atu}, \tg{hugu} and \tg{yilwk to} recorded as standard. Major edition because earlier rules are reversed. Decision register R55–R65. \\
 5.2 & 2026-12-21 & \textbf{Spelling rulings.} \tg{mwnwng} and \tg{mvnwng} “all” are both correct, and the standard uses \tg{mwnwng}. Eight is \tg{piinw}, “stormy” is \tg{doogum bv} and “one small round thing” is \tg{charkin} (variant \tg{charking}), with the classifier prefix \tg{char-}. \tg{pa} / \tg{paa} and \tg{ai} / \tg{hai} are listed as different words, the question particle is written \tg{ai}, “has come” is \tg{aado}, and “heavy” is \tg{aii} or \tg{vii}. \tg{ma bvju} is two words. Normalization table, word lists, validation checks and quick reference updated. Decision register R49–R54. \\
 5.1 & 2026-10-06 & \textbf{Position tests for} \textbf{\tg{nyi}} \textbf{and} \textbf{\tg{nyii}} (§\secref{11.1}): \tg{nyi} directly after a person’s name, pronoun or kinship term is the marker; \tg{nyi} at the start of a clause, before a quantifier, plural, case or topic particle, determiner or number, at the end of a sentence, after \tg{kvvbi}, after a \tg{-nv} word or after a possessive is \tg{nyii}. The tests come from a review of the 9,521 standalone \tg{nyi} in the Tagin–English parallel corpus. Normalization table and quick reference point to them. No earlier rule is reversed. Decision register R45–R48. \\

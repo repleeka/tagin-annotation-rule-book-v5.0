@@ -47,7 +47,8 @@ APPENDIX_A = set("lo gv gvlo nyi bv hv vm am nv v lokv lookv kv bvlo tvlo vlo vd
                  "ngam nga nom ngvm ngokv nokv noogv ninyigv hugu hvyv hvye hwdw akw kvbi mwnww mwlww mwlw "
                  "mvnww gwdww mvygu alakv naakum ngv so si ho gu go mvnwng mwnwng hokv olo tolo bolo boolo "
                  "golo hvjak hvkv hoka hogu hvgu hvmi hookv nyepak sokv hvv nvngv okv hvbv gvla jeka rijeka "
-                 "hvka ola jebv gvbv gola nyila nvpvla kam".split())
+                 "hvka ola jebv gvbv gola nyila nvpvla kam "
+                 "bw kvvbi rije nvpv".split())  # Appendix A updated to the finished transcriptions, 2026-12-29
 KEEP = R42 | APPENDIX_A | {"ngonyi", "ngunyi", "achialv"}
 FIXED = ("toku", "laju", "kula", "laila", "rido", "ndo", "ndu", "jito")
 LONGER = ("tvla", "mvla", "sula", "jado", "kaato", "nyido", "jeka", "bardo", "taro", "kumla", "gula",
